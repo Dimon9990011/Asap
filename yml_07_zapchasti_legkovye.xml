@@ -1,0 +1,2010 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-16T15:50:00+03:00">
+  <shop>
+    <name>Мой магазин</name>
+    <currencies><currency id="RUB" rate="1"/></currencies>
+    <categories>
+      <category id="1">Автомобили и мотоциклы</category>
+      <category id="2" parentId="1">Запчасти и аксессуары для автомобилей</category>
+      <category id="3" parentId="2">Автозапчасти</category>
+      <category id="10" parentId="3">Кузовные детали и оптика</category>
+      <category id="16" parentId="3">Тормозная система</category>
+      <category id="17" parentId="3">Подвеска и рулевое управление</category>
+      <category id="18" parentId="3">Двигатели и детали двигателя</category>
+      <category id="19" parentId="3">Электрика и электроника</category>
+      <category id="20" parentId="3">Топливная система</category>
+      <category id="21" parentId="3">Система охлаждения</category>
+      <category id="22" parentId="3">Отопление и кондиционирование</category>
+      <category id="23" parentId="3">Система зажигания</category>
+      <category id="24" parentId="3">Трансмиссия</category>
+      <category id="25" parentId="3">Щётки стеклоочистителя</category>
+    </categories>
+    <offers>
+      <offer id="84176750" available="true">
+        <name>Передний амортизатор Cadillac Escalade 5 2021-2024 22358402</name>
+        <categoryId>17</categoryId>
+        <price>16800</price>
+        <oldprice>24360</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854917107.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854917678.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854909777.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-e/21854916842.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854908434.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854915775.jpg</picture>
+        <weight>5.000</weight>
+        <dimensions>16.0/16.0/75.0</dimensions>
+        <description>Передний амортизатор Cadillac Escalade и Chevrolet Tahoe 2021-2024. OEM-номер детали 22358402. Распродажа.</description>
+        <param name="Партномер">22358402</param>
+        <param name="OEM-номер">22358402</param>
+        <param name="Тип Ozon">Амортизатор подвески</param>
+      </offer>
+      <offer id="84176754" available="true">
+        <name>Топливный насос Chevrolet Camaro 26353096</name>
+        <categoryId>20</categoryId>
+        <price>24000</price>
+        <oldprice>34800</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854922862.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854909250.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854907991.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854915859.jpg</picture>
+        <weight>0.700</weight>
+        <dimensions>10.0/10.0/15.0</dimensions>
+        <description>Топливный бензонасос для Chevrolet Camaro. OEM-номер детали 26353096</description>
+        <param name="Партномер">26353096</param>
+        <param name="OEM-номер">26353096</param>
+        <param name="Тип Ozon">Насос топливный</param>
+      </offer>
+      <offer id="84176778" available="true">
+        <name>Верхний рычаг Escalade Tahoe 4 84628488 правый</name>
+        <categoryId>17</categoryId>
+        <price>14400</price>
+        <oldprice>20880</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854916978.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854921193.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854916661.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854909224.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854919114.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854918387.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854922462.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854923027.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854908932.jpg</picture>
+        <weight>2.300</weight>
+        <dimensions>4.0/32.0/35.0</dimensions>
+        <description>Рычаг передней подвески верхний для Cadillac Escalade и Chevrolet Tahoe 2015-2020 Номера 84628487, 84628488 Абсолютно новые верхние передние рычаги подвески (в сборе с шаровой опорой и сайлентблоками) для рамных внедорожников Cadillac Escalade и Chevrolet Tahoe (4 поколение, 2015–2020 гг.). &lt;strong&gt;Преимущества рычагов GM:&lt;/strong&gt; &lt;strong&gt;100% заводская геометрия:&lt;/strong&gt; Рычаги устанавливаются строго в штатные места, гарантируя идеальный вывод углов развала и схождения колес на стенде регулировки. &lt;strong&gt;Премиальный ресурс шаровой опоры:&lt;/strong&gt; Палец шаровой изготовлен из высокопрочной легированной стали, а эластичный пыльник надежно защищает узел от попадания влаги и песка. &lt;strong&gt;Фирменные сайлентблоки:&lt;/strong&gt; Специальный состав резины эффективно гасит мелкие дорожные вибрации и удары, не дубеет на морозе и не отслоится от металлической обоймы через несколько месяцев. &lt;strong&gt;Надежность конструкции:&lt;/strong&gt; Прочный кованый каркас рычага устойчив к жестким ударам на плохом дорожном покрытии. &lt;strong&gt;Совместимость по автомобилям (4 поколение, платформа GMT K2XX):&lt;/strong&gt;. Рычаги предназначены для моделей следующих годов выпуска: &lt;strong&gt;2015, 2016, 2017, 2018, 2019, 2020&lt;/strong&gt;. &lt;strong&gt;Cadillac Escalade / Escalade ESV&lt;/strong&gt; (Luxury, Premium Luxury, Platinum) &lt;strong&gt;Chevrolet Tahoe&lt;/strong&gt; (LT, LTZ, Premier) &lt;strong&gt;GMC Yukon / Yukon XL / Denali&lt;/strong&gt; &lt;strong&gt;Каталожные номера для поиска (OEM):&lt;/strong&gt; &lt;strong&gt;Рычаг передний верхний ЛЕВЫЙ (Водительская сторона):&lt;/strong&gt;Каталожный номер GM: &lt;strong&gt;84628487. &lt;/strong&gt;Взаимозаменяемые кросс-номера: 23231393, 23412582, 84083753 &lt;strong&gt;Рычаг передний верхний ПРАВЫЙ (Пассажирская сторона):&lt;/strong&gt;Каталожный номер GM: &lt;strong&gt;84628488. &lt;/strong&gt;Взаимозаменяемые кросс-номера: 23231394, 23412583, 84083754 Если вы не нашли нужную деталь в каталоге, просто напишите нам наименование или артикул необходимых вам запчастей — мы оперативно проверим их наличие на складе. &lt;strong&gt;. &lt;/strong&gt;</description>
+        <param name="Партномер">84628488</param>
+        <param name="OEM-номер">84628488</param>
+        <param name="Тип Ozon">Рычаг рулевого управления</param>
+      </offer>
+      <offer id="84176794" available="true">
+        <name>Шланги печки Cadillac Escalade 3 Chevrolet Tahoe 3 15834773</name>
+        <categoryId>22</categoryId>
+        <price>9375</price>
+        <oldprice>12188</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854918928.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854918931.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854912077.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854914582.jpg</picture>
+        <weight>0.660</weight>
+        <dimensions>15.0/4.0/55.0</dimensions>
+        <description>&lt;em&gt;Трубка печки для Cadillac Escalade и Chevrolet Tahoe 2006-2014&lt;/em&gt; &lt;em&gt;OEM-номер детали 15834773&lt;/em&gt;</description>
+        <param name="Партномер">15834773</param>
+        <param name="OEM-номер">15834773</param>
+        <param name="Тип Ozon">Запчасти для автономного отопителя</param>
+      </offer>
+      <offer id="84176722" available="true">
+        <name>Задний амортизатор Cadillac Escalade 3 23487280</name>
+        <categoryId>17</categoryId>
+        <price>21000</price>
+        <oldprice>30450</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854914420.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854914855.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854910483.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854912061.jpg</picture>
+        <weight>4.200</weight>
+        <dimensions>8.0/10.0/85.0</dimensions>
+        <description>Задние амортизаторы Cadillac Escalade и Chevrolet Tahoe 2006-2014. OEM-номер детали 23487280</description>
+        <param name="Партномер">23487280</param>
+        <param name="OEM-номер">23487280</param>
+        <param name="Тип Ozon">Амортизатор подвески</param>
+      </offer>
+      <offer id="84176749" available="true">
+        <name>Тормозные колодки задние Cadillac Escalade 5 84805877</name>
+        <categoryId>16</categoryId>
+        <price>9600</price>
+        <oldprice>13920</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854909927.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854920945.jpg</picture>
+        <weight>1.450</weight>
+        <dimensions>10.0/10.0/15.0</dimensions>
+        <description>Задние колодки Cadillac Escalade 5. OEM-номер детали 84805877</description>
+        <param name="Партномер">84805877</param>
+        <param name="OEM-номер">84805877</param>
+        <param name="Тип Ozon">Колодки тормозные</param>
+      </offer>
+      <offer id="84176784" available="true">
+        <name>Привод передний Cadillac Escalade 4 2007-2020 84842044</name>
+        <categoryId>24</categoryId>
+        <price>24000</price>
+        <oldprice>34800</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854916327.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-e/21854912954.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854917549.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-0/21854922084.jpg</picture>
+        <weight>2.500</weight>
+        <dimensions>15.0/15.0/60.0</dimensions>
+        <description>Привод передний в сборе для Cadillac Escalade и Chevrolet Tahoe 2006-2020. OEM-номер детали 84842044</description>
+        <param name="Партномер">84842044</param>
+        <param name="OEM-номер">84842044</param>
+        <param name="Тип Ozon">Привод в сборе</param>
+      </offer>
+      <offer id="84176718" available="true">
+        <name>Тройник печки Cadillac Escalade/Tahoe 3 15055343</name>
+        <categoryId>22</categoryId>
+        <price>3750</price>
+        <oldprice>4875</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854910503.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854919829.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854912286.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854914269.jpg</picture>
+        <weight>0.060</weight>
+        <dimensions>12.0/7.0/14.0</dimensions>
+        <description>Тройник печки для Cadillac Escalade и Chevrolet Tahoe 2000-2014. OEM-номер детали 15055342</description>
+        <param name="Партномер">15055343</param>
+        <param name="OEM-номер">15055343</param>
+        <param name="Тип Ozon">Запчасти для автономного отопителя</param>
+      </offer>
+      <offer id="84176906" available="true">
+        <name>Колодки тормозные задние Dodge Ram 4 68049158AA</name>
+        <categoryId>16</categoryId>
+        <price>7800</price>
+        <oldprice>11310</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854916790.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854912155.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854919488.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854907941.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854910417.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854911437.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854921074.jpg</picture>
+        <weight>3.650</weight>
+        <dimensions>8.0/12.0/18.0</dimensions>
+        <description>&lt;em&gt;Задние тормозные колодки для Dodge Ram 2008-2019 ( 4 е поколение)&lt;/em&gt; &lt;em&gt;Колодки тормозные задние для Додж Рам&lt;/em&gt; &lt;em&gt;OEM-номер детали 68049158&lt;/em&gt;</description>
+        <param name="Партномер">68049158AA</param>
+        <param name="OEM-номер">68049158AA</param>
+        <param name="Тип Ozon">Колодки тормозные</param>
+      </offer>
+      <offer id="84176853" available="true">
+        <name>Шаровая опора GMT900 Cadillac Escalade/Tahoe 3 CBG67</name>
+        <categoryId>17</categoryId>
+        <price>3360</price>
+        <oldprice>4872</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854914068.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854914777.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854912834.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854911318.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854910439.jpg</picture>
+        <weight>0.700</weight>
+        <dimensions>7.0/9.0/15.0</dimensions>
+        <description>Шаровая опора передняя нижняя для Cadillac Escalade и Chevrolet Tahoe 2002-2014. Производитель Корея. Только для стальных рычагов.</description>
+        <param name="Партномер">CBG67</param>
+        <param name="OEM-номер">CBG67</param>
+        <param name="Тип Ozon">Опора шаровая</param>
+      </offer>
+      <offer id="84176882" available="true">
+        <name>Моторчик печки Cadillac Escalade/Tahoe 3 22741027</name>
+        <categoryId>22</categoryId>
+        <price>11250</price>
+        <oldprice>14625</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854907976.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854920325.jpg</picture>
+        <weight>1.830</weight>
+        <dimensions>22.0/22.0/22.0</dimensions>
+        <description>Моторчик печки для Cadillac Escalade и Chevrolet Tahoe OEM-номер детали 22741027</description>
+        <param name="Партномер">22741027</param>
+        <param name="OEM-номер">22741027</param>
+        <param name="Тип Ozon">Запчасти для автономного отопителя</param>
+      </offer>
+      <offer id="84176766" available="true">
+        <name>Тормозные колодки передние Cadillac Escalade 4 84320501</name>
+        <categoryId>16</categoryId>
+        <price>7200</price>
+        <oldprice>10440</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854920790.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854911405.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854921104.jpg</picture>
+        <weight>2.000</weight>
+        <dimensions>8.0/15.0/19.0</dimensions>
+        <description>Комплект передних тормозных колодок Cadillac Escalade, Chevrolet Tahoe, 2006–2020&lt;br/&gt;&lt;br/&gt;Номер по каталогу General Motors: 84320501 Номер по каталогу ACDelco: 1711243 (171-1243)&lt;br/&gt;&lt;br/&gt;Применимость&lt;ul&gt;&lt;li&gt;Cadillac Escalade — 2006–2020&lt;/li&gt;&lt;li&gt;Chevrolet Silverado — 2006–2019&lt;/li&gt;&lt;li&gt;Chevrolet Suburban — 2006–2020&lt;/li&gt;&lt;li&gt;Chevrolet Tahoe — 2006–2020&lt;/li&gt;&lt;li&gt;GMC Sierra — 2006–2019&lt;/li&gt;&lt;li&gt;GMC Yukon — 2006–2020&lt;/li&gt;&lt;/ul&gt;</description>
+        <param name="Партномер">84320501</param>
+        <param name="OEM-номер">84320501</param>
+        <param name="Тип Ozon">Колодки тормозные</param>
+      </offer>
+      <offer id="84176670" available="true">
+        <name>Крышка расширительного бачка Escalade/Tahoe 3 13502353</name>
+        <categoryId>21</categoryId>
+        <price>1313</price>
+        <oldprice>1707</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21855003193.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21855012169.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21855007218.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21855005947.jpg</picture>
+        <weight>0.100</weight>
+        <dimensions>3.5/6.5/6.5</dimensions>
+        <description>Крышка расширительного бачка для Cadillac Escalade/Chevrolet Tahoe. OEM-номер детали 13502353</description>
+        <param name="Партномер">13502353</param>
+        <param name="OEM-номер">13502353</param>
+        <param name="Тип Ozon">Бачок расширительный автомобильный</param>
+      </offer>
+      <offer id="84176783" available="true">
+        <name>Подушка двигателя на Cadillac Escalade 4 84175583</name>
+        <categoryId>18</categoryId>
+        <price>18750</price>
+        <oldprice>24375</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854914479.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854916638.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854922394.jpg</picture>
+        <weight>3.460</weight>
+        <dimensions>16.0/20.0/26.0</dimensions>
+        <description>Опора двигателя на Cadillac Escalade и Chevrolet Tahoe 2014-2020. OEM-номер детали 84175583.</description>
+        <param name="Партномер">84175583</param>
+        <param name="OEM-номер">84175583</param>
+        <param name="Тип Ozon">Опора двигателя</param>
+      </offer>
+      <offer id="84176902" available="true">
+        <name>Трубка АКПП 6L80 Tahoe/Escalade 4 85585332</name>
+        <categoryId>18</categoryId>
+        <price>33750</price>
+        <oldprice>43875</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854910530.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854918132.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854912656.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854910390.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854909151.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854908095.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854913456.jpg</picture>
+        <weight>2.000</weight>
+        <dimensions>10.0/10.0/95.0</dimensions>
+        <description>Трубка АКПП 6L80 Tahoe/Escalade 4 85585332 - Cadillac Escalade 2015-2016. - Chevrolet Tahoe 2015-2020. Трубка охлаждения АКПП 6L80 K2XX. Производитель: GM! 85043948, 85585332, 23370657, 23292385, 23234833, 23141324, 23115735, 85585551. Если вы не нашли нужную деталь в каталоге, просто напишите нам наименование или артикул необходимых вам запчастей — мы оперативно проверим их наличие на складе.</description>
+        <param name="Партномер">85585332</param>
+        <param name="OEM-номер">85585332</param>
+        <param name="Тип Ozon">Трубка ДВС</param>
+      </offer>
+      <offer id="84176736" available="true">
+        <name>Катушка зажигания Cadillac Escalade 3 12611424</name>
+        <categoryId>23</categoryId>
+        <price>4800</price>
+        <oldprice>6960</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854910352.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854921017.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854914228.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854917703.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854922623.jpg</picture>
+        <weight>0.280</weight>
+        <dimensions>4.0/6.0/10.0</dimensions>
+        <description>Катушка зажигания для Cadillac Escalade. OEM-номер детали 12611424 12570616</description>
+        <param name="Партномер">12611424</param>
+        <param name="OEM-номер">12611424</param>
+        <param name="Тип Ozon">Катушка зажигания</param>
+      </offer>
+      <offer id="84176765" available="true">
+        <name>Задний амортизатор Cadillac XT5 2016-2019 23417077</name>
+        <categoryId>17</categoryId>
+        <price>21600</price>
+        <oldprice>31320</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854922158.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854917817.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854907752.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854918394.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-g/21854912956.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854918777.jpg</picture>
+        <weight>3.400</weight>
+        <dimensions>10.0/14.0/57.0</dimensions>
+        <description>Задние амортизаторы Cadillac XT5 2016-2019, и так же подходят на GMC Acadia. OEM-номер детали 23417077</description>
+        <param name="Партномер">23417077</param>
+        <param name="OEM-номер">23417077</param>
+        <param name="Тип Ozon">Амортизатор подвески</param>
+      </offer>
+      <offer id="84176864" available="true">
+        <name>Колодки тормозные задние К2 900 HI-Q Cadillac Escalade/Tahoe 3 SP1563</name>
+        <categoryId>16</categoryId>
+        <price>3000</price>
+        <oldprice>4350</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854913403.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854914499.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854917226.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-p/21854911345.jpg</picture>
+        <weight>1.450</weight>
+        <dimensions>6.0/9.0/15.0</dimensions>
+        <description>Колодки тормозные задние для Cadillac Escalade и Chevrolet Tahoe 2006-2020 OEM-номер детали 84176464</description>
+        <param name="Партномер">SP1563</param>
+        <param name="OEM-номер">SP1563</param>
+        <param name="Тип Ozon">Колодки тормозные</param>
+      </offer>
+      <offer id="84176799" available="true">
+        <name>Датчики давления колес Cadillac Escalade/Tahoe 3 25789964</name>
+        <categoryId>19</categoryId>
+        <price>2400</price>
+        <oldprice>3480</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854922110.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854914016.jpg</picture>
+        <weight>0.040</weight>
+        <dimensions>4.0/8.0/10.0</dimensions>
+        <description>Датчики давления шин, 433 МГц&lt;br/&gt;&lt;br/&gt;Cadillac&lt;ul&gt;&lt;li&gt;CTS: GMH206 (с 01.2008 по н.в.); GMH226 (с 06.2010 по н.в.)&lt;/li&gt;&lt;li&gt;Escalade: GMT926 (с 12.2005 по 2020; с 12.2005 по н.в.); K2UL (с 01.2014 по н.в.)&lt;/li&gt;&lt;li&gt;SRX: GMT166 (с 07.2009 по н.в.); GMT265 (с 06.2005 по 02.2009)&lt;/li&gt;&lt;li&gt;XTS: P1LL (с 05.2012 по н.в.)&lt;/li&gt;&lt;li&gt;DTS: 2006–2011&lt;/li&gt;&lt;/ul&gt;Chevrolet&lt;ul&gt;&lt;li&gt;Aveo: G1JC (с 11.2010 по н.в.; с 03.2014 по н.в.); G1SC (с 11.2010 по 05.2018); T250 (с 03.2014 по н.в.)&lt;/li&gt;&lt;li&gt;Captiva: C100 (с 06.2006 по 2019)&lt;/li&gt;&lt;li&gt;Cobalt: G1LC (с 02.2013 по н.в.)&lt;/li&gt;&lt;li&gt;Cruze: D1JC (с 06.2014 по н.в.); D1SC (с 10.2008 по 03.2014); D1WC (с 06.2014 по н.в.)&lt;/li&gt;&lt;li&gt;Express: GMT610 (с 07.2002 по н.в.; с 06.2014 по н.в.)&lt;/li&gt;&lt;li&gt;Malibu: V300 (с 07.2010 по 06.2014)&lt;/li&gt;&lt;li&gt;Matiz: M100 (с 06.2014 по н.в.); M200 (с 03.2014 по н.в.)&lt;/li&gt;&lt;li&gt;Orlando: D1NC (с 06.2014 по н.в.); J309 (с 09.2010 по 12.2017)&lt;/li&gt;&lt;li&gt;Silverado: K2XC (с 06.2014 по н.в.)&lt;/li&gt;&lt;li&gt;Spark: M1JC (с 07.2009 по н.в.)&lt;/li&gt;&lt;li&gt;Suburban: GMT931 (с 03.2006 по 07.2008)&lt;/li&gt;&lt;li&gt;Tahoe: G1UC (с 01.2011 по н.в.)&lt;/li&gt;&lt;li&gt;Trax: G1UC (с 03.2014 по н.в.; с 03.2012 по н.в.)&lt;/li&gt;&lt;li&gt;Tracker: G1UC (с 01.2014 по н.в.)&lt;/li&gt;&lt;li&gt;Avalanche: 2007–2013&lt;/li&gt;&lt;li&gt;Camaro: с 2010 по н.в.&lt;/li&gt;&lt;li&gt;HHR: 2006–2011&lt;/li&gt;&lt;li&gt;Impala: 2008–2012&lt;/li&gt;&lt;li&gt;Traverse: 2009–2012&lt;/li&gt;&lt;/ul&gt;GMC&lt;ul&gt;&lt;li&gt;Savana Cargo: GMT610 (с 07.2002 по н.в.)&lt;/li&gt;&lt;li&gt;Savana: GMT610 (с 07.2002 по 01.2012)&lt;/li&gt;&lt;li&gt;Sierra: GMT902 (с 10.2006 по н.в.); K2XG (с 04.2013 по 06.2019); 2007–2019&lt;/li&gt;&lt;li&gt;Yukon: GMT922 (с 12.2005 по н.в.); K2UG (с 03.2014 по н.в.); 2007–2019&lt;/li&gt;&lt;li&gt;Acadia: 2009–2019&lt;/li&gt;&lt;/ul&gt;Hummer&lt;ul&gt;&lt;li&gt;H2: H2 (с 04.2002 по 12.2008); 2002–2010&lt;/li&gt;&lt;li&gt;H3: GMT345 (с 03.2005 по 01.2012)&lt;/li&gt;&lt;/ul&gt;Opel&lt;ul&gt;&lt;li&gt;Antara: C105 (с 08.2006 по н.в.)&lt;/li&gt;&lt;li&gt;Astra: с 2009 по н.в.&lt;/li&gt;&lt;li&gt;Mokka: G1UO (с 06.2012 по 08.2015)&lt;/li&gt;&lt;/ul&gt;Артикулы&lt;br/&gt;&lt;br/&gt;13581561, 22853740, 20922901, 25809220, 13598773, 25789964, 13598771, 20923680, 13598772, 13581558, 13586335, 22854866</description>
+        <param name="Партномер">25789964</param>
+        <param name="OEM-номер">25789964</param>
+        <param name="Тип Ozon">Датчик автомобильный</param>
+      </offer>
+      <offer id="84176746" available="true">
+        <name>Амортизаторы задние Cadillac CT6 23405720</name>
+        <categoryId>10</categoryId>
+        <price>18000</price>
+        <oldprice>26100</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854918841.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854907899.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854918742.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-g/21854913568.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854909084.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854914239.jpg</picture>
+        <weight>4.400</weight>
+        <dimensions>12.0/15.0/89.0</dimensions>
+        <description>Амортизаторы задние Cadillac CT6 &lt;/strong&gt; Верните вашему Cadillac CT6 первозданную плавность хода, представительский комфорт и безупречную управляемость. Предлагаем абсолютно новые амортизаторы General Motors с адаптивной системой регулировки жесткости подвески Magnetic Ride Control. Больше не нужно ждать долгую доставку под заказ — детали находятся на нашем складе и готовы к установке. &lt;strong&gt;Технические характеристики и применимость:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Марка и модель:&lt;/strong&gt; Cadillac CT6 (первое поколение)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Тип привода:&lt;/strong&gt; Полный привод (AWD / 4WD)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Подвеска:&lt;/strong&gt; Адаптивная электронная (Magnetic Ride Control)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Состояние:&lt;/strong&gt; &lt;/li&gt; &lt;li&gt;&lt;strong&gt;Комплектация:&lt;/strong&gt; В наличии задняя и передняя ось (продажа комплектом или по отдельности)&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Каталожные номера деталей (OEM):&lt;/strong&gt; &lt;strong&gt;Задние амортизаторы (AWD):&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;23405720&lt;/strong&gt; (Основной артикул задней оси для версий с полным приводом)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;84239993&lt;/strong&gt; (Взаимозаменяемый кросс-номер)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;84130116&lt;/strong&gt; (Дополнительный номер GM&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Почему стоит выбрать амортизаторы GM:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Отсутствие ошибок по электронике:&lt;/strong&gt; Бортовой компьютер и датчики положения кузова мгновенно распознают новые стойки. Это полностью исключает появление ошибок подвески на приборной панели.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Безопасность полного привода:&lt;/strong&gt; Новые амортизаторы гарантируют максимальное и стабильное пятно контакта всех четырех колес с дорогой, что критически важно для правильной работы системы AWD при резких маневрах и торможении.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Максимальный рабочий ресурс:&lt;/strong&gt; Заводское качество сборки, усиленные сальники и магнитореологическая жидкость обеспечивают долговечность узла даже при сильных температурных перепадах и на плохом дорожном покрытии.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Идеальный монтаж:&lt;/strong&gt; Полное совпадение геометрии, верхних опор и штатных электрических разъемов подключения. Стойки встают на свои места без каких-либо доработок.&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Профессиональная установка с гарантией:&lt;/strong&gt;. Вам не придется искать проверенное СТО и рисковать качеством монтажа сложной адаптивной подвески. Вы можете установить купленные амортизаторы в нашем специализированном сервисе Cadillac.  &lt;/strong&gt;</description>
+        <param name="Партномер">23405720</param>
+        <param name="OEM-номер">23405720</param>
+        <param name="Тип Ozon">Запчасти автомобильные</param>
+      </offer>
+      <offer id="84176717" available="true">
+        <name>Тяга рулевая Cadillac Escalade 3 19178561</name>
+        <categoryId>17</categoryId>
+        <price>6600</price>
+        <oldprice>9570</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854917917.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854914440.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-p/21854908681.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854908272.jpg</picture>
+        <weight>1.000</weight>
+        <dimensions>8.0/9.0/36.0</dimensions>
+        <description>Тяга рулевая Cadillac Escalade и Chevrolet Tahoe 2006-2014. OEM-номер детали 19178561.</description>
+        <param name="Партномер">19178561</param>
+        <param name="OEM-номер">19178561</param>
+        <param name="Тип Ozon">Тяга рулевая</param>
+      </offer>
+      <offer id="86818834" available="true">
+        <name>Лягушка Cadillac Escalade/Tahoe 3 25981009</name>
+        <categoryId>19</categoryId>
+        <price>5625</price>
+        <oldprice>7313</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854912396.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854923245.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854910598.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854909996.jpg</picture>
+        <weight>0.100</weight>
+        <dimensions>4.0/8.0/12.0</dimensions>
+        <description>Концевик педали тормоза для Cadillac Escalade и Chevrolet Tahoe 2006-2014. 
+
+OEM-номер детали 25981009</description>
+        <param name="Партномер">25981009</param>
+        <param name="OEM-номер">25981009</param>
+        <param name="Тип Ozon">Датчик автомобильный</param>
+      </offer>
+      <offer id="84176740" available="true">
+        <name>Датчик давления масла Cadillac Escalade Tahoe 3 12673134</name>
+        <categoryId>19</categoryId>
+        <price>6375</price>
+        <oldprice>8288</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854915984.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854918615.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854918417.jpg</picture>
+        <weight>0.030</weight>
+        <dimensions>3.0/3.0/6.0</dimensions>
+        <description>Датчик давления масла на Cadillac Escalade, Chevrolet Tahoe 2010-2014. OEM-номер детали 12673134</description>
+        <param name="Партномер">12673134</param>
+        <param name="OEM-номер">12673134</param>
+        <param name="Тип Ozon">Датчик автомобильный</param>
+      </offer>
+      <offer id="84176891" available="true">
+        <name>Прокладка передней крышки двигателя Escalade/Tahoe 3 ZBG-904</name>
+        <categoryId>18</categoryId>
+        <price>4500</price>
+        <oldprice>5850</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-e/21854923358.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854910751.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854917084.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854917721.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854909792.jpg</picture>
+        <weight>0.020</weight>
+        <dimensions>2.0/8.0/10.0</dimensions>
+        <description>ОЕМ-номер 12633904. &lt;strong&gt;Прокладка передней крышки двигателя&lt;/strong&gt; гарантирует полную герметичность узла. Она разработана для легендарных американских внедорожников V8. Подходит для автомобилей на платформах GMT800 и GMT900. Период выпуска моделей составляет с 2000 по 2013 годы. Главные преимущества детали: &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Идеальная заводская геометрия.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Полное совпадение крепежных отверстий.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Премиальный эластичный материал основы.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Стойкость к экстремальному нагреву.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Надежная защита от масляных потеков.&lt;/strong&gt;&lt;/li&gt; &lt;/ul&gt; Деталь создана строго по стандартам General Motors. Она эффективно предотвращает утечки моторного масла. Защищает подкапотное пространство от скопления грязи. Прокладка идеально подходит для Cadillac Escalade. Подходит для Chevrolet Tahoe и GMC Yukon. Если вы не нашли нужную деталь в каталоге, просто напишите нам наименование или артикул необходимых вам запчастей — мы оперативно проверим их наличие на складе. &lt;strong&gt;. &lt;/strong&gt;</description>
+        <param name="Партномер">ZBG-904</param>
+        <param name="OEM-номер">ZBG-904</param>
+        <param name="Тип Ozon">Прокладка двигателя</param>
+      </offer>
+      <offer id="84176854" available="true">
+        <name>Колодки тормозные передние HI Q Cadillac Escalade/Tahoe 3 SP1561</name>
+        <categoryId>16</categoryId>
+        <price>3420</price>
+        <oldprice>4959</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854916850.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854908439.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854915777.jpg</picture>
+        <weight>2.200</weight>
+        <dimensions>8.0/10.0/24.0</dimensions>
+        <description>Колодки тормозные передние для Cadillac Escalade и Chevrolet Tahoe 2006-2020</description>
+        <param name="Партномер">SP1561</param>
+        <param name="OEM-номер">SP1561</param>
+        <param name="Тип Ozon">Колодки тормозные</param>
+      </offer>
+      <offer id="84176664" available="true">
+        <name>Колодки тормозные задние Cadillac Escalade 4 Tahoe 4 84176464</name>
+        <categoryId>16</categoryId>
+        <price>7200</price>
+        <oldprice>10440</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854922844.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854909274.jpg</picture>
+        <weight>1.500</weight>
+        <dimensions>6.0/9.0/16.0</dimensions>
+        <description>Задние тормозные колодки для Cadillac Escalade и Chevrolet Tahoe 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 OEM-номер детали 14D1194CHF1, 19387594, 84176464, 1711228, 23135903, 23164777, 23453018, 19286008, 19329677, 23112025, 25949454, 15945636, 15792633, 19159252. Если вы не нашли нужную деталь в каталоге, просто напишите нам наименование или артикул необходимых вам запчастей — мы оперативно проверим их наличие на складе.</description>
+        <param name="Партномер">84176464</param>
+        <param name="OEM-номер">84176464</param>
+        <param name="Тип Ozon">Колодки тормозные</param>
+      </offer>
+      <offer id="84176756" available="true">
+        <name>Задние колодки Cadillac XT6 XT5 847941110</name>
+        <categoryId>16</categoryId>
+        <price>6000</price>
+        <oldprice>8700</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854908020.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854915865.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854916975.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854921224.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854916649.jpg</picture>
+        <weight>1.050</weight>
+        <dimensions>6.0/17.0/26.0</dimensions>
+        <description>Задние тормозные диски для Cadillac XT5 и XT6 2021-2024. OEM-номер детали 84794110</description>
+        <param name="Партномер">847941110</param>
+        <param name="OEM-номер">847941110</param>
+        <param name="Тип Ozon">Колодки тормозные</param>
+      </offer>
+      <offer id="84176751" available="true">
+        <name>Тормозные диски Cadillac Escalade/Tahoe 3 23144340</name>
+        <categoryId>16</categoryId>
+        <price>12000</price>
+        <oldprice>17400</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854909218.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854919061.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854918396.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854922463.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854923033.jpg</picture>
+        <weight>12.300</weight>
+        <dimensions>13.0/39.0/39.0</dimensions>
+        <description>Тормозные диски для Cadillac Escalade и Chevrolet Tahoe 2006-2020 OEM-номер детали 23144340. Передние. Оптовикам будет оптовая цена.</description>
+        <param name="Партномер">23144340</param>
+        <param name="OEM-номер">23144340</param>
+        <param name="Тип Ozon">Диск тормозной</param>
+      </offer>
+      <offer id="84176724" available="true">
+        <name>Передний амортизатор Cadillac SRX 2010-2016 22993799</name>
+        <categoryId>17</categoryId>
+        <price>18000</price>
+        <oldprice>26100</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854908917.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854918904.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854918865.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854912087.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854914591.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854914386.jpg</picture>
+        <weight>6.000</weight>
+        <dimensions>21.0/19.0/80.0</dimensions>
+        <description>Передние амортизаторы Cadillac SRX 2010-2016. OEM-номер детали 22993799</description>
+        <param name="Партномер">22993799</param>
+        <param name="OEM-номер">22993799</param>
+        <param name="Тип Ozon">Амортизатор подвески</param>
+      </offer>
+      <offer id="84176727" available="true">
+        <name>Ремень приводной Cadillac Escalade 4 12626076</name>
+        <categoryId>18</categoryId>
+        <price>6000</price>
+        <oldprice>8700</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854914849.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-p/21854910481.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854912089.jpg</picture>
+        <weight>0.500</weight>
+        <dimensions>7.0/13.0/14.0</dimensions>
+        <description>Ремень приводной для Cadillac Escalade и Chevrolet Tahoe 2014-2020. OEM-номер детали 12626076</description>
+        <param name="Партномер">12626076</param>
+        <param name="OEM-номер">12626076</param>
+        <param name="Тип Ozon">Ремень приводной</param>
+      </offer>
+      <offer id="84176779" available="true">
+        <name>Верхний рычаг Escalade Tahoe 4 84628488 левый</name>
+        <categoryId>17</categoryId>
+        <price>14400</price>
+        <oldprice>20880</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-0/21854909952.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854920951.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854916321.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854912928.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-0/21854917548.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854922088.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854910527.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-p/21854919877.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854912291.jpg</picture>
+        <weight>2.300</weight>
+        <dimensions>4.0/32.0/35.0</dimensions>
+        <description>Рычаг передней подвески верхний для Cadillac Escalade и Chevrolet Tahoe 2015-2020 Номера 84628487, 84628488 Верхние передние рычаги подвески (в сборе с шаровой опорой и сайлентблоками) для рамных внедорожников Cadillac Escalade и Chevrolet Tahoe (4 поколение, 2015–2020 гг.). &lt;strong&gt;Преимущества рычагов GM:&lt;/strong&gt; &lt;strong&gt;100% заводская геометрия:&lt;/strong&gt; Рычаги устанавливаются строго в штатные места, гарантируя идеальный вывод углов развала и схождения колес на стенде регулировки. &lt;strong&gt;Премиальный ресурс шаровой опоры:&lt;/strong&gt; Палец шаровой изготовлен из высокопрочной легированной стали, а эластичный пыльник надежно защищает узел от попадания влаги и песка. &lt;strong&gt;Фирменные сайлентблоки:&lt;/strong&gt; Специальный состав резины эффективно гасит мелкие дорожные вибрации и удары, не дубеет на морозе и не отслоится от металлической обоймы через несколько месяцев. &lt;strong&gt;Надежность конструкции:&lt;/strong&gt; Прочный кованый каркас рычага устойчив к жестким ударам на плохом дорожном покрытии. &lt;strong&gt;Совместимость по автомобилям (4 поколение, платформа GMT K2XX):&lt;/strong&gt;. Рычаги предназначены для моделей следующих годов выпуска: &lt;strong&gt;2015, 2016, 2017, 2018, 2019, 2020&lt;/strong&gt;. &lt;strong&gt;Cadillac Escalade / Escalade ESV&lt;/strong&gt; (Luxury, Premium Luxury, Platinum) &lt;strong&gt;Chevrolet Tahoe&lt;/strong&gt; (LT, LTZ, Premier) &lt;strong&gt;GMC Yukon / Yukon XL / Denali&lt;/strong&gt; &lt;strong&gt;Каталожные номера для поиска (OEM):&lt;/strong&gt; &lt;strong&gt;Рычаг передний верхний ЛЕВЫЙ (Водительская сторона):&lt;/strong&gt;Каталожный номер GM: &lt;strong&gt;84628487. &lt;/strong&gt;Взаимозаменяемые кросс-номера: 23231393, 23412582, 84083753 &lt;strong&gt;Рычаг передний верхний ПРАВЫЙ (Пассажирская сторона):&lt;/strong&gt;Каталожный номер GM: &lt;strong&gt;84628488. &lt;/strong&gt;Взаимозаменяемые кросс-номера: 23231394, 23412583, 84083754 Если вы не нашли нужную деталь в каталоге, просто напишите нам наименование или артикул необходимых вам запчастей — мы оперативно проверим их наличие на складе. &lt;strong&gt;. &lt;/strong&gt;</description>
+        <param name="Партномер">84628487</param>
+        <param name="OEM-номер">84628487</param>
+        <param name="Тип Ozon">Рычаг рулевого управления</param>
+      </offer>
+      <offer id="84176671" available="true">
+        <name>Клапан вентиляции топливного бака Escalade/Tahoe 3 15109431</name>
+        <categoryId>20</categoryId>
+        <price>11250</price>
+        <oldprice>14625</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854914255.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854916751.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854912174.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854919282.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-0/21854907936.jpg</picture>
+        <weight>1.600</weight>
+        <dimensions>15.0/25.0/30.0</dimensions>
+        <description>Клапан вентиляции топливного бака для Cadillac Escalade и Chevrolet Tahoe. OEM-номер детали 15109431</description>
+        <param name="Партномер">15109431</param>
+        <param name="OEM-номер">15109431</param>
+        <param name="Тип Ozon">Клапан топливный</param>
+      </offer>
+      <offer id="84176762" available="true">
+        <name>Передний амортизатор Cadillac CT6 84130114</name>
+        <categoryId>17</categoryId>
+        <price>18000</price>
+        <oldprice>26100</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854910414.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854911467.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854921359.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854914067.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854914700.jpg</picture>
+        <weight>4.500</weight>
+        <dimensions>15.0/16.0/70.0</dimensions>
+        <description>Передние амортизаторы Cadillac CT6 Подходят на 2-Matic OEM-номер детали 84130114</description>
+        <param name="Партномер">84130114</param>
+        <param name="OEM-номер">84130114</param>
+        <param name="Тип Ozon">Амортизатор подвески</param>
+      </offer>
+      <offer id="84176710" available="true">
+        <name>Сальник переднего моста Escalade Tahoe 3 22761722</name>
+        <categoryId>24</categoryId>
+        <price>3180</price>
+        <oldprice>4611</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854912836.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-g/21854911300.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854910437.jpg</picture>
+        <weight>0.100</weight>
+        <dimensions>3.0/7.0/10.0</dimensions>
+        <description>Сальник переднего моста для Cadillac Escalade и Chevrolet Tahoe 2006-2020. OEM-номер детали 22761722</description>
+        <param name="Партномер">22761722</param>
+        <param name="OEM-номер">22761722</param>
+        <param name="Тип Ozon">Сальник редуктора</param>
+      </offer>
+      <offer id="84176732" available="true">
+        <name>Датчик давления масла Cadillac Escalade Tahoe 3 12637356</name>
+        <categoryId>19</categoryId>
+        <price>6375</price>
+        <oldprice>8288</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-e/21854907914.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854920315.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854920785.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854911379.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854921125.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854916633.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854914429.jpg</picture>
+        <weight>0.210</weight>
+        <dimensions>3.0/3.0/5.0</dimensions>
+        <description>&lt;strong&gt;Датчик давления масла для Cadillac Escalade и Chevrolet Tahoe (2014–2020)&lt;/strong&gt; &lt;strong&gt;Технические характеристики и применимость:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Марка и модель:&lt;/strong&gt; Cadillac Escalade (IV поколение), Chevrolet Tahoe (IV поколение, кузов GMTK2XX)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Совместимость с двигателями:&lt;/strong&gt; Подходит для моторов V8 объемом 5.3L (L83) и 6.2L (L86 / LT1 / L87)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Год выпуска автомобиля:&lt;/strong&gt; 2014, 2015, 2016, 2017, 2018, 2019, 2020&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Состояние:&lt;/strong&gt; Абсолютно новая деталь в заводской упаковке&lt;/li&gt; &lt;li&gt;&lt;strong&gt;OEM-номер детали детали (OEM):&lt;/strong&gt; 12637356&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Официальные заменяющие кросс-номера (GM / ACDelco):&lt;/strong&gt;. Концерн General Motors периодически обновляет артикулы деталей. Данный датчик полностью взаимозаменяем со следующими номерами: &lt;ul&gt; &lt;li&gt;&lt;strong&gt;12673134&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;12621234&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;D1846A&lt;/strong&gt; (Каталожный номер ACDelco)&lt;/li&gt; &lt;/ul&gt; &lt;/strong&gt;</description>
+        <param name="Партномер">12637356</param>
+        <param name="OEM-номер">12637356</param>
+        <param name="Тип Ozon">Датчик автомобильный</param>
+      </offer>
+      <offer id="84176687" available="true">
+        <name>Подушка двигателя Cadillac Escalade 3 15854939</name>
+        <categoryId>18</categoryId>
+        <price>14063</price>
+        <oldprice>18282</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854922417.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854910522.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854918123.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854912643.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854910382.jpg</picture>
+        <weight>2.790</weight>
+        <dimensions>20.0/20.0/21.0</dimensions>
+        <description>&lt;em&gt;Опора (подушка) двигателя для полноразмерных американских внедорожников концерна General Motors.&lt;/em&gt; &lt;strong&gt;Применяемость (для двигателей V8 5.3L, 6.0L, 6.2L):&lt;/strong&gt; &lt;ul&gt;&lt;li&gt;&lt;em&gt;&lt;/em&gt;&lt;strong&gt;Cadillac Escalade 3 поколения&lt;/strong&gt;&lt;em&gt; (выпуск с 2006 по 2014 год) — кузова GMT900 / ESV / EXT.&lt;/em&gt;&lt;/li&gt;&lt;li&gt;&lt;em&gt;&lt;/em&gt;&lt;strong&gt;Chevrolet Tahoe 3 поколения&lt;/strong&gt;&lt;em&gt; (выпуск с 2006 по 2014 год).&lt;/em&gt;&lt;/li&gt;&lt;li&gt;&lt;em&gt;Также подходит для соплатформенных: &lt;/em&gt;&lt;strong&gt;GMC Yukon&lt;/strong&gt;&lt;em&gt;, &lt;/em&gt;&lt;strong&gt;Chevrolet Suburban&lt;/strong&gt;&lt;em&gt;, &lt;/em&gt;&lt;strong&gt;Silverado&lt;/strong&gt;&lt;em&gt;, &lt;/em&gt;&lt;strong&gt;Avalanche&lt;/strong&gt;&lt;em&gt;.&lt;/em&gt;&lt;/li&gt;&lt;/ul&gt; &lt;em&gt;Диски и элементы подвески часто меняют парами, но подушки двигателя можно менять поштучно. Данная опора универсальная — подходит как на левую (водительскую), так и на правую (пассажирскую) сторону.&lt;/em&gt; &lt;strong&gt;Номера деталей (OEM GM):&lt;/strong&gt; &lt;ul&gt;&lt;li&gt;&lt;em&gt;&lt;/em&gt;&lt;strong&gt;Основной артикул:&lt;/strong&gt;&lt;em&gt; 15854939&lt;/em&gt;&lt;/li&gt;&lt;li&gt;&lt;em&gt;&lt;/em&gt;&lt;strong&gt;Официальные кросс-номера замен GM:&lt;/strong&gt;&lt;em&gt; 25845446, 23282424, 22188497, 15854941&lt;/em&gt;&lt;/li&gt;&lt;li&gt;&lt;em&gt;&lt;/em&gt;&lt;strong&gt;Код ACDelco:&lt;/strong&gt;&lt;em&gt; 21997117 / 2199-7117&lt;/em&gt;&lt;/li&gt;&lt;/ul&gt; &lt;em&gt;Если вы не нашли нужную деталь в каталоге, просто напишите нам наименование или артикул необходимых вам запчастей — мы оперативно проверим их наличие на складе. &lt;/em&gt;&lt;strong&gt;. &lt;/strong&gt;&lt;em&gt;&lt;/em&gt;</description>
+        <param name="Партномер">15854939</param>
+        <param name="OEM-номер">15854939</param>
+        <param name="Тип Ozon">Опора двигателя</param>
+      </offer>
+      <offer id="84176682" available="true">
+        <name>Подушка двигателя Chevrolet Trailblazer 15062381</name>
+        <categoryId>18</categoryId>
+        <price>15000</price>
+        <oldprice>19500</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854909108.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854908074.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854913417.jpg</picture>
+        <weight>1.600</weight>
+        <dimensions>12.0/14.0/16.0</dimensions>
+        <description>Опора двигателя для Chevrolet Trailblazer 2002-2009. OEM-номер детали 15062381</description>
+        <param name="Партномер">15062381</param>
+        <param name="OEM-номер">15062381</param>
+        <param name="Тип Ozon">Опора двигателя</param>
+      </offer>
+      <offer id="84176658" available="true">
+        <name>Стойка стабилизатора Cadillac SRX 20984481</name>
+        <categoryId>17</categoryId>
+        <price>2400</price>
+        <oldprice>3480</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854910353.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854921016.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854914224.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854917720.jpg</picture>
+        <weight>0.400</weight>
+        <dimensions>5.0/6.0/32.0</dimensions>
+        <description>Стойка стабилизатора переднего для Cadillac SRX 2009-2016. OEM-номер детали 20984481</description>
+        <param name="Партномер">20984481</param>
+        <param name="OEM-номер">20984481</param>
+        <param name="Тип Ozon">Стойка стабилизатора</param>
+      </offer>
+      <offer id="84176817" available="true">
+        <name>Задний дворник Cadillac Escalade 2 1527756</name>
+        <categoryId>25</categoryId>
+        <price>2040</price>
+        <oldprice>2958</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854922152.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854917808.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854922641.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-g/21854907772.jpg</picture>
+        <weight>0.500</weight>
+        <dimensions>6.0/8.0/55.0</dimensions>
+        <description>Поводок заднего дворника для Cadillac Escalade и Chevrolet Tahoe 2006-2014. OEM-номер детали 1527756</description>
+        <param name="Партномер">1527756</param>
+        <param name="OEM-номер">1527756</param>
+        <param name="Тип Ozon">Трапеция стеклоочистителя</param>
+      </offer>
+      <offer id="84176654" available="true">
+        <name>Передние амортизаторы Cadillac CTS 2007-2014 19302773</name>
+        <categoryId>17</categoryId>
+        <price>24000</price>
+        <oldprice>34800</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854918298.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854912939.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854918795.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854913378.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854914484.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854917245.jpg</picture>
+        <weight>4.400</weight>
+        <dimensions>17.0/16.0/82.0</dimensions>
+        <description>Передний амортизатор для Cadillac CTS 2007-2014 (Кадиллак ЦТС 2) Премиальный передний амортизатор (стойка подвески) для седанов и купе Cadillac CTS 2 поколения (2007–2014 гг.). Обеспечивает восстановление эталонной управляемости, устраняет раскачку кузова, крены в поворотах и гарантирует мягкость хода. &lt;strong&gt;Преимущества детали:&lt;/strong&gt; &lt;strong&gt;Заводские рабочие характеристики:&lt;/strong&gt; Амортизатор обладает строго рассчитанными параметрами сжатия и отбоя, адаптированными под развесовку и массу кузова Cadillac CTS. &lt;strong&gt;Максимальная долговечность:&lt;/strong&gt; Многослойное хромирование штока, усиленные сальники и морозостойкое гидравлическое масло защищают узел от протечек и стабильно работают в суровых зимних условиях. &lt;strong&gt;Заводская геометрия:&lt;/strong&gt; Все посадочные места, нижний сайлентблок, чашка пружины и крепления тормозных шлангов/датчиков ABS на 100% соответствуют заводским. Никаких доработок при установке на сервисе не требуется. &lt;strong&gt;Совместимость по автомобилям (2 поколение, платформа Sigma II):&lt;/strong&gt;. Подходит для автомобилей следующих годов выпуска: &lt;strong&gt;2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014&lt;/strong&gt;. &lt;strong&gt;Cadillac CTS&lt;/strong&gt; (Седан, Купе, Универсал) Для моторов: 2.8L, 3.0L, 3.6L V6 &lt;strong&gt;Каталожные номера для сверки (OEM):&lt;/strong&gt; &lt;strong&gt;Артикулы GM / ACDelco:&lt;/strong&gt;19302773, 19256660, 20815250, 25821217, 25821218, 506-691 &lt;/strong&gt;</description>
+        <param name="Партномер">19302773</param>
+        <param name="OEM-номер">19302773</param>
+        <param name="Тип Ozon">Амортизатор подвески</param>
+      </offer>
+      <offer id="84176709" available="true">
+        <name>Рычаги передние Jeep Grand Cherokee 5 WL 2021-2025 68375788AC</name>
+        <categoryId>17</categoryId>
+        <price>18000</price>
+        <oldprice>26100</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854911312.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854922105.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854914013.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854907894.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854918748.jpg</picture>
+        <weight>1.680</weight>
+        <dimensions>7.0/32.0/30.0</dimensions>
+        <description>&lt;em&gt;Рычаги передние верхние для Jeep Grand Cherokee WL 2021-2025 правый. &lt;/em&gt; &lt;em&gt;OEM-номер детали 68375788AC&lt;/em&gt;</description>
+        <param name="Партномер">68375788AC</param>
+        <param name="OEM-номер">68375788AC</param>
+        <param name="Тип Ozon">Рычаг рулевого управления</param>
+      </offer>
+      <offer id="84176761" available="true">
+        <name>Передний тормозной диск Cadillac Escalade 5 13553983</name>
+        <categoryId>16</categoryId>
+        <price>12000</price>
+        <oldprice>17400</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854918762.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854913590.jpg</picture>
+        <weight>6.200</weight>
+        <dimensions>10.0/36.0/36.0</dimensions>
+        <description>&lt;em&gt;Передний тормозной диск для Cadillac Escalade и Chevrolet Tahoe 2021-2025. &lt;/em&gt; &lt;em&gt; OEM-номер детали 13553983&lt;/em&gt;</description>
+        <param name="Партномер">13553983</param>
+        <param name="OEM-номер">13553983</param>
+        <param name="Тип Ozon">Диск тормозной</param>
+      </offer>
+      <offer id="84176733" available="true">
+        <name>Опора переднего амортизатора Cadillac Escalade 3 15840282</name>
+        <categoryId>17</categoryId>
+        <price>8400</price>
+        <oldprice>12180</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854909074.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854914263.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854917932.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854914412.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854908690.jpg</picture>
+        <weight>1.300</weight>
+        <dimensions>10.0/18.0/19.0</dimensions>
+        <description>Опора переднего амортизатора для Cadillac Escalade и Chevrolet Tahoe 2006-2014. OEM-номер детали 15840282</description>
+        <param name="Партномер">15840282</param>
+        <param name="OEM-номер">15840282</param>
+        <param name="Тип Ozon">Опора амортизатора</param>
+      </offer>
+      <offer id="84176712" available="true">
+        <name>Ступица Geely Monjaro 4048088300</name>
+        <categoryId>17</categoryId>
+        <price>8400</price>
+        <oldprice>12180</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854908286.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854912365.jpg</picture>
+        <weight>5.200</weight>
+        <dimensions>14.0/24.0/24.0</dimensions>
+        <description>Ступица передняя/задняя для Geely Monjaro OEM-номер детали 4048088300.</description>
+        <param name="Партномер">4048088300</param>
+        <param name="OEM-номер">4048088300</param>
+        <param name="Тип Ozon">Ступица</param>
+      </offer>
+      <offer id="84176793" available="true">
+        <name>Втулка стабилизатора Cadillac Escalade/Tahoe 3 15124516</name>
+        <categoryId>17</categoryId>
+        <price>1920</price>
+        <oldprice>2784</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854923238.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-0/21854910564.jpg</picture>
+        <weight>0.100</weight>
+        <dimensions>6.0/7.0/7.0</dimensions>
+        <description>Втулки стабилизатора для Cadillac Escalade и Chevrolet Tahoe 2006-2020. Передние. OEM-номер детали 15124516</description>
+        <param name="Партномер">15124516</param>
+        <param name="OEM-номер">15124516</param>
+        <param name="Тип Ozon">Втулка стабилизатора</param>
+      </offer>
+      <offer id="84176723" available="true">
+        <name>Передний амортизатор Cadillac XT5 2016-2019 84018476</name>
+        <categoryId>17</categoryId>
+        <price>24000</price>
+        <oldprice>34800</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854909978.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854915990.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854918727.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854918456.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854923393.jpg</picture>
+        <weight>4.500</weight>
+        <dimensions>14.0/16.0/60.0</dimensions>
+        <description>&lt;em&gt;Передние амортизаторы Cadillac XT5 и GMC Acadia 2016-2019. OEM-номер детали 84018476 ЛЕВЫЙ &lt;/em&gt;</description>
+        <param name="Партномер">84018476</param>
+        <param name="OEM-номер">84018476</param>
+        <param name="Тип Ozon">Амортизатор подвески</param>
+      </offer>
+      <offer id="84176862" available="true">
+        <name>Молдинг противотуманных фар Cadillac Escalade 5 87829992</name>
+        <categoryId>10</categoryId>
+        <price>9375</price>
+        <oldprice>12188</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854910757.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-e/21854917094.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854917654.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854909803.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854916831.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-e/21854908454.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854915772.jpg</picture>
+        <weight>0.470</weight>
+        <dimensions>5.0/10.0/40.0</dimensions>
+        <description>Молдинг противотуманной фары переднего бампера для Cadillac Escalade 2021-2025 (Левый, Хром) OEM-номер детали 87829992, 84648820 Абсолютно новый хромированный молдинг (верхняя рамка ПТФ) переднего бампера с левой стороны (водительская сторона) для Cadillac Escalade 5 поколения (платформа GMT T1XX). Без дефектов, царапин и сколов. &lt;strong&gt;Преимущества новой детали:&lt;/strong&gt; &lt;strong&gt;Безупречный внешний вид:&lt;/strong&gt; Идеальное зеркальное покрытие без микроцарапин, потертостей и следов эксплуатации. &lt;strong&gt;100% заводская геометрия:&lt;/strong&gt; Молдинг встает в пазы бампера идеально ровно, с сохранением заводских зазоров. Никакого люфта и щелей. &lt;strong&gt;Целостность крепежа:&lt;/strong&gt; Все пластиковые защелки и направляющие абсолютно новые, гибкие и прочные. Деталь жестко фиксируется и не отвалится на трассе или при мойке высокого давления. &lt;strong&gt;Максимальная долговечность:&lt;/strong&gt; Настоящий заводской хром GM устойчив к зимним реагентам, солям и агрессивной химии. Не пожелтеет и не отслоится через несколько месяцев. &lt;strong&gt;Совместимость по автомобилям:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Марка и модель:&lt;/strong&gt; Cadillac Escalade / Escalade ESV (5 поколение)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Года выпуска:&lt;/strong&gt; 2021, 2022, 2023, 2024, 2025&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Комплектации:&lt;/strong&gt; Luxury, Premium Luxury, Premium Luxury Platinum&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Сторона установки:&lt;/strong&gt; Передний бампер, левая сторона (Front Driver Side / Водительская сторона)&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Каталожные номера (OEM / Кросс-номера):&lt;/strong&gt;. Деталь полностью взаимозаменяема и соответствует следующим артикулам General Motors: &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Текущий OEM-номер GM:&lt;/strong&gt; 87829992&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Предыдущий / замененный OEM-номер GM:&lt;/strong&gt; 84648820&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Американский индекс Partslink:&lt;/strong&gt; GM1038294 (а также кросс-код GM1038295)&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Технические характеристики:&lt;/strong&gt; &lt;strong&gt;Состояние:&lt;/strong&gt; Новое (в заводской упаковке) &lt;strong&gt;Производитель:&lt;/strong&gt; General Motors (GM) &lt;strong&gt;Материал:&lt;/strong&gt; Ударопрочный ABS-пластик &lt;strong&gt;Цвет/Покрытие:&lt;/strong&gt; Глянцевый хром (Chrome Gloss) &lt;strong&gt;Тип установки:&lt;/strong&gt; В штатные места на бампере (на защелки) &lt;/strong&gt;</description>
+        <param name="Партномер">87829992</param>
+        <param name="OEM-номер">87829992</param>
+        <param name="Тип Ozon">Планка фары</param>
+      </offer>
+      <offer id="84176790" available="true">
+        <name>Колодки тормозные передние Dodge Ram 1500 05143350AC</name>
+        <categoryId>16</categoryId>
+        <price>7200</price>
+        <oldprice>10440</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854922861.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854909265.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854908025.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-g/21854915872.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854916977.jpg</picture>
+        <weight>2.800</weight>
+        <dimensions>8.0/12.0/25.0</dimensions>
+        <description>Колодки передние тормозные для Dodge Ram 1500 OEM-номер детали 05143350AC</description>
+        <param name="Партномер">05143350AC</param>
+        <param name="OEM-номер">05143350AC</param>
+        <param name="Тип Ozon">Колодки тормозные</param>
+      </offer>
+      <offer id="84176866" available="true">
+        <name>Ремкомплект скобы переднего супорта GMT900 K2 FRENKIT Cadillac Escalade/Tahoe 2-4 поколение 810136</name>
+        <categoryId>16</categoryId>
+        <price>1800</price>
+        <oldprice>2610</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854921260.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854916653.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854909240.jpg</picture>
+        <weight>0.400</weight>
+        <dimensions>5.0/8.0/9.0</dimensions>
+        <description>&lt;em&gt;Ремкомплект скобы переднего суппорта для Cadillac Escalade и Chevrolet Tahoe 2006-2020&lt;/em&gt;</description>
+        <param name="Партномер">810136</param>
+        <param name="OEM-номер">810136</param>
+        <param name="Тип Ozon">Ремкомплект суппорта</param>
+      </offer>
+      <offer id="84176705" available="true">
+        <name>Помпа водяная Cadillac Escalade 3 2007-2014 12600767</name>
+        <categoryId>21</categoryId>
+        <price>37172</price>
+        <oldprice>48324</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854919188.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854918399.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854922461.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854923018.jpg</picture>
+        <weight>3.710</weight>
+        <dimensions>25.0/30.0/47.0</dimensions>
+        <description>&lt;em&gt;Помпа водяная на Cadillac Escalade 2007-2014&lt;/em&gt; &lt;em&gt;Chevrolet Tahoe 2007-2014&lt;/em&gt; &lt;em&gt;OEM-номер детали 12600767&lt;/em&gt;</description>
+        <param name="Партномер">12600767</param>
+        <param name="OEM-номер">12600767</param>
+        <param name="Тип Ozon">Насос водяной</param>
+      </offer>
+      <offer id="84176822" available="true">
+        <name>Рулевой наконечник Cadillac Escalade 3 15254061</name>
+        <categoryId>17</categoryId>
+        <price>8400</price>
+        <oldprice>12180</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854908951.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854918939.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854918845.jpg</picture>
+        <weight>0.830</weight>
+        <dimensions>8.0/11.0/18.0</dimensions>
+        <description>Рулевой наконечник для Cadillac Escalade и Chevrolet Tahoe 2006-2014. OEM-номер детали 15254061</description>
+        <param name="Партномер">15254061</param>
+        <param name="OEM-номер">15254061</param>
+        <param name="Тип Ozon">Наконечник рулевой</param>
+      </offer>
+      <offer id="84176863" available="true">
+        <name>Молдинг противотуманных фар Cadillac Escalade 5 87829994</name>
+        <categoryId>10</categoryId>
+        <price>9375</price>
+        <oldprice>12188</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854912098.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854914581.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854914398.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854914922.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854910489.jpg</picture>
+        <weight>0.470</weight>
+        <dimensions>5.0/10.0/40.0</dimensions>
+        <description>&lt;strong&gt;Молдинг противотуманной фары Cadillac Escalade 5 Правый&lt;/strong&gt; Хромированный молдинг (окантовка/облицовка) правой противотуманной фары / ходового огня для Cadillac Escalade V поколения. Идеально подходит для восстановления первоначального премиального внешнего вида вашего автомобиля после ДТП или из-за повреждения дорожными реагентами. &lt;strong&gt;Применяемость:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Модель:&lt;/strong&gt; Cadillac Escalade 5 (включая удлиненную версию ESV)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Годы выпуска:&lt;/strong&gt; 2021, 2022, 2023, 2024, 2025, 2026&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Платформа:&lt;/strong&gt; T1XX (GMT1XX)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Комплектация:&lt;/strong&gt; Подходит для версий кузова с заводским хром-пакетом (Luxury, Premium Luxury).&lt;strong&gt;Номера и кросс-коды (OEM GM):&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Основной артикул:&lt;/strong&gt; 87829994&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Устаревший OEM-номер детали замены:&lt;/strong&gt; 84648821&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Международный код (Partslink):&lt;/strong&gt; GM1039294&lt;/li&gt; &lt;/ul&gt; &lt;/strong&gt;</description>
+        <param name="Партномер">87829994</param>
+        <param name="OEM-номер">87829994</param>
+        <param name="Тип Ozon">Планка фары</param>
+      </offer>
+      <offer id="84176791" available="true">
+        <name>Колодки Jeep Grand Cherokee 4 SRT 68144427AA</name>
+        <categoryId>16</categoryId>
+        <price>9600</price>
+        <oldprice>13920</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854912151.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854909921.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854920950.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854916317.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854912948.jpg</picture>
+        <weight>3.000</weight>
+        <dimensions>9.0/12.0/22.0</dimensions>
+        <description>Колодки передние для Jeep Grand Cherokee SRT 2012-2015 OEM-номер детали 68144427AA</description>
+        <param name="Партномер">68144427AA</param>
+        <param name="OEM-номер">68144427AA</param>
+        <param name="Тип Ozon">Колодки тормозные</param>
+      </offer>
+      <offer id="84176711" available="true">
+        <name>Рычаги передние верхние Jeep Grand Cherokee 5 WL 68375789AC</name>
+        <categoryId>17</categoryId>
+        <price>18000</price>
+        <oldprice>26100</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854917543.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854922080.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854910563.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854919751.jpg</picture>
+        <weight>1.670</weight>
+        <dimensions>7.0/32.0/30.0</dimensions>
+        <description>Передний верхний рычаг левый для Jeep Grand Cherokee WL 2021-2025 OEM-номер детали 68375789AC</description>
+        <param name="Партномер">68375789AC</param>
+        <param name="OEM-номер">68375789AC</param>
+        <param name="Тип Ozon">Рычаг рулевого управления</param>
+      </offer>
+      <offer id="84176787" available="true">
+        <name>Стартер Jeep Grand Cherokee 4 WK2 56044736AC</name>
+        <categoryId>19</categoryId>
+        <price>20400</price>
+        <oldprice>29580</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854912254.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-e/21854914286.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854916764.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854912172.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854919532.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854907935.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854910422.jpg</picture>
+        <weight>3.500</weight>
+        <dimensions>12.0/15.0/20.0</dimensions>
+        <description>&lt;strong&gt;Стартер для Jeep Grand Cherokee WK2&lt;/strong&gt; полностью восстанавливает безупречный и мгновенный запуск двигателя. Новый узел эффективно устраняет проблему щелчков реле, медленного прокручивания коленвала и полных отказов запуска в сильный мороз. Высокий пусковой крутящий момент гарантирует стабильное зажигание в любых климатических условиях. Главные преимущества детали: &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Полное восстановление заводских характеристик пуска мотора.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Усиленная внутренняя конструкция обгонной муфты бендикса.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Высокая надежность и прочность втягивающего реле.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Максимальная стойкость к критическим зимним температурам.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Точное совпадение всех монтажных крепежных отверстий.&lt;/strong&gt;. &lt;em&gt;Стартер на Джип Гранд Чероки 56044736AC/17948N/17948/4801253AА/56044736AB/&lt;/em&gt;&lt;/li&gt; &lt;/ul&gt; &lt;em&gt;Dodge Durango 3 поколение 2010–н.в. (WD), любой двигатель (ERB, EZH). Dodge Ram 3 поколение 2001–2008 (DR/DH), любой двигатель (EKG, EVC, EML, EWC, EZA, EZH). Dodge Ram 4 поколение 2008–2019 (DJ/DS), любой двигатель (EKG, EVC, EVE, EXF, ERB, EZH). Jeep Commander 1 поколение 2005–2010 (XK), любой двигатель (EKG, EXL, EZB, EVA). Jeep Grand Cherokee 3 поколение 2004–2010 (WH, WK), любой двигатель (EKG, ESF, EVD, EVE, EXL, EZB, OM642, EVA, EZD, EZH). Jeep Grand Cherokee 3 поколение 2004–2010 (WH, WK), любой двигатель (EKG, ESF, EVD, EVE, EXL, EZB, OM642, EVA, EZD, EZH)&lt;/em&gt; &lt;em&gt;COMMANDER 06-10 5.7L. DODGE 1500 PICKUP 09-18 5.7L. DODGE 1500 PICKUP 19-20 classic style (5 lug wheel), 5.7L. DODGE 2500 PICKUP 09-11 5.7L (gasoline). DODGE 2500 PICKUP 12-18 5.7L. DODGE 3500 PICKUP 09 5.7L (gasoline). DODGE 3500 PICKUP 11-12 Chassis Cab, 5.7L. DODGE 3500 PICKUP 13-18 5.7L. DURANGO 11-20 5.7L. GRAND CHEROKEE 05-20 5.7L&lt;/em&gt; В каталогах General Motors / Mopar данная деталь в разные периоды производства заменяла друг друга. Все эти номера полностью идентичны физически и взаимозаменяемы: &lt;ul&gt; &lt;li&gt;&lt;strong&gt;56044736AB&lt;/strong&gt; &lt;/li&gt; &lt;li&gt;&lt;strong&gt;56044116AD&lt;/strong&gt; / &lt;strong&gt;56044116AE&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;04801253AA&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;R6044736AB&lt;/strong&gt; / &lt;strong&gt;R6044736AC&lt;/strong&gt; (официальный артикул Mopar Remanufactured — деталь, восстановленная на заводе в США)&lt;/li&gt; &lt;/ul&gt; &lt;/strong&gt;</description>
+        <param name="Партномер">56044736AC</param>
+        <param name="OEM-номер">56044736AC</param>
+        <param name="Тип Ozon">Стартер в сборе</param>
+      </offer>
+      <offer id="84176855" available="true">
+        <name>Трубка охлаждения масла двс K2 Cadillac Escalade 4 84791853</name>
+        <categoryId>18</categoryId>
+        <price>50000</price>
+        <oldprice>65000</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-e/21854911478.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854921171.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854914061.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854914757.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854912850.jpg</picture>
+        <weight>1.400</weight>
+        <dimensions>4.0/20.0/75.0</dimensions>
+        <description>&lt;em&gt;Трубка охлаждения масло ДВС для Cadillac Escalade и Chevrolet Tahoe 2014-2020&lt;/em&gt; &lt;em&gt;OEM-номер детали 84791853&lt;/em&gt;</description>
+        <param name="Партномер">84791853</param>
+        <param name="OEM-номер">84791853</param>
+        <param name="Тип Ozon">Трубка ДВС</param>
+      </offer>
+      <offer id="84176645" available="true">
+        <name>Бензонасос Cadillac Escalade/Tahoe 3 2008-2014 19259393</name>
+        <categoryId>20</categoryId>
+        <price>19799</price>
+        <oldprice>28709</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-a/21854911330.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854910443.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854907971.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854920281.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854920820.jpg</picture>
+        <weight>1.780</weight>
+        <dimensions>20.0/29.0/40.0</dimensions>
+        <description>Топливный насос для Cadillac Escalade и Chevrolet Tahoe 2008-2014 OEM-номер детали 19259393</description>
+        <param name="Партномер">19259393</param>
+        <param name="OEM-номер">19259393</param>
+        <param name="Тип Ozon">Насос топливный</param>
+      </offer>
+      <offer id="84176768" available="true">
+        <name>Задний фонарь правый Chevrolet Tahoe 5 84849417</name>
+        <categoryId>10</categoryId>
+        <price>24000</price>
+        <oldprice>34800</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854911387.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854921144.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854916632.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854914480.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854922409.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854910550.jpg</picture>
+        <weight>3.500</weight>
+        <dimensions>16.0/23.0/47.0</dimensions>
+        <description>&lt;strong&gt;Задний фонарь для Chevrolet Tahoe&lt;/strong&gt; Полностью восстанавливает заводской облик вашего внедорожника. Оптика гарантирует максимальную безопасность на дороге. Четкая световая индикация обеспечивает отличную видимость автомобиля в любую погоду. Главные преимущества детали: &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Полное соответствие заводским техническим стандартам.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Кристальная прозрачность прочного защитного пластика.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Яркое и равномерное свечение световых модулей.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Точное совпадение посадочных мест.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Полная герметичность корпуса против любого запотевания.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Высокая устойчивость к агрессивным дорожным реагентам.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Родной разъем для подключения к проводке.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Быстрый монтаж без дополнительных слесарных доработок.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Повышенный эксплуатационный ресурс внутренних диодов.&lt;/strong&gt;&lt;/li&gt; &lt;/ul&gt; &lt;/strong&gt; &lt;em&gt;OEM-номер детали 84849417&lt;/em&gt;</description>
+        <param name="Партномер">84849417</param>
+        <param name="OEM-номер">84849417</param>
+        <param name="Тип Ozon">Фара автомобильная</param>
+      </offer>
+      <offer id="84176858" available="true">
+        <name>Передняя панель телевизор в сборе Cadillac Escalade 3 23266740</name>
+        <categoryId>19</categoryId>
+        <price>85781</price>
+        <oldprice>111515</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854918110.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854912648.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854910375.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854909112.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854908087.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854913453.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854910365.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854921010.jpg</picture>
+        <weight>8.500</weight>
+        <dimensions>30.0/60.0/120.0</dimensions>
+        <description>Панель передка (Телевизор) в сборе для Cadillac Escalade 2015-2020 OEM-номер детали 23266740 Передняя панель бампера («телевизор», суппорт радиатора в сборе) для Cadillac Escalade 4 поколения (платформа K2XX, 2015–2020 гг.). General Motors. Деталь поставляется в сборе, полностью готовой к установке на автомобиль. &lt;strong&gt;Преимущества панели перека GM:&lt;/strong&gt; &lt;strong&gt;&lt;/strong&gt; Деталь изготовлена на заводе General Motors. Металл и жесткий конструкционный пластик рассчитаны на премиальные нагрузки и пассивную безопасность автомобиля. &lt;strong&gt;Идеальные кузовные зазоры:&lt;/strong&gt; Ровная геометрия каркаса позволяет мастеру-жестянщику собрать переднюю часть автомобиля «болт в болт» без подгонки и перекосов. &lt;strong&gt;Заводская антикоррозийная обработка:&lt;/strong&gt; Панель имеет качественное покрытие, устойчивое к воздействию влаги, дорожных реагентов и солей. &lt;strong&gt;Совместимость по автомобилям (4 поколение, платформа K2XX):&lt;/strong&gt; &lt;strong&gt;Cadillac Escalade / Escalade ESV:&lt;/strong&gt; 2015, 2016, 2017, 2018, 2019, 2020 гг. Подходит для всех модификаций и комплектаций (Luxury, Premium Luxury, Platinum). &lt;strong&gt;Каталожные номера для сверки (OEM):&lt;/strong&gt; &lt;strong&gt;Основной OEM-номер GM:&lt;/strong&gt; 23266740 &lt;strong&gt;Взаимозаменяемые артикулы:&lt;/strong&gt; 23455582, 84027734, 84318357 (официальные кросс-номера замен General Motors). &lt;/strong&gt;</description>
+        <param name="Партномер">23266740</param>
+        <param name="OEM-номер">23266740</param>
+        <param name="Тип Ozon">Панель приборная</param>
+      </offer>
+      <offer id="84176757" available="true">
+        <name>Тормозные колодки передние Cadillac Escalade 5 84847749</name>
+        <categoryId>16</categoryId>
+        <price>14400</price>
+        <oldprice>20880</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854914237.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854917723.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854922652.jpg</picture>
+        <weight>2.400</weight>
+        <dimensions>8.0/12.0/25.0</dimensions>
+        <description>Тормозные колодки передние для Cadillac Escalade 5 2021-2024 (с датчиком износа в комплекте) OEM-номер детали 84847749 &lt;strong&gt;Преимущества колодок GM:&lt;/strong&gt; &lt;strong&gt;Высокая термостабильность:&lt;/strong&gt; Фрикционный состав премиум-класса выдерживает экстремальные температурные нагрузки, не крошится и предотвращает эффект «ватной педали». &lt;strong&gt;Полный акустический комфорт:&lt;/strong&gt; Колодки укомплектованы заводскими многослойными противоскрипными пластинами. Они эффективно гасят микровибрации, полностью исключая писк, визг или скрежет при плавной остановке. &lt;strong&gt;Бережное отношение к дискам:&lt;/strong&gt; Состав мягко контактирует с тормозным ротором, предотвращая появление глубоких борозд и неравномерного износа диска. &lt;strong&gt;Совместимость по автомобилям (5 поколение, платформа GMT T1XX):&lt;/strong&gt;. Комплект разработан для автомобилей следующих годов выпуска: &lt;strong&gt;2021, 2022, 2023, 2024&lt;/strong&gt;. &lt;strong&gt;Cadillac Escalade&lt;/strong&gt; (стандартная колесная база) &lt;strong&gt;Cadillac Escalade ESV&lt;/strong&gt; (удлиненная база) Подходит для модификаций со стандартной эффективной тормозной системой (комплектации &lt;strong&gt;Luxury, Premium Luxury, Platinum&lt;/strong&gt; и др.). &lt;strong&gt;Каталожные номера для поиска (OEM):&lt;/strong&gt; &lt;strong&gt;Основной OEM-номер GM:&lt;/strong&gt; 84847749 &lt;strong&gt;Взаимозаменяемые артикулы замен:&lt;/strong&gt; 84724967, 84649594, 85150244, 85601140 (официальные кросс-номера General Motors / ACDelco) &lt;/strong&gt;</description>
+        <param name="Партномер">84847749</param>
+        <param name="OEM-номер">84847749</param>
+        <param name="Тип Ozon">Колодки тормозные</param>
+      </offer>
+      <offer id="84176786" available="true">
+        <name>Ступица передняя Jeep Grand Cherokee 5 WL 2021-2025 68349631AA</name>
+        <categoryId>17</categoryId>
+        <price>22800</price>
+        <oldprice>33060</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854922160.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854917830.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854907780.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854918300.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854912946.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854918897.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854913423.jpg</picture>
+        <weight>4.700</weight>
+        <dimensions>18.0/20.0/20.0</dimensions>
+        <description>&lt;em&gt;Ступица переднего колеса (левая = правая). В фирменной упаковке. Подшипник Американской фирмы NTN.&lt;/em&gt; &lt;em&gt;Пpимeняемoсть: Jeep Grand Cherokee WL (2021-2025);&lt;/em&gt; &lt;em&gt;Производитель: Stellantis (Mopar Китай).&lt;/em&gt; &lt;em&gt;Артикул детали: 68349 631AA (68349631AA) / K68349631AA;. HUB284T-9;&lt;/em&gt;</description>
+        <param name="Партномер">68349631AA</param>
+        <param name="OEM-номер">68349631AA</param>
+        <param name="Тип Ozon">Ступица</param>
+      </offer>
+      <offer id="84176689" available="true">
+        <name>Бензонасос Cadillac Escalade/Tahoe 3 19300964</name>
+        <categoryId>20</categoryId>
+        <price>19799</price>
+        <oldprice>28709</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854914483.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854917215.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-p/21854911309.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854922108.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854914052.jpg</picture>
+        <weight>2.000</weight>
+        <dimensions>22.0/24.0/40.0</dimensions>
+        <description>Топливный бензонасос для Cadillac Escalade/Chevrolet Tahoe 2006-2009. OEM-номер детали 19300964</description>
+        <param name="Партномер">19300964</param>
+        <param name="OEM-номер">19300964</param>
+        <param name="Тип Ozon">Насос топливный</param>
+      </offer>
+      <offer id="84176821" available="true">
+        <name>Свечи зажигания Cadillac Escalade/Tahoe 3 2006-2014 12680072</name>
+        <categoryId>23</categoryId>
+        <price>11160</price>
+        <oldprice>16182</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854907922.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854918838.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854918755.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854913595.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854909121.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854914253.jpg</picture>
+        <weight>0.550</weight>
+        <dimensions>4.0/10.0/26.0</dimensions>
+        <description>Свечи с USA Иридиевые. General Motors. Для Cadillac Escalade и Chevrolet Tahoe 2006-2014 OEM-номер детали 12680072 Комплект 8 шт.</description>
+        <param name="Партномер">12680072</param>
+        <param name="OEM-номер">12680072</param>
+        <param name="Тип Ozon">Свеча зажигания</param>
+      </offer>
+      <offer id="84176650" available="true">
+        <name>Расширительный бачок Cadillac Escalade/Tahoe 4 84368362</name>
+        <categoryId>21</categoryId>
+        <price>15000</price>
+        <oldprice>19500</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-0/21854917908.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854914409.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854908655.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-0/21854908260.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854912356.jpg</picture>
+        <weight>1.600</weight>
+        <dimensions>30.0/30.0/40.0</dimensions>
+        <description>Бачок расширительный для Cadillac Escalade и Chevrolet Tahoe 2014-2020. OEM-номер детали 84368362</description>
+        <param name="Партномер">84368362</param>
+        <param name="OEM-номер">84368362</param>
+        <param name="Тип Ozon">Бачок расширительный автомобильный</param>
+      </offer>
+      <offer id="84176805" available="true">
+        <name>Насос Гур гидроуселителя Cadillac Escalade/ Chevrolet Tahoe 3 19420691</name>
+        <categoryId>17</categoryId>
+        <price>18000</price>
+        <oldprice>26100</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854923273.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854910591.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854910006.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854915994.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-g/21854918608.jpg</picture>
+        <weight>4.560</weight>
+        <dimensions>20.0/22.0/24.0</dimensions>
+        <description>Насос ГУР (гидроусилителя руля) для Cadillac Escalade и Chevrolet Tahoe &lt;strong&gt;OEM-номер детали&lt;/strong&gt; 19420691, 15285514 Насос гидроусилителя руля (ГУР) для рамных внедорожников Cadillac Escalade, Chevrolet Tahoe и GMC Yukon. Деталь General Motors в заводской упаковке. Обеспечивает штатное давление в системе, тихую работу и легкое вращение руля. &lt;strong&gt;Преимущества насоса ГУР General Motors:&lt;/strong&gt; &lt;strong&gt;&lt;/strong&gt; Поставляется в фирменной заводской упаковке GM. Никаких рисков натолкнуться на слабые китайские дубликаты, которые начинают выть через пару недель эксплуатации. &lt;strong&gt;Идеальное рабочее давление:&lt;/strong&gt; Насос выдает строго регламентированные параметры давления жидкости, рассчитанные под рулевой редуктор и массу автомобилей Escalade / Tahoe. &lt;strong&gt;Бесшумная работа:&lt;/strong&gt; Высочайшее качество заводской подгонки внутренних лопастей и ротора гарантирует абсолютно тихую работу узла во всем диапазоне оборотов двигателя. &lt;strong&gt;Официальный ресурс:&lt;/strong&gt; Заводской сальник и подшипник вала устойчивы к температурным перепадам, высоким нагрузкам и агрессивной рабочей среде жидкостей. &lt;strong&gt;Совместимость по автомобилям (модели и года выпуска):&lt;/strong&gt;. Деталь применяется на автомобилях концерна GM с двигателями Vortec V8 (4.8L, 5.3L, 6.0L, 6.2L): &lt;strong&gt;Cadillac Escalade / Escalade ESV / EXT:&lt;/strong&gt; 3 поколение (2007–2014 гг.), а также некоторые переходные модели 2 поколения (2003–2006 гг.) &lt;strong&gt;Chevrolet Tahoe / Suburban:&lt;/strong&gt; 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014 гг. &lt;strong&gt;GMC Yukon / Yukon XL / Denali:&lt;/strong&gt; 2003–2014 гг. &lt;strong&gt;Chevrolet Silverado / GMC Sierra 1500:&lt;/strong&gt; 2003–2013 гг. &lt;strong&gt;Каталожные номера для сверки (OEM / Кросс-номера):&lt;/strong&gt;. Концерн General Motors несколько раз обновлял артикул этого узла. Данный насос полностью заменяет следующие номера: &lt;strong&gt;Текущий OEM-номер GM:&lt;/strong&gt; 19420691 &lt;strong&gt;Взаимозаменяемые и замененные номера GM:&lt;/strong&gt; 15285514, 25960709, 15914619, 20954812, 25939316, 15112285 &lt;strong&gt;Индекс по каталогу ACDelco:&lt;/strong&gt; 36P1358 (а также сопутствующие кросс-коды) &lt;strong&gt;Технические характеристики:&lt;/strong&gt; &lt;strong&gt;Состояние:&lt;/strong&gt; Новое (в коробке с защитными заглушками на штуцерах) &lt;strong&gt;Производитель:&lt;/strong&gt; General Motors (GM) &lt;strong&gt;Тип привода:&lt;/strong&gt; Ременной (шкив приобретается отдельно или переставляется со старого насоса) &lt;/strong&gt;</description>
+        <param name="Партномер">19420691</param>
+        <param name="OEM-номер">19420691</param>
+        <param name="Тип Ozon">Насос ГУР</param>
+      </offer>
+      <offer id="84176731" available="true">
+        <name>Задний амортизатор Cadillac SRX 2010-2016 22793802</name>
+        <categoryId>17</categoryId>
+        <price>24000</price>
+        <oldprice>34800</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854918402.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854923371.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854910745.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854917092.jpg</picture>
+        <weight>3.400</weight>
+        <dimensions>13.0/13.0/57.0</dimensions>
+        <description>Задние амортизаторы Cadillac SRX 2010-2016. OEM-номер детали 22793802. Правый.</description>
+        <param name="Партномер">22793802</param>
+        <param name="OEM-номер">22793802</param>
+        <param name="Тип Ozon">Амортизатор подвески</param>
+      </offer>
+      <offer id="84176796" available="true">
+        <name>Колодки передние Jeep Grand Cherokee 4 2011-2018 WK2 68052369AD</name>
+        <categoryId>16</categoryId>
+        <price>9600</price>
+        <oldprice>13920</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854917690.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854909806.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854916833.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854908427.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854915747.jpg</picture>
+        <weight>2.500</weight>
+        <dimensions>8.0/11.0/24.0</dimensions>
+        <description>Колодки передние для Jeep Grand Cherokee 2011-2018 WK2. OEM-номер детали 68052369AD</description>
+        <param name="Партномер">68052369AD</param>
+        <param name="OEM-номер">68052369AD</param>
+        <param name="Тип Ozon">Колодки тормозные</param>
+      </offer>
+      <offer id="84176679" available="true">
+        <name>Рычаг Cadillac Escalade/Tahoe 3 25812726</name>
+        <categoryId>17</categoryId>
+        <price>12000</price>
+        <oldprice>17400</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854922866.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854909253.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854908010.jpg</picture>
+        <weight>3.050</weight>
+        <dimensions>6.0/27.0/28.0</dimensions>
+        <description>Рычаг Cadillac Escalade/Tahoe 2006-2014. Правый. OEM-номер детали 25812726</description>
+        <param name="Партномер">25812726</param>
+        <param name="OEM-номер">25812726</param>
+        <param name="Тип Ozon">Рычаг рулевого управления</param>
+      </offer>
+      <offer id="84176743" available="true">
+        <name>Шаровая опора Cadillac Escalade 3 19256481</name>
+        <categoryId>17</categoryId>
+        <price>7200</price>
+        <oldprice>10440</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854915862.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854916965.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-0/21854921256.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854916655.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854909227.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854919056.jpg</picture>
+        <weight>0.750</weight>
+        <dimensions>15.0/11.0/11.0</dimensions>
+        <description>&lt;strong&gt;Нижняя шаровая опора для Cadillac Escalade (2006–2014)&lt;/strong&gt; &lt;strong&gt;Технические характеристики и применимость:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Марка и модель автомобиля:&lt;/strong&gt; Cadillac Escalade / Escalade ESV / Escalade EXT (третье поколение)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Год выпуска кузова:&lt;/strong&gt; 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Платформа:&lt;/strong&gt; GMT900&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Место установки:&lt;/strong&gt; Передняя подвеска, нижний рычаг (подходит на левую и правую сторону)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Состояние:&lt;/strong&gt; Абсолютно новая деталь в заводской упаковке&lt;/li&gt; &lt;li&gt;&lt;strong&gt;OEM-номер детали детали (OEM):&lt;/strong&gt; 19256481&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Официальные заменяющие кросс-номера (GM / ACDelco):&lt;/strong&gt;. Артикулы General Motors могут обновляться производителем. Данная шаровая опора полностью взаимозаменяема со следующими каталожными номерами: &lt;ul&gt; &lt;li&gt;&lt;strong&gt;12472948&lt;/strong&gt; (Предыдущий OEM-номер детали GM)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;12475477&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;19391745&lt;/strong&gt; (Актуальный заменяющий номер GM)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;45D2301&lt;/strong&gt; (Каталожный номер ACDelco Professional)&lt;/li&gt; &lt;/ul&gt; Деталь находится в наличии на нашем складе и полностью готова к выдаче или отправке. Мы активно приглашаем к долгосрочному сотрудничеству профильные автосервисы, техцентры и магазины запчастей. &lt;/strong&gt;</description>
+        <param name="Партномер">19256481</param>
+        <param name="OEM-номер">19256481</param>
+        <param name="Тип Ozon">Опора шаровая</param>
+      </offer>
+      <offer id="84176880" available="true">
+        <name>Передняя фара Chevrolet Tahoe 5 правая 85547099</name>
+        <categoryId>10</categoryId>
+        <price>60000</price>
+        <oldprice>87000</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854918383.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-e/21854922494.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854923013.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854908931.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854918898.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854918919.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-p/21854912065.jpg</picture>
+        <weight>4.000</weight>
+        <dimensions>28.0/30.0/60.0</dimensions>
+        <description>Новые передние фары на Chevrolet Tahoe 5 ( 2020-2023). Номера 84934279,84934280</description>
+        <param name="Партномер">85547099</param>
+        <param name="OEM-номер">85547099</param>
+        <param name="Тип Ozon">Фара автомобильная</param>
+      </offer>
+      <offer id="84176792" available="true">
+        <name>Втулка заднего стабилизатора Cadillac Escalade 3 14071381</name>
+        <categoryId>17</categoryId>
+        <price>1800</price>
+        <oldprice>2610</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854914598.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854914460.jpg</picture>
+        <weight>0.120</weight>
+        <dimensions>8.0/8.0/7.0</dimensions>
+        <description>Втулки заднего стабилизатора для Cadillac Escalade и Chevrolet Tahoe 2006-2020 OEM-номер детали 14071381</description>
+        <param name="Партномер">14071381</param>
+        <param name="OEM-номер">14071381</param>
+        <param name="Тип Ozon">Втулка стабилизатора</param>
+      </offer>
+      <offer id="84176688" available="true">
+        <name>Вакуумный насос Cadillac Escalade 4 12696313</name>
+        <categoryId>19</categoryId>
+        <price>18000</price>
+        <oldprice>26100</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854914951.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854910484.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854912060.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854909928.jpg</picture>
+        <weight>2.650</weight>
+        <dimensions>15.0/17.0/24.0</dimensions>
+        <description>OEM-номер детали 12696313. &lt;strong&gt;Вакуумный насос для Cadillac Escalade 4&lt;/strong&gt; Полностью восстанавливает заводскую эффективность торможения. Он устраняет опасную жесткость педали тормоза. Деталь разработана для тяжелых внедорожников концерна &lt;strong&gt;General Motors&lt;/strong&gt;. Узел создает необходимое разрежение в системе. Это гарантирует безопасность вождения. Главные преимущества детали: &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Восстановление эффективности тормозов.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Быстрое устранение жесткости педали.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Полное соответствие заводским спецификациям.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Идеальное совпадение крепежных отверстий.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Быстрый монтаж без доработок.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Прочный алюминиевый износостойкий корпус.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Высокая устойчивость к вибрациям.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Стабильная работа на любых оборотах.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Предотвращение ошибок блока ABS.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Долговечность внутренних подвижных элементов. &lt;/strong&gt; Если вы не нашли нужную деталь в каталоге, просто напишите нам наименование или артикул необходимых вам запчастей — мы оперативно проверим их наличие на складе. &lt;strong&gt;&lt;/strong&gt;. &lt;/li&gt; &lt;/ul&gt;</description>
+        <param name="Партномер">12696313</param>
+        <param name="OEM-номер">12696313</param>
+        <param name="Тип Ozon">Насос вакуумный автомобильный</param>
+      </offer>
+      <offer id="84176797" available="true">
+        <name>Стойка стабилизатора Cadillac Escalade/Tahoe 3 25918049</name>
+        <categoryId>17</categoryId>
+        <price>4200</price>
+        <oldprice>6090</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854920947.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854916332.jpg</picture>
+        <weight>0.450</weight>
+        <dimensions>5.0/6.0/35.0</dimensions>
+        <description>&lt;em&gt;Стойка стабилизатора для Cadillac Escalade и Chevrolet Tahoe 2006-2020&lt;/em&gt; &lt;em&gt;OEM-номер детали 25918049&lt;/em&gt;</description>
+        <param name="Партномер">25918049</param>
+        <param name="OEM-номер">25918049</param>
+        <param name="Тип Ozon">Стойка стабилизатора</param>
+      </offer>
+      <offer id="84176785" available="true">
+        <name>Передние колодки Dodge, Chrysler 0517400AC</name>
+        <categoryId>16</categoryId>
+        <price>7200</price>
+        <oldprice>10440</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854912912.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854917547.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854922087.jpg</picture>
+        <weight>2.400</weight>
+        <dimensions>8.0/10.0/22.0</dimensions>
+        <description>&lt;em&gt;Передние тормозные колодки для:. Chrysler: 300 (2005-2023). Dodge: Challenger (2009-2023), Charger (2006-2023), Magnum (2005-2008)&lt;/em&gt; &lt;em&gt;Кросс-номер запчасти:. CHRYSLER: 05142555AA, 05174001AA, 05174001AB, 05174001AC, 05137607AA, V1012555&lt;/em&gt;</description>
+        <param name="Партномер">0517400AC</param>
+        <param name="OEM-номер">0517400AC</param>
+        <param name="Тип Ozon">Колодки тормозные</param>
+      </offer>
+      <offer id="84176780" available="true">
+        <name>Рычаг правый Cadillac Escalade/Tahoe 4 84114506</name>
+        <categoryId>17</categoryId>
+        <price>19200</price>
+        <oldprice>27840</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-a/21854910610.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854919797.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854912264.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854914300.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-p/21854916781.jpg</picture>
+        <weight>6.680</weight>
+        <dimensions>10.0/52.0/67.0</dimensions>
+        <description>Рычаги на Cadillac Escalade/Chevrolet Tahoe 2014-2020 ( нижние ). Возможна установка в нашем специализированном сервисе с гарантией. OEM-номер детали 84114506</description>
+        <param name="Партномер">84114506</param>
+        <param name="OEM-номер">84114506</param>
+        <param name="Тип Ozon">Рычаг рулевого управления</param>
+      </offer>
+      <offer id="84176881" available="true">
+        <name>Датчик контроля слепой зоны Escalade/Tahoe 4 84112235</name>
+        <categoryId>19</categoryId>
+        <price>42000</price>
+        <oldprice>60900</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854912149.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854919252.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854907932.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854910427.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854911488.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854921093.jpg</picture>
+        <weight>0.180</weight>
+        <dimensions>8.0/8.0/16.0</dimensions>
+        <description>Радар ближнего радиуса действия для Cadillac Escalade 2015-2025, Кадиллак Эскалейд 2015-2025, K2XX, T1XX. Chevrolet Tahoe 2017-2025, Шевроле Тахо 2017-2025, K2XX, T1XX. Производитель: GM! 84112235, 84112234, 22971863, 22834049.</description>
+        <param name="Партномер">84112235</param>
+        <param name="OEM-номер">84112235</param>
+        <param name="Тип Ozon">Датчик автомобильный</param>
+      </offer>
+      <offer id="84176669" available="true">
+        <name>Рычаг верхний Cadillac Escalade 4 84437972</name>
+        <categoryId>17</categoryId>
+        <price>13200</price>
+        <oldprice>19140</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854914060.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854914691.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-a/21854912842.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854911360.jpg</picture>
+        <weight>2.000</weight>
+        <dimensions>10.0/15.0/30.0</dimensions>
+        <description>Рычаги верхние для Cadillac Escalade 2021-2023. Chevrolet Tahoe 2021-2023. OEM-номер детали 84437972. Правый.</description>
+        <param name="Партномер">84437972</param>
+        <param name="OEM-номер">84437972</param>
+        <param name="Тип Ozon">Рычаг рулевого управления</param>
+      </offer>
+      <offer id="84176904" available="true">
+        <name>Рычаг передний правый Cadillac XT6 Chevrolet Blazer 84892166</name>
+        <categoryId>17</categoryId>
+        <price>18000</price>
+        <oldprice>26100</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854910442.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854907985.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854920287.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-e/21854920802.jpg</picture>
+        <weight>4.800</weight>
+        <dimensions>10.0/39.0/45.0</dimensions>
+        <description>Рычаг передний правый для Cadillac XT6 Кадиллак ХТ6 2019-2024 Chevrolet Traverse 2 Chevrolet Blazer 2019-2024 OEM-номер детали 84892165 85117101 84177552 84263009 84675720 84690732 84690731 84892166 84427982 84892166 84177551 85117100 842630098 84427982 Если вы не нашли нужную деталь в каталоге, просто напишите нам наименование или артикул необходимых вам запчастей — мы оперативно проверим их наличие на складе.</description>
+        <param name="Партномер">84892166</param>
+        <param name="OEM-номер">84892166</param>
+        <param name="Тип Ozon">Рычаг рулевого управления</param>
+      </offer>
+      <offer id="84176647" available="true">
+        <name>Бачок расширительный Cadillac Escalade/Tahoe 3 84368363</name>
+        <categoryId>21</categoryId>
+        <price>11250</price>
+        <oldprice>14625</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854911449.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854921172.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854916627.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854914450.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854922385.jpg</picture>
+        <weight>2.400</weight>
+        <dimensions>30.0/35.0/40.0</dimensions>
+        <description>Расширительный бачок для Cadillac Escalade 2006-2014. Chevrolet Tahoe 2006-2014 OEM-номер детали 84368363</description>
+        <param name="Партномер">84368363</param>
+        <param name="OEM-номер">84368363</param>
+        <param name="Тип Ozon">Бачок расширительный автомобильный</param>
+      </offer>
+      <offer id="84176685" available="true">
+        <name>Ступица передняя Cadillac Escalade/Tahoe 4 84856654</name>
+        <categoryId>17</categoryId>
+        <price>15600</price>
+        <oldprice>22620</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854910543.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854918112.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854912719.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-p/21854910373.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854909114.jpg</picture>
+        <weight>6.300</weight>
+        <dimensions>18.0/28.0/28.0</dimensions>
+        <description>Ступица передняя Cadillac Escalade и Chevrolet Tahoe 2006-2014 OEM-номер детали 84856654 Возможна установка в нашем специализированном сервисе с гарантией.</description>
+        <param name="Партномер">84856654</param>
+        <param name="OEM-номер">84856654</param>
+        <param name="Тип Ozon">Ступица</param>
+      </offer>
+      <offer id="84176903" available="true">
+        <name>Рычаг передний левый Cadillac XT6 Chevrolet Blazer 84892165</name>
+        <categoryId>17</categoryId>
+        <price>18000</price>
+        <oldprice>26100</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854908111.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-e/21854913458.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854910363.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854921038.jpg</picture>
+        <weight>4.800</weight>
+        <dimensions>10.0/39.0/45.0</dimensions>
+        <description>Рычаг передний левый для Cadillac XT6 Кадиллак ХТ6 2019-2024 Chevrolet Traverse 2 Chevrolet Blazer 2019-2024 OEM-номер детали 84892165 85117101 84177552 84263009 84675720 84690732 84690731 84892166 84427982 Если вы не нашли нужную деталь в каталоге, просто напишите нам наименование или артикул необходимых вам запчастей — мы оперативно проверим их наличие на складе.</description>
+        <param name="Партномер">84892165</param>
+        <param name="OEM-номер">84892165</param>
+        <param name="Тип Ozon">Рычаг рулевого управления</param>
+      </offer>
+      <offer id="84176884" available="true">
+        <name>Ступица Ford Explorer 3/4 2002-2010 7l2z-1104-A</name>
+        <categoryId>17</categoryId>
+        <price>12000</price>
+        <oldprice>17400</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854914287.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854917677.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854922628.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854922154.jpg</picture>
+        <weight>5.500</weight>
+        <dimensions>15.0/25.0/25.0</dimensions>
+        <description>Ступица передняя для Ford Explorer 2001-2010 OEM-номер детали 7L2Z1104A</description>
+        <param name="Партномер">7l2z-1104-A</param>
+        <param name="OEM-номер">7l2z-1104-A</param>
+        <param name="Тип Ozon">Ступица</param>
+      </offer>
+      <offer id="84176676" available="true">
+        <name>Мотор подножки Cadillac Escalade Тахо Tahoe 3 левый 19303235</name>
+        <categoryId>10</categoryId>
+        <price>21719</price>
+        <oldprice>28235</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854917792.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854907747.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854918295.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854912943.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-e/21854918750.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854913389.jpg</picture>
+        <weight>2.500</weight>
+        <dimensions>15.0/20.0/30.0</dimensions>
+        <description>Моторы порогов на Cadillac Escalade и Chevrolet Tahoe 2006-2014.</description>
+        <param name="Партномер">19303235</param>
+        <param name="OEM-номер">19303235</param>
+        <param name="Тип Ozon">Запчасти автомобильные</param>
+      </offer>
+      <offer id="84176861" available="true">
+        <name>Молдинг противотуманных фар Cadillac Escalade 5 87829987</name>
+        <categoryId>10</categoryId>
+        <price>9375</price>
+        <oldprice>12188</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854914503.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854917216.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854911295.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854922107.jpg</picture>
+        <weight>0.450</weight>
+        <dimensions>5.0/20.0/40.0</dimensions>
+        <description>&lt;em&gt;Молдинг противотуманных фар для Cadillac Escalade 2020-2025 Левый&lt;/em&gt; &lt;em&gt;OEM-номер детали 87829987&lt;/em&gt;</description>
+        <param name="Партномер">87829987</param>
+        <param name="OEM-номер">87829987</param>
+        <param name="Тип Ozon">Планка фары</param>
+      </offer>
+      <offer id="84176777" available="true">
+        <name>Прокладка трубки охлаждения масла двигателя Cadillac Escalade 3 15203889</name>
+        <categoryId>18</categoryId>
+        <price>1500</price>
+        <oldprice>1950</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854914023.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854907918.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854918780.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854918811.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854913607.jpg</picture>
+        <weight>0.050</weight>
+        <dimensions>3.0/10.0/12.0</dimensions>
+        <description>Прокладка трубки охлаждения масла двигателя для Cadillac Escalade и Chevrolet Tahoe 2006-2014. OEM-номер детали 15203889</description>
+        <param name="Партномер">15203889</param>
+        <param name="OEM-номер">15203889</param>
+        <param name="Тип Ozon">Прокладка двигателя</param>
+      </offer>
+      <offer id="84176745" available="true">
+        <name>Подушка двигателя Cadillac Escalade 4 84175582</name>
+        <categoryId>18</categoryId>
+        <price>18750</price>
+        <oldprice>24375</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854909073.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854914265.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854917941.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854914413.jpg</picture>
+        <weight>3.150</weight>
+        <dimensions>15.0/20.0/25.0</dimensions>
+        <description>Опора двигателя (подушка) для Cadillac Escalade и Chevrolet Tahoe 2015-2020. Правая. OEM-номер детали 84175582</description>
+        <param name="Партномер">84175582</param>
+        <param name="OEM-номер">84175582</param>
+        <param name="Тип Ozon">Опора двигателя</param>
+      </offer>
+      <offer id="84176879" available="true">
+        <name>Передняя фара Chevrolet Tahoe 5 левая 85547100</name>
+        <categoryId>10</categoryId>
+        <price>60000</price>
+        <oldprice>87000</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854908710.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854908291.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854912385.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854923239.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854910604.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854910010.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854916008.jpg</picture>
+        <weight>4.000</weight>
+        <dimensions>28.0/30.0/60.0</dimensions>
+        <description>Новые передние фары на Chevrolet Tahoe 5 ( 2020-2023). Номера 84934279,84934280</description>
+        <param name="Партномер">85547100</param>
+        <param name="OEM-номер">85547100</param>
+        <param name="Тип Ozon">Фара автомобильная</param>
+      </offer>
+      <offer id="84176707" available="true">
+        <name>Топливный насос Cadillac Escalade/Tahoe 5 86770943</name>
+        <categoryId>20</categoryId>
+        <price>24000</price>
+        <oldprice>34800</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854918624.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-p/21854918509.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854923382.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854910726.jpg</picture>
+        <weight>3.000</weight>
+        <dimensions>20.0/25.0/40.0</dimensions>
+        <description>Топливный бензонасос для Cadillac Escalade/Chevrolet Tahoe 2021-2025. OEM-номер детали 86770943</description>
+        <param name="Партномер">86770943</param>
+        <param name="OEM-номер">86770943</param>
+        <param name="Тип Ozon">Насос топливный</param>
+      </offer>
+      <offer id="84176735" available="true">
+        <name>Противотуманные фары Cadillac Escalade 4 2015-2020 левые 84575577</name>
+        <categoryId>10</categoryId>
+        <price>24000</price>
+        <oldprice>34800</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-0/21854917080.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854917664.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854909783.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854916823.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854908452.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-0/21854915748.jpg</picture>
+        <weight>2.500</weight>
+        <dimensions>20.0/20.0/35.0</dimensions>
+        <description>&lt;strong&gt;Противотуманные фары для Cadillac Escalade 4 (2014–2020)&lt;/strong&gt; Все фары находятся в наличии на нашем складе. Доступны как левая, так и правая стороны в различных заводских исполнениях. &lt;strong&gt;Технические характеристики и применимость:&lt;/strong&gt; &lt;ul&gt;&lt;li&gt;&lt;strong&gt;Марка и модель:&lt;/strong&gt; Cadillac Escalade IV / Escalade ESV&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Год выпуска автомобиля:&lt;/strong&gt; 2014, 2015, 2016, 2017, 2018, 2019, 2020&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Состояние:&lt;/strong&gt; &lt;/li&gt;&lt;li&gt;&lt;strong&gt;Комплектация:&lt;/strong&gt; В заводской упаковке, без дефектов, царапин и сколов&lt;/li&gt;&lt;/ul&gt; &lt;strong&gt;Каталожные номера деталей (OEM):&lt;/strong&gt;. Используйте данные артикулы для точной проверки совместимости с комплектацией вашего автомобиля: &lt;ul&gt;&lt;li&gt;&lt;strong&gt;84575575&lt;/strong&gt; (Фара ПТФ)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;84575576&lt;/strong&gt; (фара ПТФ)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;84575577&lt;/strong&gt; (фара ПТФ)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;84575578&lt;/strong&gt; (фара ПТФ)&lt;/li&gt;&lt;/ul&gt; &lt;strong&gt;Ключевые преимущества оптики GM:&lt;/strong&gt; &lt;ul&gt;&lt;li&gt;&lt;strong&gt;Идеальное освещение:&lt;/strong&gt; Фирменные светодиоды и правильно рассчитанные линзы гарантируют четкую светотеневую границу. Фары отлично подсвечивают обочину и дорожное полотно в туман, сильный дождь или снегопад.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Надежная герметичность:&lt;/strong&gt; Заводская сборка и качественные уплотнители защищают внутренние элементы от попадания влаги, пыли и образования конденсата.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Высокопрочные материалы:&lt;/strong&gt; Стекло фар устойчиво к пескострую, дорожным реагентам и резким перепадам температур на мойке в зимний период.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Простая установка:&lt;/strong&gt; Полное совпадение по точкам крепления и штатным электрическим разъемам. Фары устанавливаются без зазоров и не требуют переделки проводки.&lt;/li&gt;&lt;/ul&gt; &lt;strong&gt; Если вы не нашли нужную деталь в каталоге, просто напишите нам наименование или артикул необходимых вам запчастей — мы оперативно проверим их наличие на складе. &lt;strong&gt;. &lt;/strong&gt;</description>
+        <param name="Партномер">84575577</param>
+        <param name="OEM-номер">84575577</param>
+        <param name="Тип Ozon">Фара автомобильная</param>
+      </offer>
+      <offer id="84176865" available="true">
+        <name>Ремкомплект поршней GMT900 K2 FRENKIT Cadillac Escalade/Tahoe 2-4 поколение 251061</name>
+        <categoryId>16</categoryId>
+        <price>1440</price>
+        <oldprice>2088</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854922891.jpg</picture>
+        <weight>0.700</weight>
+        <dimensions>6.0/9.0/9.0</dimensions>
+        <description>&lt;em&gt;Ремкомплект поршней для Cadillac Escalade и Chevrolet Tahoe 2006-2020&lt;/em&gt;</description>
+        <param name="Партномер">251061</param>
+        <param name="OEM-номер">251061</param>
+        <param name="Тип Ozon">Ремкомплект двигателя</param>
+      </offer>
+      <offer id="84176730" available="true">
+        <name>Бензонасос Cadillac Escalade Chevrolet Tahoe 4 13535371</name>
+        <categoryId>20</categoryId>
+        <price>24000</price>
+        <oldprice>34800</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854909256.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854908009.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854915858.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-a/21854916946.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854921213.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854916652.jpg</picture>
+        <weight>2.000</weight>
+        <dimensions>20.0/20.0/45.0</dimensions>
+        <description>Топливный насос Cadillac Escalade и Chevrolet Tahoe 2014-2020. OEM-номер детали 13535371</description>
+        <param name="Партномер">13535371</param>
+        <param name="OEM-номер">13535371</param>
+        <param name="Тип Ozon">Насос топливный</param>
+      </offer>
+      <offer id="84176753" available="true">
+        <name>Высоковольтные провода Cadillac Escalade 3 19431551</name>
+        <categoryId>23</categoryId>
+        <price>9600</price>
+        <oldprice>13920</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-e/21854909246.jpg</picture>
+        <weight>0.300</weight>
+        <dimensions>9.0/14.0/22.0</dimensions>
+        <description>Высоковольтные провода для Cadillac Escalade и Chevrolet Tahoe OEM-номер детали 19431551</description>
+        <param name="Партномер">19431551</param>
+        <param name="OEM-номер">19431551</param>
+        <param name="Тип Ozon">Комплект высоковольтных проводов</param>
+      </offer>
+      <offer id="84176782" available="true">
+        <name>Задний амортизатор Cadillac Escalade 5 2021-2024 22358405</name>
+        <categoryId>17</categoryId>
+        <price>18000</price>
+        <oldprice>26100</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854919057.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854918328.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854922447.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854923022.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854908940.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854918902.jpg</picture>
+        <weight>4.800</weight>
+        <dimensions>14.0/18.0/72.0</dimensions>
+        <description>Амортизаторы на Кадиллак Эскалейд 2020-2023. Задние номер запчасти 22358405 Как на фото. Цена за 1 амортизатор. Новые. Есть передние и задние амортизаторы. Распродажа</description>
+        <param name="Партномер">22358405</param>
+        <param name="OEM-номер">22358405</param>
+        <param name="Тип Ozon">Амортизатор подвески</param>
+      </offer>
+      <offer id="84176652" available="true">
+        <name>Наконечник рулевой Cadillac Escalade/Tahoe 4 22868912</name>
+        <categoryId>17</categoryId>
+        <price>8400</price>
+        <oldprice>12180</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854918920.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854912073.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854914602.jpg</picture>
+        <weight>0.930</weight>
+        <dimensions>6.0/10.0/25.0</dimensions>
+        <description>Рулевой наконечник для Cadillac Escalade и Chevrolet Tahoe 2015-2020 OEM-номер детали 22868912.</description>
+        <param name="Партномер">22868912</param>
+        <param name="OEM-номер">22868912</param>
+        <param name="Тип Ozon">Наконечник рулевой</param>
+      </offer>
+      <offer id="84176804" available="true">
+        <name>Тройник отопителя заднего контура Escalade/Tahoe 3 15055342</name>
+        <categoryId>22</categoryId>
+        <price>3750</price>
+        <oldprice>4875</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854914389.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854914917.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854910478.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854912079.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854909967.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854920954.jpg</picture>
+        <weight>0.030</weight>
+        <dimensions>3.5/7.0/13.0</dimensions>
+        <description>Тройник отопителя заднего контура для Cadillac Escalade и Chevrolet Tahoe 2000-2014 (Накладка / соединитель шлангов печки GM) Премиальный тройник шлангов отопителя заднего контура (печки) для внедорожников Cadillac Escalade, Chevrolet Tahoe и GMC Yukon. Данный тройник отопителя заднего контура разработан специально для замены изношенной детали. Он изготовлен из модернизированного высокопрочного термопластика, который успешно выдерживает высокое давление в системе охлаждения и агрессивную среду современных антифризов. &lt;strong&gt;Преимущества детали:&lt;/strong&gt; &lt;strong&gt;Повышенная надежность:&lt;/strong&gt; Утолщенные стенки и улучшенный состав материала предотвращают появление микротрещин от термических нагрузок. &lt;strong&gt;Идеальная посадка:&lt;/strong&gt; Точное соответствие заводским размерам (диаметрам штуцеров) гарантирует герметичное соединение со шлангами без использования герметика. Встает строго в штатное место, не требуя переделки системы охлаждения или подрезания патрубков. &lt;strong&gt;Совместимость по автомобилям (модели и года выпуска):&lt;/strong&gt;. Деталь подходит для автомобилей с задним контуром кондиционера и отопителя: &lt;strong&gt;Cadillac Escalade / Escalade ESV / Escalade EXT:&lt;/strong&gt; 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014 гг. &lt;strong&gt;Chevrolet Tahoe / Suburban:&lt;/strong&gt; 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014 гг. &lt;strong&gt;GMC Yukon / Yukon XL:&lt;/strong&gt; 2000–2014 гг. &lt;strong&gt;Chevrolet Avalanche:&lt;/strong&gt; 2002–2013 гг. &lt;strong&gt;OEM-номера для сверки:&lt;/strong&gt;. Деталь соответствует узлам и патрубкам в сборе General Motors: 19257317, 19257318, 15834773, 15834774, 15055342, 15055343 (и другие сопутствующие номера шлангов печки GM). &lt;strong&gt;Технические характеристики:&lt;/strong&gt; &lt;strong&gt;Тип запчасти:&lt;/strong&gt; Тройник системы охлаждения / отопителя (Heater Hose Tee) &lt;strong&gt;Состояние:&lt;/strong&gt; Абсолютно новый &lt;strong&gt;Материал:&lt;/strong&gt; Высокопрочный термостойкий полимер. OEM-номер детали 15055342 &lt;/strong&gt;</description>
+        <param name="Партномер">15055342</param>
+        <param name="OEM-номер">15055342</param>
+        <param name="Тип Ozon">Запчасти для автономного отопителя</param>
+      </offer>
+      <offer id="84176678" available="true">
+        <name>Рычаги Cadillac Escalade/Tahoe 3 25812725</name>
+        <categoryId>17</categoryId>
+        <price>12000</price>
+        <oldprice>17400</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854912991.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854916319.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854917533.jpg</picture>
+        <weight>3.040</weight>
+        <dimensions>6.0/27.0/28.0</dimensions>
+        <description>Рычаг верхний левый Cadillac Escalade/Chevrolet Tahoe. 2006-2014. OEM-номер детали 25812725</description>
+        <param name="Партномер">25812725</param>
+        <param name="OEM-номер">25812725</param>
+        <param name="Тип Ozon">Рычаг рулевого управления</param>
+      </offer>
+      <offer id="84176763" available="true">
+        <name>Натяжитель приводного ремня Cadillac Escalade 4 12670574</name>
+        <categoryId>18</categoryId>
+        <price>9375</price>
+        <oldprice>12188</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854922082.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854910529.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854919801.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854912263.jpg</picture>
+        <weight>1.000</weight>
+        <dimensions>5.0/5.0/20.0</dimensions>
+        <description>Натяжитель приводного ремня для Cadillac Escalade и Chevrolet Tahoe 2014-2020 OEM-номер детали 12670574</description>
+        <param name="Партномер">12670574</param>
+        <param name="OEM-номер">12670574</param>
+        <param name="Тип Ozon">Натяжитель ремня</param>
+      </offer>
+      <offer id="84176666" available="true">
+        <name>Рычаг верхний Cadillac Escalade 5 84437973</name>
+        <categoryId>17</categoryId>
+        <price>13200</price>
+        <oldprice>19140</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854914275.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854916760.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854912159.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854919351.jpg</picture>
+        <weight>2.000</weight>
+        <dimensions>10.0/15.0/30.0</dimensions>
+        <description>Рычаги верхние для Cadillac Escalade 2021-2025. Chevrolet Tahoe 2021-2025. OEM-номер детали 84437973. Левый.</description>
+        <param name="Партномер">84437973</param>
+        <param name="OEM-номер">84437973</param>
+        <param name="Тип Ozon">Рычаг рулевого управления</param>
+      </offer>
+      <offer id="84176748" available="true">
+        <name>Амортизаторы передние Cadillac CT6 84479800</name>
+        <categoryId>17</categoryId>
+        <price>19200</price>
+        <oldprice>27840</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854907939.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854910412.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854911445.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854921077.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854914048.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854914687.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854912837.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854911319.jpg</picture>
+        <weight>3.800</weight>
+        <dimensions>15.0/16.0/70.0</dimensions>
+        <description>&lt;strong&gt;Передние амортизаторы Cadillac CT6 (Полный привод AWD)&lt;/strong&gt;Амортизаторы General Motors для передней и задней оси. Подходят для модификаций с полным приводом (AWD) и адаптивной системой регулировки жесткости подвески MagneRide. &lt;strong&gt;Технические данные:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Марка и модель:&lt;/strong&gt; Cadillac CT6&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Тип привода:&lt;/strong&gt; Полный (AWD)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;OEM-номер детали (передние):&lt;/strong&gt; 84479800&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Передние амортизаторы (AWD):&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;84479800&lt;/strong&gt; (Основной номер, указанный вами)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;23276551&lt;/strong&gt; (Предыдущий взаимозаменяемый артикул GM)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;23405719&lt;/strong&gt; (Дополнительный кросс-номер GM)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;580-1120&lt;/strong&gt; (Номер по официальному каталогу ACDelco)&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Главные плюсы деталей:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;&lt;/strong&gt; Никаких ошибок по электронике, бортовой компьютер сразу видит новые стойки.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Безопасность AWD:&lt;/strong&gt; Обеспечивают правильное сцепление всех четырех колес с дорогой на любой скорости.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Долгий срок службы:&lt;/strong&gt; Заводское качество сборки, усиленные сальники и стойкость к зимним морозам.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Простая установка:&lt;/strong&gt; Полное совпадение по крепежам и штатным разъемам, встают без доработок.&lt;/li&gt; &lt;/ul&gt; &lt;/strong&gt;</description>
+        <param name="Партномер">84479800</param>
+        <param name="OEM-номер">84479800</param>
+        <param name="Тип Ozon">Амортизатор подвески</param>
+      </offer>
+      <offer id="84176808" available="true">
+        <name>Амортизатор передний Cadillac srx 2004-2009 19300030</name>
+        <categoryId>17</categoryId>
+        <price>21000</price>
+        <oldprice>30450</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854910453.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-p/21854907961.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854920319.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854920844.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854911388.jpg</picture>
+        <weight>3.700</weight>
+        <dimensions>16.0/16.0/80.0</dimensions>
+        <description>Передние амортизаторы для Cadillac SRX 2003-2009. OEM-номер детали 19300030</description>
+        <param name="Партномер">19300030</param>
+        <param name="OEM-номер">19300030</param>
+        <param name="Тип Ozon">Амортизатор подвески</param>
+      </offer>
+      <offer id="84176849" available="true">
+        <name>Фара левая Lixiang L9 X01-53011079</name>
+        <categoryId>10</categoryId>
+        <price>33000</price>
+        <oldprice>47850</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854921217.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854916631.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854914446.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854922446.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854910734.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854918109.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854912646.jpg</picture>
+        <weight>5.000</weight>
+        <dimensions>25.0/25.0/55.0</dimensions>
+        <description>Фара левая Lixiang X01-53011079.</description>
+        <param name="Партномер">X01-53011079</param>
+        <param name="OEM-номер">X01-53011079</param>
+        <param name="Тип Ozon">Фара автомобильная</param>
+      </offer>
+      <offer id="84176665" available="true">
+        <name>Тяга рулевая Cadillac Escalade 4 22834082</name>
+        <categoryId>17</categoryId>
+        <price>10200</price>
+        <oldprice>14790</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854910383.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854909109.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854908072.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854913425.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854910357.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854921055.jpg</picture>
+        <weight>0.940</weight>
+        <dimensions>8.0/8.0/35.0</dimensions>
+        <description>Рулевая тяга Cadillac Escalade и Chevrolet Tahoe 2015-2020. OEM-номер детали 22834082</description>
+        <param name="Партномер">22834082</param>
+        <param name="OEM-номер">22834082</param>
+        <param name="Тип Ozon">Тяга рулевая</param>
+      </offer>
+      <offer id="84176781" available="true">
+        <name>Рычаг левый Cadillac Escalade/Tahoe 4 84114505</name>
+        <categoryId>17</categoryId>
+        <price>19200</price>
+        <oldprice>27840</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854914278.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854917683.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-0/21854922624.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854922151.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854917796.jpg</picture>
+        <weight>6.680</weight>
+        <dimensions>10.0/52.0/67.0</dimensions>
+        <description>Рычаг Cadillac Escalade/Chevrolet Tahoe 2014-2020 (нижние) Так же возможна установка в нашем специализированном сервисе с гарантией OEM-номер детали 84114505</description>
+        <param name="Партномер">84114505</param>
+        <param name="OEM-номер">84114505</param>
+        <param name="Тип Ozon">Рычаг рулевого управления</param>
+      </offer>
+      <offer id="84176692" available="true">
+        <name>Рычаг передний Cadillac XT5 84263005</name>
+        <categoryId>17</categoryId>
+        <price>15000</price>
+        <oldprice>21750</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854907735.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-0/21854918340.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854912935.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-g/21854918896.jpg</picture>
+        <weight>3.130</weight>
+        <dimensions>13.5/26.0/37.0</dimensions>
+        <description>&lt;em&gt;Передний нижний левый рычаг для Cadillac XT5 и GMC Acadia 2017-2022&lt;/em&gt; &lt;em&gt;OEM-номер детали 84263005&lt;/em&gt;</description>
+        <param name="Партномер">84263005</param>
+        <param name="OEM-номер">84263005</param>
+        <param name="Тип Ozon">Рычаг рулевого управления</param>
+      </offer>
+      <offer id="84176820" available="true">
+        <name>Свечи зажигания Cadillac Escalade/Chevrolet Tahoe 4 2015-2025 12622441</name>
+        <categoryId>23</categoryId>
+        <price>11160</price>
+        <oldprice>16182</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854913416.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854914518.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854917217.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854911299.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854922112.jpg</picture>
+        <weight>0.550</weight>
+        <dimensions>4.0/10.0/26.0</dimensions>
+        <description>Свечи с USA Иридиевые. General Motors OEM-номер детали 12622441. Для Cadillac Escalade и Chevrolet Tahoe 2015-2026 Комплект 8 шт.</description>
+        <param name="Партномер">12622441</param>
+        <param name="OEM-номер">12622441</param>
+        <param name="Тип Ozon">Свеча зажигания</param>
+      </offer>
+      <offer id="84176801" available="true">
+        <name>Трубка охлаждения масла двс Escalade/Tahoe 3 20828695</name>
+        <categoryId>18</categoryId>
+        <price>42031</price>
+        <oldprice>54640</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854914012.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854907909.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854918784.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854918729.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854913587.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854909127.jpg</picture>
+        <weight>1.500</weight>
+        <dimensions>4.0/9.0/76.0</dimensions>
+        <description>Трубка охлаждения масла двигателя для Cadillac Escalade и Chevrolet Tahoe 900 й кузов. OEM-номер детали 20828695, 84828848.</description>
+        <param name="Партномер">20828695</param>
+        <param name="OEM-номер">20828695</param>
+        <param name="Тип Ozon">Трубка ДВС</param>
+      </offer>
+      <offer id="84176677" available="true">
+        <name>Мотор подножки Cadillac Escalade Тахо Tahoe 3 правый 19303236</name>
+        <categoryId>10</categoryId>
+        <price>18750</price>
+        <oldprice>24375</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854914233.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854917920.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854914404.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854908641.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-e/21854908274.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854912423.jpg</picture>
+        <weight>2.500</weight>
+        <dimensions>15.0/20.0/30.0</dimensions>
+        <description>Моторы порогов на Cadillac Escalade и Chevrolet Tahoe 2006-2014.</description>
+        <param name="Партномер">19303236</param>
+        <param name="OEM-номер">19303236</param>
+        <param name="Тип Ozon">Запчасти автомобильные</param>
+      </offer>
+      <offer id="84176708" available="true">
+        <name>Передний рычаг Cadillac XT5 84263004</name>
+        <categoryId>17</categoryId>
+        <price>15000</price>
+        <oldprice>21750</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854923277.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854910588.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854909969.jpg</picture>
+        <weight>3.130</weight>
+        <dimensions>13.5/26.0/37.0</dimensions>
+        <description>Передний нижний правый рычаг для Cadillac XT5 и GMC Acadia 2017-2022 OEM-номер детали 84263004</description>
+        <param name="Партномер">84263004</param>
+        <param name="OEM-номер">84263004</param>
+        <param name="Тип Ozon">Рычаг рулевого управления</param>
+      </offer>
+      <offer id="84176867" available="true">
+        <name>Ремкомплект скобы тормозного суппорта GMT900 K2 FRENKIT Cadillac Escalade/Tahoe 2-4 поколение 810091</name>
+        <categoryId>16</categoryId>
+        <price>1800</price>
+        <oldprice>2610</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854915987.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854918646.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854918474.jpg</picture>
+        <weight>0.420</weight>
+        <dimensions>5.0/8.0/9.0</dimensions>
+        <description>&lt;em&gt;Ремкомплект скобы заднего тормозного суппорта для Cadillac Escalade и Chevrolet Tahoe 2006-2020&lt;/em&gt;</description>
+        <param name="Партномер">810091</param>
+        <param name="OEM-номер">810091</param>
+        <param name="Тип Ozon">Ремкомплект суппорта</param>
+      </offer>
+      <offer id="84176759" available="true">
+        <name>Стартер Cadillac Escalade/Tahoe 4 2015-2020 12694626</name>
+        <categoryId>19</categoryId>
+        <price>20400</price>
+        <oldprice>29580</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854923341.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-g/21854910724.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854917113.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854917646.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854909787.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854916845.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854908433.jpg</picture>
+        <weight>3.000</weight>
+        <dimensions>12.0/15.0/20.0</dimensions>
+        <description>&lt;strong&gt;Стартер для Cadillac Escalade 4 и Chevrolet Tahoe (2015–2020)&lt;/strong&gt; &lt;strong&gt;Технические характеристики и применимость:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Марка и модель:&lt;/strong&gt; Cadillac Escalade IV (Кадиллак Эскалейд 4), Chevrolet Tahoe (Шевроле Тахо)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Совместимость с двигателями:&lt;/strong&gt; Подходит для моторов V8 объемом 5.3L и 6.2L (EcoTec3)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Год выпуска автомобиля:&lt;/strong&gt; 2015, 2016, 2017, 2018, 2019, 2020&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Состояние:&lt;/strong&gt; Абсолютно новая деталь.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;OEM-номер детали детали (OEM):&lt;/strong&gt; 12694626&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Официальные заменяющие кросс-номера (GM / ACDelco):&lt;/strong&gt;. Каталожные артикулы General Motors могут обновляться производителем. Данный стартер полностью взаимозаменяем со следующими номерами: &lt;ul&gt; &lt;li&gt;&lt;strong&gt;12662057&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;12686866&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;19369324&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;10-12694626&lt;/strong&gt; (Каталожный номер ACDelco)&lt;/li&gt; &lt;/ul&gt; &lt;/strong&gt;</description>
+        <param name="Партномер">12694626</param>
+        <param name="OEM-номер">12694626</param>
+        <param name="Тип Ozon">Стартер в сборе</param>
+      </offer>
+      <offer id="84176744" available="true">
+        <name>Термостат Cadillac Escalade 4 2014-2020 12674639</name>
+        <categoryId>21</categoryId>
+        <price>10313</price>
+        <oldprice>13407</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854915770.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854922864.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854909252.jpg</picture>
+        <weight>1.000</weight>
+        <dimensions>12.0/15.0/15.0</dimensions>
+        <description>Термостат Cadillac Escalade и Chevrolet Tahoe 2014-2020 OEM-номер детали 12674639</description>
+        <param name="Партномер">12674639</param>
+        <param name="OEM-номер">12674639</param>
+        <param name="Тип Ozon">Термостат автомобильный</param>
+      </offer>
+      <offer id="84176683" available="true">
+        <name>Ступица Cadillac Escalade 4 84869190</name>
+        <categoryId>17</categoryId>
+        <price>18600</price>
+        <oldprice>26970</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854908006.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-a/21854915866.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854916963.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854921269.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854916651.jpg</picture>
+        <weight>6.200</weight>
+        <dimensions>18.0/28.0/28.0</dimensions>
+        <description>&lt;strong&gt;Ступица передняя Cadillac Escalade 4 / Tahoe Новая&lt;/strong&gt; &lt;em&gt;Ступица переднего колеса в сборе с подшипником и датчиком ABS для полноразмерных американских внедорожников концерна General Motors.&lt;/em&gt; &lt;strong&gt;Применяемость:&lt;/strong&gt; &lt;ul&gt;&lt;li&gt;&lt;em&gt;&lt;/em&gt;&lt;strong&gt;Cadillac Escalade 4 поколения&lt;/strong&gt;&lt;em&gt; (выпуск с 2014 по 2020 год) — кузов K2XX, включая версию ESV.&lt;/em&gt;&lt;/li&gt;&lt;li&gt;&lt;em&gt;&lt;/em&gt;&lt;strong&gt;Chevrolet Tahoe 4 поколения&lt;/strong&gt;&lt;em&gt; (выпуск с 2014 по 2020 год).&lt;/em&gt;&lt;/li&gt;&lt;li&gt;&lt;em&gt;Подходит также на соплатформенные: &lt;/em&gt;&lt;strong&gt;GMC Yukon&lt;/strong&gt;&lt;em&gt; (с 2015 г.), &lt;/em&gt;&lt;strong&gt;Chevrolet Silverado&lt;/strong&gt;&lt;em&gt; и &lt;/em&gt;&lt;strong&gt;GMC Sierra&lt;/strong&gt;&lt;em&gt;.&lt;/em&gt;&lt;/li&gt;&lt;/ul&gt; &lt;strong&gt;Технические параметры:&lt;/strong&gt; &lt;ul&gt;&lt;li&gt;&lt;em&gt;&lt;/em&gt;&lt;strong&gt;Сторона установки:&lt;/strong&gt;&lt;em&gt; Передний мост (левая и правая ступицы абсолютно одинаковые).&lt;/em&gt;&lt;/li&gt;&lt;li&gt;&lt;em&gt;&lt;/em&gt;&lt;strong&gt;Комплектация:&lt;/strong&gt;&lt;em&gt; Идет в сборе с запрессованным колесным подшипником, шпильками колеса и интегрированным датчиком частоты вращения колеса (ABS) с проводом и фишкой.&lt;/em&gt;&lt;/li&gt;&lt;/ul&gt; &lt;em&gt;Артикулы в каталогах (OEM):&lt;/em&gt; &lt;ul&gt;&lt;li&gt;&lt;em&gt;&lt;/em&gt;&lt;strong&gt;Актуальный (самый последний) артикул GM:85689422&lt;/strong&gt;&lt;em&gt; (заменил собой номер 84869190).&lt;/em&gt;&lt;/li&gt;&lt;li&gt;&lt;em&gt;&lt;/em&gt;&lt;strong&gt;Предыдущие и дублирующие номера GM:13541433&lt;/strong&gt;&lt;em&gt;, 23356814, 20971870, 23498357, 84747041, 84844373, 84878670, 85689380.&lt;/em&gt;&lt;/li&gt;&lt;li&gt;&lt;em&gt; &lt;/em&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+        <param name="Партномер">84869190</param>
+        <param name="OEM-номер">84869190</param>
+        <param name="Тип Ozon">Ступица</param>
+      </offer>
+      <offer id="84176767" available="true">
+        <name>Задний фонарь левый Chevrolet Tahoe 5 84849416</name>
+        <categoryId>10</categoryId>
+        <price>24000</price>
+        <oldprice>34800</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854909236.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854919068.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854918359.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854922507.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854923025.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854908907.jpg</picture>
+        <weight>3.500</weight>
+        <dimensions>16.0/23.0/47.0</dimensions>
+        <description>&lt;strong&gt;Задний левый фонарь для Chevrolet Tahoe (2020–2024)&lt;/strong&gt; &lt;strong&gt;Технические характеристики и применимость:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Марка и модель автомобиля:&lt;/strong&gt; Chevrolet Tahoe (пятое поколение, кузов GMT1XX)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Год выпуска кузова:&lt;/strong&gt; 2020, 2021, 2022, 2023, 2024&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Сторона установки:&lt;/strong&gt; Задняя часть, левая сторона (сторона водителя)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Каталожный номер детали (OEM):&lt;/strong&gt; 84849416&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Официальные заменяющие кросс-номера (GM):&lt;/strong&gt;. Каталожные артикулы General Motors могут обновляться производителем для оптимизации логистики. Данный фонарь полностью взаимозаменяем со следующими номерами: &lt;ul&gt; &lt;li&gt;&lt;strong&gt;84849412&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;84643033&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;84536243&lt;/strong&gt;&lt;/li&gt; &lt;/ul&gt; &lt;/strong&gt;</description>
+        <param name="Партномер">84849416</param>
+        <param name="OEM-номер">84849416</param>
+        <param name="Тип Ozon">Фара автомобильная</param>
+      </offer>
+      <offer id="84176840" available="true">
+        <name>Фары комплект на Cadillac Escalade 3 (левая и правая) GM2505142</name>
+        <categoryId>10</categoryId>
+        <price>60000</price>
+        <oldprice>87000</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854918914.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854918872.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854912080.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854914595.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854914406.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854914877.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854910548.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854912118.jpg</picture>
+        <weight>10.000</weight>
+        <dimensions>30.0/50.0/65.0</dimensions>
+        <description>Фары Cadillac Escalade 3 (2006-2014) GM комплект. ОСНОВНЫЕ ПРЕИМУЩЕСТВА: Идеально встают по зазорам, без щелей и перекосов. Качество стекла: Крепкий поликарбонат со стойким лаковым покрытием против помутнения и царапин. Герметичность: Заводской шов исключает запотевание и защищает дорогие блоки розжига от влаги. Штатный ксенон: Обеспечивает максимальную безопасность и отличную видимость в темноте и в дождь. ПРИМЕНЯЕМОСТЬ:. Подходят на все модификации 3-го поколения (Standard, удлиненный ESV, пикап EXT): 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014 г.в. Номера (OEM GM) ДЛЯ ПРОВЕРКИ: &lt;ul&gt; &lt;li&gt;Левая фара (Driver Side): 25897648, 20806108, 19352127, GM2502291, GM2502348 &lt;/li&gt; &lt;li&gt;Правая фара (Passenger Side): 25897649, 25897647, 20806109, 19352128, 19351931, GM2503291, GM2503348&lt;/li&gt; &lt;/ul&gt; Если вы не нашли нужную деталь в каталоге, просто напишите нам наименование или артикул необходимых вам запчастей — мы оперативно проверим их наличие на складе. &lt;strong&gt;. &lt;/strong&gt;</description>
+        <param name="Партномер">GM2505142</param>
+        <param name="OEM-номер">GM2505142</param>
+        <param name="Тип Ozon">Фара автомобильная</param>
+      </offer>
+      <offer id="84176859" available="true">
+        <name>Противотуманная фара Cadillac Escalade 5 2021 87869671</name>
+        <categoryId>10</categoryId>
+        <price>36000</price>
+        <oldprice>52200</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854909946.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854920952.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854916336.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854912927.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854917546.jpg</picture>
+        <weight>3.800</weight>
+        <dimensions>20.0/25.0/45.0</dimensions>
+        <description>Противотуманная фара для Cadillac Escalade 2020-2025 Левая. OEM-номер детали 87869671</description>
+        <param name="Партномер">87869671</param>
+        <param name="OEM-номер">87869671</param>
+        <param name="Тип Ozon">Фара автомобильная</param>
+      </offer>
+      <offer id="84176851" available="true">
+        <name>Фонарь правый наружный Chery Tiggo 7 8 Pro 605000202AA</name>
+        <categoryId>10</categoryId>
+        <price>6000</price>
+        <oldprice>8700</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854922091.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-p/21854910517.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-a/21854919754.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854912293.jpg</picture>
+        <weight>1.000</weight>
+        <dimensions>12.0/15.0/35.0</dimensions>
+        <description>Фонарь нapужный прaвый Чeри Тигго 7 Прo / 8 Прo Т1A Т18 Т1Е OEM-номер детали 605000202AA</description>
+        <param name="Партномер">605000202AA</param>
+        <param name="OEM-номер">605000202AA</param>
+        <param name="Тип Ozon">Фара автомобильная</param>
+      </offer>
+      <offer id="84176734" available="true">
+        <name>Противотуманные фары Cadillac Escalade 4 2015-2020 правые 84575578</name>
+        <categoryId>10</categoryId>
+        <price>24000</price>
+        <oldprice>34800</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854914267.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854916796.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854912161.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854919308.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854907934.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854910416.jpg</picture>
+        <weight>2.500</weight>
+        <dimensions>20.0/20.0/35.0</dimensions>
+        <description>&lt;strong&gt;Новые противотуманные фары для Cadillac Escalade 4 (2014–2020)&lt;/strong&gt; Все фары находятся в наличии на нашем складе. Доступны как левая, так и правая стороны в различных заводских исполнениях. &lt;strong&gt;Технические характеристики и применимость:&lt;/strong&gt; &lt;ul&gt;&lt;li&gt;&lt;strong&gt;Марка и модель:&lt;/strong&gt; Cadillac Escalade IV / Escalade ESV&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Год выпуска автомобиля:&lt;/strong&gt; 2014, 2015, 2016, 2017, 2018, 2019, 2020&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Состояние:&lt;/strong&gt; &lt;/li&gt;&lt;li&gt;&lt;strong&gt;Комплектация:&lt;/strong&gt; В заводской упаковке, без дефектов, царапин и сколов&lt;/li&gt;&lt;/ul&gt; &lt;strong&gt;Каталожные номера деталей (OEM):&lt;/strong&gt;. Используйте данные артикулы для точной проверки совместимости с комплектацией вашего автомобиля: &lt;ul&gt;&lt;li&gt;&lt;strong&gt;84575575&lt;/strong&gt; (фара ПТФ)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;84575576&lt;/strong&gt; (фара ПТФ)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;84575577&lt;/strong&gt; (фара ПТФ)&lt;/li&gt;&lt;li&gt;&lt;strong&gt;84575578&lt;/strong&gt; (фара ПТФ)&lt;/li&gt;&lt;/ul&gt; &lt;strong&gt;Ключевые преимущества оптики GM:&lt;/strong&gt; &lt;ul&gt;&lt;li&gt;&lt;strong&gt;Идеальное освещение:&lt;/strong&gt; Фирменные светодиоды и правильно рассчитанные линзы гарантируют четкую светотеневую границу. Фары отлично подсвечивают обочину и дорожное полотно в туман, сильный дождь или снегопад.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Надежная герметичность:&lt;/strong&gt; Заводская сборка и качественные уплотнители защищают внутренние элементы от попадания влаги, пыли и образования конденсата.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Высокопрочные материалы:&lt;/strong&gt; Стекло фар устойчиво к пескострую, дорожным реагентам и резким перепадам температур на мойке в зимний период.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Простая установка:&lt;/strong&gt; Полное совпадение по точкам крепления и штатным электрическим разъемам. Фары устанавливаются без зазоров и не требуют переделки проводки.&lt;/li&gt;&lt;/ul&gt; &lt;strong&gt;Если вы не нашли нужную деталь в каталоге, просто напишите нам наименование или артикул необходимых вам запчастей — мы оперативно проверим их наличие на складе. &lt;strong&gt;. &lt;/strong&gt;</description>
+        <param name="Партномер">84575578</param>
+        <param name="OEM-номер">84575578</param>
+        <param name="Тип Ozon">Фара автомобильная</param>
+      </offer>
+      <offer id="84176807" available="true">
+        <name>Термостат Jeep Grand Cherokee 4 WK2 04893926AH</name>
+        <categoryId>21</categoryId>
+        <price>9375</price>
+        <oldprice>12188</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854911455.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854921105.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854914062.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854914675.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854912844.jpg</picture>
+        <weight>0.400</weight>
+        <dimensions>10.0/13.0/18.0</dimensions>
+        <description>&lt;strong&gt;Термостат в сборе с корпусом и датчиком температуры для внедорожников Jeep Grand Cherokee IV поколения (кузов WK2).&lt;/strong&gt; Деталь абсолютно новая, поставляется в фирменной заводской упаковке. &lt;strong&gt;Mopar / Chrysler (США)&lt;/strong&gt;. Гарантирует правильный температурный режим двигателя как в зимний период, так и при высоких нагрузках в летнюю жару. &lt;strong&gt;Применяемость:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Модель:&lt;/strong&gt; Jeep Grand Cherokee WK2 (Рестайлинг)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Годы выпуска:&lt;/strong&gt; 2016, 2017, 2018, 2019, 2020, 2021, 2022&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Строго для двигателя:&lt;/strong&gt; Бензин &lt;strong&gt;3.6L V6 Pentastar&lt;/strong&gt; Upgrade (модификация мотора с двухступенчатым подъемом клапанов).&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Артикулы в каталогах (OEM):&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;Основной номер: &lt;strong&gt;04893926AH&lt;/strong&gt; / &lt;strong&gt;4893926AH&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;Официальные номера замен Mopar: &lt;strong&gt;04893926AI&lt;/strong&gt;, &lt;strong&gt;04893926AG&lt;/strong&gt;, 04893926AF, 04893926AE&lt;/li&gt; &lt;/ul&gt; &lt;/strong&gt;</description>
+        <param name="Партномер">04893926AH</param>
+        <param name="OEM-номер">04893926AH</param>
+        <param name="Тип Ozon">Термостат автомобильный</param>
+      </offer>
+      <offer id="84176800" available="true">
+        <name>Стартер Cadillac SRX, CTS, STS, XT5 (3.6, 3.0, 2.8) 12645298</name>
+        <categoryId>19</categoryId>
+        <price>16800</price>
+        <oldprice>24360</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854911327.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854910487.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854907979.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854920279.jpg</picture>
+        <weight>4.500</weight>
+        <dimensions>20.0/15.0/30.0</dimensions>
+        <description>&lt;em&gt;Стартер для Cadillac SRX, CTS, STS, с двигателем 3.6, 3.0, 2.8&lt;/em&gt; &lt;em&gt;OEM-номер детали 12645298&lt;/em&gt;</description>
+        <param name="Партномер">12645298</param>
+        <param name="OEM-номер">12645298</param>
+        <param name="Тип Ozon">Стартер в сборе</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>

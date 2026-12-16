@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-16T15:50:00+03:00">
+  <shop>
+    <name>Мой магазин</name>
+    <currencies><currency id="RUB" rate="1"/></currencies>
+    <categories>
+      <category id="1">Автомобили и мотоциклы</category>
+      <category id="2" parentId="1">Запчасти и аксессуары для автомобилей</category>
+      <category id="3" parentId="2">Автозапчасти</category>
+      <category id="11" parentId="3">Запчасти для салона</category>
+    </categories>
+    <offers>
+      <offer id="84176684" available="true">
+        <name>Ручка двери Cadillac Escalade/Tahoe 3 2007-2014 задняя левая 22738725</name>
+        <categoryId>11</categoryId>
+        <price>4531</price>
+        <oldprice>5890</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854914449.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854922383.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-a/21854910538.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854918084.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854912635.jpg</picture>
+        <weight>0.320</weight>
+        <dimensions>5.5/5.5/36.0</dimensions>
+        <description>Новые хром ручки на Cadillac Escalade и Chevrolet Tahoe 2006-2014. Номера 22738725 22738722 22738721 22738726</description>
+        <param name="Партномер">22738725</param>
+        <param name="Тип Ozon">Накладка на элементы салона</param>
+      </offer>
+      <offer id="84176813" available="true">
+        <name>Ручка двери Cadillac Escalade/Tahoe 3 2007-2014 передняя правая 22738722</name>
+        <categoryId>11</categoryId>
+        <price>4531</price>
+        <oldprice>5890</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854917209.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854911307.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854922106.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854914027.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854907897.jpg</picture>
+        <weight>0.300</weight>
+        <dimensions>5.0/6.0/30.0</dimensions>
+        <description>Новые хром ручки на Cadillac Escalade и Chevrolet Tahoe 2006-2014. Номера 22738725 22738722 22738721 22738726</description>
+        <param name="Партномер">22738722</param>
+        <param name="Тип Ozon">Накладка на элементы салона</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>

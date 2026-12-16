@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-16T15:50:00+03:00">
+  <shop>
+    <name>Мой магазин</name>
+    <currencies><currency id="RUB" rate="1"/></currencies>
+    <categories>
+      <category id="1">Автомобили и мотоциклы</category>
+      <category id="2" parentId="1">Запчасти и аксессуары для автомобилей</category>
+      <category id="3" parentId="2">Автозапчасти</category>
+      <category id="15" parentId="3">Фильтры</category>
+    </categories>
+    <offers>
+      <offer id="84176771" available="true">
+        <name>Фильтр АКПП Cadillac Escalade 5 24294355</name>
+        <categoryId>15</categoryId>
+        <price>11250</price>
+        <oldprice>14625</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854921060.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854914063.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854914709.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854912839.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854911373.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854910449.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854907945.jpg</picture>
+        <weight>1.000</weight>
+        <dimensions>8.0/25.0/35.0</dimensions>
+        <description>Фильтр АКПП для Cadillac Escalade и Chevrolet Tahoe 2018-2024. OEM-номер детали 24294355</description>
+        <param name="Партномер">24294355</param>
+        <param name="OEM-номер">24294355</param>
+        <param name="Тип Ozon">Фильтр АКПП</param>
+      </offer>
+      <offer id="84176764" available="true">
+        <name>Фильтр АКПП Cadillac Escalade 3 24274402</name>
+        <categoryId>15</categoryId>
+        <price>6700</price>
+        <oldprice>8710</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854920255.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854920779.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854911404.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854921095.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-p/21854916637.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854914495.jpg</picture>
+        <weight>0.800</weight>
+        <dimensions>7.0/20.0/30.0</dimensions>
+        <description>&lt;strong&gt;Фильтр АКПП для Cadillac Escalade и Chevrolet Tahoe&lt;/strong&gt; &lt;strong&gt;Технические характеристики и применимость:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Марка и модель:&lt;/strong&gt; Cadillac Escalade (4 поколение), Chevrolet Tahoe (4 поколение)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Тип трансмиссии:&lt;/strong&gt; 8-ступенчатая автоматическая коробка передач (АКПП 8L45 / 8L90)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;OEM-номер детали детали (OEM):&lt;/strong&gt; 24274402&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Официальные взаимозаменяемые кросс-номера (GM / ACDelco):&lt;/strong&gt;. Концерн General Motors регулярно модернизирует компоненты и обновляет артикулы. Данный фильтр полностью идентичен и взаимозаменяем со следующими каталожными номерами: &lt;ul&gt; &lt;li&gt;&lt;strong&gt;24295812&lt;/strong&gt; (Актуальный заменяющий номер GM)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;24268875&lt;/strong&gt; / &lt;strong&gt;24294801&lt;/strong&gt; / &lt;strong&gt;24260071&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;TF922&lt;/strong&gt; (Каталожный номер по бренду ACDelco)&lt;/li&gt; &lt;/ul&gt; &lt;/strong&gt;</description>
+        <param name="Партномер">24274402</param>
+        <param name="OEM-номер">24274402</param>
+        <param name="Тип Ozon">Фильтр АКПП</param>
+      </offer>
+      <offer id="84176646" available="true">
+        <name>Фильтр воздушный Cadillac Escalade/Tahoe 3 25313349</name>
+        <categoryId>15</categoryId>
+        <price>2400</price>
+        <oldprice>3480</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-g/21854922424.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854910579.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854918086.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854912639.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854910389.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854909115.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854908075.jpg</picture>
+        <weight>0.680</weight>
+        <dimensions>38.0/28.0/8.0</dimensions>
+        <description>Воздушный фильтр для Cadillac Escalade и Chevrolet Tahoe 2000-2020. OEM-номер детали 25313349</description>
+        <param name="Партномер">25313349</param>
+        <param name="OEM-номер">25313349</param>
+        <param name="Тип Ozon">Фильтр воздушный</param>
+      </offer>
+      <offer id="84176841" available="true">
+        <name>Фильтр масляный PF63 Cadillac Escalade 4 12707246</name>
+        <categoryId>15</categoryId>
+        <price>1800</price>
+        <oldprice>2610</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854913452.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854910360.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854921026.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854914270.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854917713.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854922645.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854922163.jpg</picture>
+        <weight>0.340</weight>
+        <dimensions>11.0/9.0/9.0</dimensions>
+        <description>&lt;strong&gt;Масляный фильтр ACDelco для Cadillac Escalade&lt;/strong&gt; — это заводской стандарт надежности и стопроцентная защита вашего двигателя от преждевременного износа. Деталь разработана официальным подразделением &lt;strong&gt;General Motors&lt;/strong&gt; специально для мощных и высоконагруженных американских моторов V8. Узел обеспечивает идеальную фильтрацию моторного масла на протяжении всего межсервисного интервала. Совместимость с автомобилями концерна General Motors: &lt;ul&gt; &lt;li&gt;Cadillac Escalade / Escalade ESV (все модификации с 2007 по 2026 годы)&lt;/li&gt; &lt;li&gt;Chevrolet Tahoe&lt;/li&gt; &lt;li&gt;Chevrolet Suburban&lt;/li&gt; &lt;li&gt;Chevrolet Silverado 1500&lt;/li&gt; &lt;li&gt;GMC Yukon / Yukon XL&lt;/li&gt; &lt;li&gt;Поддерживает двигатели серий Vortec и EcoTec3 объемом 5.3L и 6.2L V8&lt;/li&gt; &lt;/ul&gt; Основной артикул GM: 12731742 Актуальный номер замены GM: 12735811 Короткие коды ACDelco: PF63, PF63E, PF63F Устаревшие / Альтернативные артикулы GM: 12707246, 12690385, 19330000, 19330001, 89017525 Если вы не нашли нужную деталь в каталоге, просто напишите нам наименование или артикул необходимых вам запчастей — мы оперативно проверим их наличие на складе. &lt;strong&gt;. &lt;/strong&gt;</description>
+        <param name="Партномер">12707246</param>
+        <param name="OEM-номер">12707246</param>
+        <param name="Тип Ozon">Набор для ТО</param>
+      </offer>
+      <offer id="84176715" available="true">
+        <name>Фильтр салона Cadillac Escalade 3 23281440</name>
+        <categoryId>15</categoryId>
+        <price>3750</price>
+        <oldprice>4875</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854917793.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854907743.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854918312.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854912953.jpg</picture>
+        <weight>0.250</weight>
+        <dimensions>5.0/23.0/26.0</dimensions>
+        <description>Фильтр салона для Cadillac Escalade и Chevrolet Tahoe 2015-2020. OEM-номер детали 23281440</description>
+        <param name="Партномер">23281440</param>
+        <param name="OEM-номер">23281440</param>
+        <param name="Тип Ozon">Фильтр салонный</param>
+      </offer>
+      <offer id="84176905" available="true">
+        <name>Фильтр салона Cadillac 3 Chevrolet 3 19338054</name>
+        <categoryId>15</categoryId>
+        <price>2813</price>
+        <oldprice>3657</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854918836.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854913409.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854914520.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854917230.jpg</picture>
+        <weight>0.350</weight>
+        <dimensions>4.0/22.0/26.0</dimensions>
+        <description>&lt;em&gt;Салоный фильтр Cadillac Chevrolet&lt;/em&gt; &lt;em&gt;Кадиллак Шевролет&lt;/em&gt; &lt;em&gt;&lt;/em&gt; &lt;em&gt;. CADILLAC	ATS 2013-2019&lt;/em&gt; &lt;em&gt;CADILLAC	CT4 2020-2022&lt;/em&gt; &lt;em&gt;CADILLAC	CT5 2020-2022&lt;/em&gt; &lt;em&gt;CADILLAC	CT6 2016-2020&lt;/em&gt; &lt;em&gt;CADILLAC	CTS 2014-2019&lt;/em&gt; &lt;em&gt;CADILLAC	ESCALADE	2021&lt;/em&gt; &lt;em&gt;CADILLAC	XT4 2019-2022&lt;/em&gt; &lt;em&gt;CADILLAC	XT5 2017-2022&lt;/em&gt; &lt;em&gt;CADILLAC	XT6 2020-2022&lt;/em&gt; &lt;em&gt;CHEVROLET TAHOE 2021&lt;/em&gt; &lt;em&gt;CHEVROLET TRAILBLAZER 2021&lt;/em&gt; &lt;em&gt;CHEVROLET TRAVERSE 2018-2021&lt;/em&gt; &lt;em&gt;CHEVROLET VOLT	2016-2019&lt;/em&gt; &lt;em&gt;CHEVROLET	BLAZER 2019-2021&lt;/em&gt; &lt;em&gt;CHEVROLET	CAMARO 2016-2021&lt;/em&gt; &lt;em&gt;CHEVROLET	COLORADO 2015-2021&lt;/em&gt; &lt;em&gt;CHEVROLET	CORVETTE	2021&lt;/em&gt; &lt;em&gt;CHEVROLET	CRUZE	2013-2019&lt;/em&gt; &lt;em&gt;CHEVROLET	EQUINOX	2018-2021&lt;/em&gt; &lt;em&gt;CHEVROLET	IMPALA 2014-2020&lt;/em&gt; &lt;em&gt;CHEVROLET	MALIBU 2016-2021&lt;/em&gt; &lt;em&gt;. 13356916&lt;/em&gt; &lt;em&gt;23456097&lt;/em&gt; &lt;em&gt;13508023&lt;/em&gt; &lt;em&gt;13540923&lt;/em&gt; &lt;em&gt;CF185&lt;/em&gt; &lt;em&gt;19338054 &lt;/em&gt; &lt;em&gt;13356914&lt;/em&gt; &lt;em&gt;CF1184C&lt;/em&gt; &lt;em&gt;Если вы не нашли нужную деталь в каталоге, просто напишите нам наименование или артикул необходимых вам запчастей — мы оперативно проверим их наличие на складе.&lt;/em&gt; &lt;em&gt;. &lt;/em&gt; &lt;em&gt;&lt;/em&gt; &lt;em&gt;. &lt;/em&gt;</description>
+        <param name="Партномер">19338054</param>
+        <param name="OEM-номер">19338054</param>
+        <param name="Тип Ozon">Фильтр салонный</param>
+      </offer>
+      <offer id="84176738" available="true">
+        <name>Фильтр масляный Cadillac Escalade/Tahoe 3 89017524</name>
+        <categoryId>15</categoryId>
+        <price>1680</price>
+        <oldprice>2436</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854911339.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-p/21854922109.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854914019.jpg</picture>
+        <weight>0.380</weight>
+        <dimensions>9.0/10.0/10.0</dimensions>
+        <description>&lt;em&gt;Фильтр масляный Cadillac Escalade/ Chevrolet Tahoe. &lt;/em&gt; &lt;em&gt;&lt;/em&gt; &lt;em&gt;. OEM-номер детали 89017524&lt;/em&gt; &lt;em&gt;Если вы не нашли нужную деталь в каталоге, просто напишите нам наименование или артикул необходимых вам запчастей — мы оперативно проверим их наличие на складе.&lt;/em&gt; &lt;em&gt;&lt;/em&gt; &lt;em&gt;&lt;/em&gt;</description>
+        <param name="Партномер">89017524</param>
+        <param name="OEM-номер">89017524</param>
+        <param name="Тип Ozon">Фильтр масляный</param>
+      </offer>
+      <offer id="84176892" available="true">
+        <name>Фильтр масляный PF 64 25206966</name>
+        <categoryId>15</categoryId>
+        <price>1680</price>
+        <oldprice>2436</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854907898.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854918767.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854918789.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854913585.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854909090.jpg</picture>
+        <weight>0.400</weight>
+        <dimensions>14.0/8.0/8.0</dimensions>
+        <description>&lt;strong&gt;Масляный фильтр ACDelco PF64&lt;/strong&gt; обеспечивает максимальную степень очистки масла и гарантирует надежную защиту двигателя. Этот элемент разработан официальным подразделением &lt;strong&gt;General Motors&lt;/strong&gt; специально для современных бензиновых моторов с высокими требованиями к давлению перепускного клапана.  Номера детали (OEM GM) и артикулы ACDelco: &lt;ul&gt; &lt;li&gt;25206966 — основной текущий OEM-номер детали General Motors.&lt;/li&gt; &lt;li&gt;12706595 — кросс-номер официальной сервисной замены.&lt;/li&gt; &lt;li&gt;12696048 — предыдущий конвейерный артикул детали.&lt;/li&gt; &lt;li&gt;12640445 — заводской серийный номер ранних ревизий.&lt;/li&gt; &lt;li&gt;PF64 / PF64E / PF64F — официальная маркировка по каталогу ACDelco.&lt;/li&gt; &lt;li&gt;19419226 / 19433951 — дополнительные артикулы официальной замены.&lt;/li&gt; &lt;/ul&gt; Главные преимущества детали: &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Полное соответствие строгим внутренним спецификациям General Motors.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Высокий порог работы перепускного клапана на уровне полутора бар.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Точная заводская калибровка клапанной системы под параметры мотора.&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Качественный фильтрующий материал с тонкостью отсева до тридцати микрон.&lt;/strong&gt;&lt;/li&gt; &lt;/ul&gt; Совместимость с автомобилями: CADILLAC	ATS 2013-2019 CADILLAC	CT6 2016-2018 CADILLAC	CTS 2014-2019 CHEVROLET BLAZER 2019-2021 CHEVROLET CAMARO	2016-2022 CHEVROLET CAPTIVA CHEVROLET CORVETTE	2014-2022 CHEVROLET CRUZE 2016-2019 CHEVROLET EQUINOX 2018-2022 CHEVROLET MALIBU	2013-2022 CHEVROLET SPARK	2016-2022 CHEVROLET TRAILBLAZER	2021-2022 CHEVROLET TRAVERSE	2018-2019 CHEVROLET TRAX	2021-2022 CHEVROLET VOLT	2017-2019. &lt;strong&gt;Актуальные длинные артикулы GM:&lt;/strong&gt; &lt;strong&gt;12706595&lt;/strong&gt;, &lt;strong&gt;12696048&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Предыдущие / Взаимозаменяемые артикулы GM:&lt;/strong&gt; 12640445, 12634126, 12683286, 19419332, 19422678, 19387942, 19381671, 25206966, 25206377&lt;/li&gt; &lt;/ul&gt; &lt;/strong&gt;</description>
+        <param name="Партномер">25206966</param>
+        <param name="OEM-номер">25206966</param>
+        <param name="Тип Ozon">Фильтр масляный</param>
+      </offer>
+      <offer id="84176747" available="true">
+        <name>Фильтр воздушный Cadillac Escalade 5 84121219</name>
+        <categoryId>15</categoryId>
+        <price>3000</price>
+        <oldprice>4350</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854914251.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854917927.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854914434.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854908676.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854908279.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854912377.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854923237.jpg</picture>
+        <weight>0.800</weight>
+        <dimensions>6.0/25.0/36.0</dimensions>
+        <description>Воздушный фильтр на Cadillac Escalade/Chevrolet Tahoe 2021 по наст. OEM-номер детали 84121219.</description>
+        <param name="Партномер">84121219</param>
+        <param name="OEM-номер">84121219</param>
+        <param name="Тип Ozon">Фильтр воздушный</param>
+      </offer>
+      <offer id="84176893" available="true">
+        <name>Фильтр масляный PF66 acdelco Escalade 5 12735608</name>
+        <categoryId>15</categoryId>
+        <price>1800</price>
+        <oldprice>2610</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854910592.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854910005.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854915999.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854918694.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854918467.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854923431.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854910768.jpg</picture>
+        <weight>0.270</weight>
+        <dimensions>10.0/9.0/9.0</dimensions>
+        <description>&lt;em&gt;&lt;strong&gt;Масляный фильтр PF66&lt;/strong&gt;&lt;/em&gt; Применяемость&lt;strong&gt;:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Cadillac Escalade 5&lt;/strong&gt; (с 2021 по 2026+ г.в.) — для дизельного двигателя &lt;strong&gt;3.0L Duramax&lt;/strong&gt;.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Chevrolet Tahoe 5&lt;/strong&gt; (с 2021 по 2026+ г.в.) — для дизельного двигателя &lt;strong&gt;3.0L Duramax&lt;/strong&gt;.&lt;/li&gt; &lt;li&gt;Подходит также для &lt;strong&gt;GMC Yukon&lt;/strong&gt; (3.0L Duramax) и бензиновых двигателей 2.0L Turbo на кроссоверах и седанах &lt;strong&gt;Cadillac XT4, XT5, XT6, CT4, CT5&lt;/strong&gt;.&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Номера и кросс-коды (OEM GM):&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;Основной код ACDelco: &lt;strong&gt;PF66&lt;/strong&gt;&lt;/li&gt; &lt;li&gt;Артикулы GM: &lt;strong&gt;12735609&lt;/strong&gt;, &lt;strong&gt;12735608&lt;/strong&gt;, &lt;strong&gt;12727115&lt;/strong&gt;, &lt;strong&gt;55495105&lt;/strong&gt;, &lt;strong&gt;19458922&lt;/strong&gt;&lt;/li&gt; &lt;/ul&gt; Если вы не нашли нужную деталь в каталоге, просто напишите нам наименование или артикул необходимых вам запчастей — мы оперативно проверим их наличие на складе. &lt;strong&gt;. &lt;/strong&gt;</description>
+        <param name="Партномер">12735608</param>
+        <param name="OEM-номер">12735608</param>
+        <param name="Тип Ozon">Фильтр масляный</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>

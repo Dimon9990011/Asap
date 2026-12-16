@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-16T15:50:00+03:00">
+  <shop>
+    <name>Мой магазин</name>
+    <currencies><currency id="RUB" rate="1"/></currencies>
+    <categories>
+      <category id="1">Автомобили и мотоциклы</category>
+      <category id="2" parentId="1">Запчасти и аксессуары для автомобилей</category>
+      <category id="3" parentId="2">Автозапчасти</category>
+      <category id="13" parentId="3">Крепёж и фурнитура</category>
+    </categories>
+    <offers>
+      <offer id="84176760" available="true">
+        <name>Заглушка крышка буксировочного крюка Cadillac Escalade 5 84341210</name>
+        <categoryId>13</categoryId>
+        <price>13280</price>
+        <oldprice>17264</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854907942.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854910423.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854911468.jpg</picture>
+        <weight>0.150</weight>
+        <dimensions>4.0/13.0/15.0</dimensions>
+        <description>Заглушка буксировочного крюка на Cadillac Escalade 2020-2025. OEM-номер детали 84341210</description>
+        <param name="Партномер">84341210</param>
+        <param name="OEM-номер">84341210</param>
+        <param name="Тип Ozon">Заглушка для автокрепежа</param>
+      </offer>
+      <offer id="84176672" available="true">
+        <name>Петля двери Cadillac Escalade/Tahoe 3 2006-2014 левая 20969645</name>
+        <categoryId>13</categoryId>
+        <price>11250</price>
+        <oldprice>14625</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854917802.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854922622.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854922161.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854907740.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854918297.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854912941.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854918724.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-0/21854913408.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-a/21854914498.jpg</picture>
+        <weight>0.900</weight>
+        <dimensions>6.0/12.0/20.0</dimensions>
+        <description>&lt;strong&gt;Петля двери для Cadillac Escalade 2006–2014 годов&lt;/strong&gt; полностью устраняет проблему провисания кузовных элементов. Она восстанавливает мягкое заводское закрытие тяжелой створки автомобиля. Деталь разработана специально для третьего поколения внедорожников на платформе &lt;strong&gt;GMT900.&lt;/strong&gt; Совместимость с автомобилями платформы GMT900: &lt;ul&gt; &lt;li&gt;Cadillac Escalade&lt;/li&gt; &lt;li&gt;Cadillac Escalade ESV / EXT&lt;/li&gt; &lt;li&gt;Chevrolet Tahoe&lt;/li&gt; &lt;li&gt;Chevrolet Suburban&lt;/li&gt; &lt;li&gt;GMC Yukon&lt;/li&gt; &lt;li&gt;GMC Yukon XL&lt;/li&gt; &lt;/ul&gt; Если вы не нашли нужную деталь в каталоге, просто напишите нам наименование или артикул необходимых вам запчастей — мы оперативно проверим их наличие на складе. &lt;strong&gt;. &lt;/strong&gt; OEM-номер детали 20969645 20969646</description>
+        <param name="Партномер">20969645</param>
+        <param name="OEM-номер">20969645</param>
+        <param name="Тип Ozon">Фиксатор автомобильный</param>
+      </offer>
+      <offer id="84176673" available="true">
+        <name>Петля двери Cadillac Escalade/Tahoe 3 2006-2014 правая 20969646</name>
+        <categoryId>13</categoryId>
+        <price>13281</price>
+        <oldprice>17265</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854908062.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854910386.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854909107.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-0/21854913444.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854910356.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854921042.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854914222.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854917689.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854922633.jpg</picture>
+        <weight>0.900</weight>
+        <dimensions>6.0/12.0/20.0</dimensions>
+        <description>&lt;strong&gt;Петля двери для Cadillac Escalade 2006–2014 годов&lt;/strong&gt; полностью устраняет проблему провисания кузовных элементов. Она восстанавливает мягкое заводское закрытие тяжелой створки автомобиля. Деталь разработана специально для третьего поколения внедорожников на платформе &lt;strong&gt;GMT900.&lt;/strong&gt; Совместимость с автомобилями платформы GMT900: &lt;ul&gt; &lt;li&gt;Cadillac Escalade&lt;/li&gt; &lt;li&gt;Cadillac Escalade ESV / EXT&lt;/li&gt; &lt;li&gt;Chevrolet Tahoe&lt;/li&gt; &lt;li&gt;Chevrolet Suburban&lt;/li&gt; &lt;li&gt;GMC Yukon&lt;/li&gt; &lt;li&gt;GMC Yukon XL&lt;/li&gt; &lt;/ul&gt; Если вы не нашли нужную деталь в каталоге, просто напишите нам наименование или артикул необходимых вам запчастей — мы оперативно проверим их наличие на складе. &lt;strong&gt;. &lt;/strong&gt; OEM-номер детали 20969645 20969646</description>
+        <param name="Партномер">20969646</param>
+        <param name="OEM-номер">20969646</param>
+        <param name="Тип Ozon">Фиксатор автомобильный</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>

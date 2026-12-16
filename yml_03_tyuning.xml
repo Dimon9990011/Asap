@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-16T15:50:00+03:00">
+  <shop>
+    <name>Мой магазин</name>
+    <currencies><currency id="RUB" rate="1"/></currencies>
+    <categories>
+      <category id="1">Автомобили и мотоциклы</category>
+      <category id="2" parentId="1">Запчасти и аксессуары для автомобилей</category>
+      <category id="3" parentId="2">Автозапчасти</category>
+      <category id="10" parentId="3">Кузовные детали и оптика</category>
+      <category id="12" parentId="3">Внешний тюнинг и обвес</category>
+    </categories>
+    <offers>
+      <offer id="84176868" available="true">
+        <name>Молдинг капота Cadillac Escalade 5 84731889</name>
+        <categoryId>12</categoryId>
+        <price>25313</price>
+        <oldprice>32907</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-0/21854922156.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854917805.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854907728.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854918309.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854912960.jpg</picture>
+        <weight>0.900</weight>
+        <dimensions>10.0/10.0/135.0</dimensions>
+        <description>&lt;em&gt;Молдинг капота для Cadillac Escalade 2021-2025&lt;/em&gt; &lt;em&gt;OEM-номер детали 84731889&lt;/em&gt;</description>
+        <param name="Партномер">84731889</param>
+        <param name="Тип Ozon">Дефлектор капота</param>
+      </offer>
+      <offer id="84176699" available="true">
+        <name>Подкрылок передний левый Cadillac Escalade 4 22806320</name>
+        <categoryId>10</categoryId>
+        <price>18750</price>
+        <oldprice>24375</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854918771.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854913383.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854914465.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854917195.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854911293.jpg</picture>
+        <weight>2.500</weight>
+        <dimensions>20.0/50.0/78.0</dimensions>
+        <description>Передний левый подкрылок Cadillac Escalade 2015-2020. OEM-номер детали 22806320</description>
+        <param name="Партномер">22806320</param>
+        <param name="OEM-номер">22806320</param>
+        <param name="Тип Ozon">Подкрылки</param>
+      </offer>
+      <offer id="84176857" available="true">
+        <name>Решетка радиатора Cadillac Escalade 3 23405570</name>
+        <categoryId>10</categoryId>
+        <price>65625</price>
+        <oldprice>85313</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854922116.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854914024.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854907902.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854918843.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-g/21854918716.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854913597.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854909092.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854914235.jpg</picture>
+        <weight>4.500</weight>
+        <dimensions>30.0/40.0/140.0</dimensions>
+        <description>Решетка радиатора переднего бампера для Cadillac Escalade 2015-2020 (Хром) — &lt;strong&gt; &lt;/strong&gt;OEM 23405570 Решетка радиатора для Cadillac Escalade 4 поколения (платформа К2ХХ, 2015–2020 гг.) &lt;strong&gt;Преимущества детали GM:&lt;/strong&gt; &lt;strong&gt;Безупречный заводской хром:&lt;/strong&gt; Многослойное хромированное напыление GM обладает максимальной устойчивостью к агрессивным дорожным реагентам, солям и бесконтактным мойкам высокого давления. &lt;strong&gt;Идеальная посадка по бамперу:&lt;/strong&gt; Решетка изготовлена на заводе-производителе автомобиля, поэтому встает строго в штатные места без перекосов и необходимости подгонки. &lt;strong&gt;Высокопрочный ABS-пластик:&lt;/strong&gt; Основа детали устойчива к сильным температурным перепадам, дорожным вибрациям и ударам мелкого гравия на трассе. &lt;strong&gt; &lt;strong&gt;Совместимость по автомобилям:&lt;/strong&gt; &lt;strong&gt;Марка и модель:&lt;/strong&gt; Cadillac Escalade / Escalade ESV (4 поколение) &lt;strong&gt;Года выпуска:&lt;/strong&gt; 2015, 2016, 2017, 2018, 2019, 2020 гг. &lt;strong&gt;Платформа кузова:&lt;/strong&gt; К2ХХ &lt;strong&gt;Комплектации:&lt;/strong&gt; Luxury, Premium Luxury, Platinum (классический хром) &lt;strong&gt;Каталожные номера детали:&lt;/strong&gt; &lt;strong&gt;OEM-номер GM:&lt;/strong&gt; 23405570 &lt;strong&gt;Взаимозаменяемые кросс-номера:&lt;/strong&gt; 84154148, 23214878 (и другие официальные замены артикулов General Motors для этого типа решетки). &lt;strong&gt;Технические характеристики:&lt;/strong&gt; &lt;strong&gt;Состояние:&lt;/strong&gt; Новое &lt;strong&gt;Производитель:&lt;/strong&gt; General Motors &lt;strong&gt;Покрытие:&lt;/strong&gt; Хром глянцевый (Chrome Gloss) &lt;/strong&gt;</description>
+        <param name="Партномер">23405570</param>
+        <param name="OEM-номер">23405570</param>
+        <param name="Тип Ozon">Решетка радиатора</param>
+      </offer>
+      <offer id="84176870" available="true">
+        <name>Молдинг капота Cadillac Escalade 5 84731887</name>
+        <categoryId>12</categoryId>
+        <price>25313</price>
+        <oldprice>32907</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854917945.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854914470.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854908675.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854908302.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854912399.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854923276.jpg</picture>
+        <weight>0.900</weight>
+        <dimensions>10.0/10.0/135.0</dimensions>
+        <description>&lt;em&gt;Молдинг капота для Cadillac Escalade 2021-2025&lt;/em&gt; &lt;em&gt;OEM-номер детали 84731887&lt;/em&gt;</description>
+        <param name="Партномер">84731887</param>
+        <param name="Тип Ozon">Дефлектор капота</param>
+      </offer>
+      <offer id="84176714" available="true">
+        <name>Нижняя решетка радиатора Cadillac Escalade 5 84855733</name>
+        <categoryId>10</categoryId>
+        <price>28125</price>
+        <oldprice>36563</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854910554.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854909974.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854915982.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854918657.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854918542.jpg</picture>
+        <weight>2.500</weight>
+        <dimensions>15.0/35.0/80.0</dimensions>
+        <description>Передняя нижняя решётка в бампер на Cadillac Escalade 2021-2024. OEM-номер детали 84855733</description>
+        <param name="Партномер">84855733</param>
+        <param name="OEM-номер">84855733</param>
+        <param name="Тип Ozon">Решетка радиатора</param>
+      </offer>
+      <offer id="84176875" available="true">
+        <name>Подкрылок передний левый Cadillac Escalade 5 85523642</name>
+        <categoryId>10</categoryId>
+        <price>28125</price>
+        <oldprice>36563</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-a/21854923354.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854910798.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854917122.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854917716.jpg</picture>
+        <weight>1.500</weight>
+        <dimensions>15.0/45.0/85.0</dimensions>
+        <description>&lt;em&gt;Подкрылок передний левый для Cadillac Escalade и Chevrolet Tahoe 2021-2026&lt;/em&gt; &lt;em&gt;OEM-номер детали 85523642&lt;/em&gt; &lt;em&gt;В наличии большое количество, при покупке от 10 шт будет оптовая цена. &lt;/em&gt;</description>
+        <param name="Партномер">85523642</param>
+        <param name="OEM-номер">85523642</param>
+        <param name="Тип Ozon">Подкрылки</param>
+      </offer>
+      <offer id="84176847" available="true">
+        <name>Решетка радиатора Chery Tiggo 7 Pro T1E 2020-2024 602002062AA</name>
+        <categoryId>10</categoryId>
+        <price>21719</price>
+        <oldprice>28235</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854909779.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-i/21854916846.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854908455.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-g/21854915800.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854922857.jpg</picture>
+        <weight>2.200</weight>
+        <dimensions>15.0/35.0/100.0</dimensions>
+        <description>&lt;em&gt;Решетка радиатора Chery Tiggo 7 Pro T1E 2020-2024&lt;/em&gt; &lt;em&gt;OEM-номер детали 602002062AA&lt;/em&gt; &lt;em&gt;&lt;/em&gt;</description>
+        <param name="Партномер">602002062AA</param>
+        <param name="OEM-номер">602002062AA</param>
+        <param name="Тип Ozon">Решетка радиатора</param>
+      </offer>
+      <offer id="84176869" available="true">
+        <name>Молдинг капота Cadillac Escalade 5 84731888</name>
+        <categoryId>12</categoryId>
+        <price>25313</price>
+        <oldprice>32907</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854909277.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854908012.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854915876.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854916969.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854921237.jpg</picture>
+        <weight>0.900</weight>
+        <dimensions>10.0/10.0/135.0</dimensions>
+        <description>&lt;em&gt;Молдинг капота для Cadillac Escalade 2021-2025&lt;/em&gt; &lt;em&gt;OEM-номер детали 84731888&lt;/em&gt;</description>
+        <param name="Партномер">84731888</param>
+        <param name="Тип Ozon">Дефлектор капота</param>
+      </offer>
+      <offer id="84176719" available="true">
+        <name>Накладка на противотуманную фару птф Cadillac Escalade 4 2015-2020 правая 23445443</name>
+        <categoryId>12</categoryId>
+        <price>9375</price>
+        <oldprice>12188</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854916693.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854909241.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854919069.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854918391.jpg</picture>
+        <weight>0.220</weight>
+        <dimensions>5.0/10.0/50.0</dimensions>
+        <description>Молдинги птф Кадиллак Эскалейд 2015-2020. OEM-номер детали 23445442 23445443</description>
+        <param name="Партномер">23445443</param>
+        <param name="OEM-номер">23445443</param>
+        <param name="Тип Ozon">Накладка на автомобиль</param>
+      </offer>
+      <offer id="84176872" available="true">
+        <name>Решетка радиатора Cadillac Escalade 5 85000004</name>
+        <categoryId>10</categoryId>
+        <price>85938</price>
+        <oldprice>111719</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854922452.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-0/21854923020.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854908945.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-p/21854918941.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854918907.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854912104.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854914600.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854914397.jpg</picture>
+        <weight>5.000</weight>
+        <dimensions>35.0/40.0/150.0</dimensions>
+        <description>Решётка радиатора для Cadillac Escalade 2021-2025 OEM-номер детали 85000004</description>
+        <param name="Партномер">85000004</param>
+        <param name="OEM-номер">85000004</param>
+        <param name="Тип Ozon">Решетка радиатора</param>
+      </offer>
+      <offer id="84176876" available="true">
+        <name>Подкрылок передний правый Cadillac Escalade 5 84856828</name>
+        <categoryId>10</categoryId>
+        <price>28125</price>
+        <oldprice>36563</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-g/21854914900.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854910480.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854912085.jpg</picture>
+        <weight>1.000</weight>
+        <dimensions>15.0/50.0/80.0</dimensions>
+        <description>Подкрылок передний правый для Cadillac Escalade и Chevrolet Tahoe 2021-2026 OEM-номер детали 84856828</description>
+        <param name="Партномер">84856828</param>
+        <param name="OEM-номер">84856828</param>
+        <param name="Тип Ozon">Подкрылки</param>
+      </offer>
+      <offer id="84176873" available="true">
+        <name>Решетка радиатора Cadillac Escalade 5 85000010</name>
+        <categoryId>10</categoryId>
+        <price>85938</price>
+        <oldprice>111719</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854909963.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854920936.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854916328.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854912964.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854917647.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854922090.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854910518.jpg</picture>
+        <weight>5.000</weight>
+        <dimensions>35.0/40.0/150.0</dimensions>
+        <description>&lt;em&gt;Решётка радиатора для Cadillac Escalade 2021-2025&lt;/em&gt; &lt;em&gt;OEM-номер детали 85000010&lt;/em&gt;</description>
+        <param name="Партномер">85000010</param>
+        <param name="OEM-номер">85000010</param>
+        <param name="Тип Ozon">Решетка радиатора</param>
+      </offer>
+      <offer id="84176700" available="true">
+        <name>Подкрылок передний правый Cadillac Escalade 4 22806321</name>
+        <categoryId>10</categoryId>
+        <price>18750</price>
+        <oldprice>24375</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854919900.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854912261.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854914289.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854916752.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854912146.jpg</picture>
+        <weight>2.500</weight>
+        <dimensions>20.0/50.0/78.0</dimensions>
+        <description>Передний правый подкрылок Cadillac Escalade 2015-2020. OEM-номер детали 22806321</description>
+        <param name="Партномер">22806321</param>
+        <param name="OEM-номер">22806321</param>
+        <param name="Тип Ozon">Подкрылки</param>
+      </offer>
+      <offer id="84176758" available="true">
+        <name>Решетка радиатора Cadillac Escalade 4 (14-20) 23399558</name>
+        <categoryId>10</categoryId>
+        <price>85938</price>
+        <oldprice>111719</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854919244.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854907937.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854910419.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854911431.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854921103.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854914078.jpg</picture>
+        <weight>4.500</weight>
+        <dimensions>30.0/40.0/140.0</dimensions>
+        <description>Решетка радиатора Cadillac Escalade 4 GM передняя решетка радиатора для &lt;strong&gt;Cadillac Escalade 4 поколения (2015, 2016, 2017, 2018, 2019, 2020 годов выпуска)&lt;/strong&gt;. Деталь в заводской коробке, в защитной пленке, без дефектов и следов установки. General Motors (США). Подходит на обычную и удлиненную версию ESV. Есть место под переднюю камеру и датчик дистанции (дистроник). &lt;strong&gt;Номера для сверки:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Основной OEM:&lt;/strong&gt; 23399558&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Официальные кросс-номера GM:&lt;/strong&gt; 23405568, 23329114, 23181989&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Код в каталогах:&lt;/strong&gt; GM1200914&lt;/li&gt; &lt;/ul&gt; Плюсы GM, о которых нужно знать: &lt;ul&gt; &lt;li&gt;Хром GM не вздувается от дорожных реагентов и моек.&lt;/li&gt; &lt;li&gt;Никаких «доработок напильником» и зазоров — встает в бампер идеально за 15 минут.&lt;/li&gt; &lt;li&gt;Крепкий пластик защитит радиаторы от камней на трассе в отличие от дешевых реплик.&lt;/li&gt; &lt;/ul&gt; &lt;/strong&gt;</description>
+        <param name="Партномер">23399558</param>
+        <param name="OEM-номер">23399558</param>
+        <param name="Тип Ozon">Решетка радиатора</param>
+      </offer>
+      <offer id="84176720" available="true">
+        <name>Накладка на противотуманную фару птф Cadillac Escalade 4 2015-2020 левая 23445442</name>
+        <categoryId>12</categoryId>
+        <price>9375</price>
+        <oldprice>12188</oldprice>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854914671.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854912816.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854911291.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854910428.jpg</picture>
+        <weight>0.220</weight>
+        <dimensions>5.0/10.0/50.0</dimensions>
+        <description>Молдинги птф Кадиллак Эскалейд 2015-2020. OEM-номер детали 23445442 23445443</description>
+        <param name="Партномер">23445442</param>
+        <param name="OEM-номер">23445442</param>
+        <param name="Тип Ozon">Накладка на автомобиль</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
