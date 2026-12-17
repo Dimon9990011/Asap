@@ -1,0 +1,332 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-17T14:15:00+03:00">
+  <shop>
+    <name>Auto parts store</name>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="7">Подвеска и рулевое</category>
+      <category id="9">Электрика и электроника</category>
+    </categories>
+    <offers>
+    <offer id="84176750" available="true">
+      <sku_code>84176750</sku_code>
+      <name>Передний амортизатор Cadillac Escalade 5 2021-2024 22358402</name>
+      <description>Передний амортизатор Cadillac Escalade и Chevrolet Tahoe 2021-2024. OEM-номер детали 22358402. Распродажа.</description>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854917107.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854917678.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854909777.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-e/21854916842.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854908434.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854915775.jpg</picture>
+      <categoryId>7</categoryId>
+      <currencyId>RUB</currencyId>
+      <quantity>19</quantity>
+      <oldprice>19160</oldprice>
+      <price>13680</price>
+      <weight>5.000</weight>
+      <dimensions>16/16/75</dimensions>
+      <Tnved>8708803509</Tnved>
+      <param name="Партномер">22358402</param>
+      <param name="OEM-номер">22358402</param>
+      <param name="Тип Ozon">Амортизатор подвески</param>
+    </offer>
+    <offer id="84176722" available="true">
+      <sku_code>84176722</sku_code>
+      <name>Задний амортизатор Cadillac Escalade 3 23487280</name>
+      <description>Задние амортизаторы Cadillac Escalade и Chevrolet Tahoe 2006-2014. OEM-номер детали 23487280</description>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854914420.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854914855.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854910483.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854912061.jpg</picture>
+      <categoryId>7</categoryId>
+      <currencyId>RUB</currencyId>
+      <quantity>23</quantity>
+      <oldprice>23450</oldprice>
+      <price>16750</price>
+      <weight>4.200</weight>
+      <dimensions>8/10/85</dimensions>
+      <Tnved>8708803509</Tnved>
+      <param name="Партномер">23487280</param>
+      <param name="OEM-номер">23487280</param>
+      <param name="Тип Ozon">Амортизатор подвески</param>
+    </offer>
+    <offer id="84176746" available="true">
+      <sku_code>84176746</sku_code>
+      <name>Амортизаторы задние Cadillac CT6 23405720</name>
+      <description>Амортизаторы задние Cadillac CT6 &lt;/strong&gt; Верните вашему Cadillac CT6 первозданную плавность хода, представительский комфорт и безупречную управляемость. Предлагаем абсолютно новые амортизаторы General Motors с адаптивной системой регулировки жесткости подвески Magnetic Ride Control. Больше не нужно ждать долгую доставку под заказ — детали находятся на нашем складе и готовы к установке. &lt;strong&gt;Технические характеристики и применимость:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Марка и модель:&lt;/strong&gt; Cadillac CT6 (первое поколение)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Тип привода:&lt;/strong&gt; Полный привод (AWD / 4WD)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Подвеска:&lt;/strong&gt; Адаптивная электронная (Magnetic Ride Control)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Состояние:&lt;/strong&gt; &lt;/li&gt; &lt;li&gt;&lt;strong&gt;Комплектация:&lt;/strong&gt; В наличии задняя и передняя ось (продажа комплектом или по отдельности)&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Каталожные номера деталей (OEM):&lt;/strong&gt; &lt;strong&gt;Задние амортизаторы (AWD):&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;23405720&lt;/strong&gt; (Основной артикул задней оси для версий с полным приводом)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;84239993&lt;/strong&gt; (Взаимозаменяемый кросс-номер)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;84130116&lt;/strong&gt; (Дополнительный номер GM&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Почему стоит выбрать амортизаторы GM:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Отсутствие ошибок по электронике:&lt;/strong&gt; Бортовой компьютер и датчики положения кузова мгновенно распознают новые стойки. Это полностью исключает появление ошибок подвески на приборной панели.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Безопасность полного привода:&lt;/strong&gt; Новые амортизаторы гарантируют максимальное и стабильное пятно контакта всех четырех колес с дорогой, что критически важно для правильной работы системы AWD при резких маневрах и торможении.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Максимальный рабочий ресурс:&lt;/strong&gt; Заводское качество сборки, усиленные сальники и магнитореологическая жидкость обеспечивают долговечность узла даже при сильных температурных перепадах и на плохом дорожном покрытии.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Идеальный монтаж:&lt;/strong&gt; Полное совпадение геометрии, верхних опор и штатных электрических разъемов подключения. Стойки встают на свои места без каких-либо доработок.&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Профессиональная установка с гарантией:&lt;/strong&gt;. Вам не придется искать проверенное СТО и рисковать качеством монтажа сложной адаптивной подвески. Вы можете установить купленные амортизаторы в нашем специализированном сервисе Cadillac.  &lt;/strong&gt;</description>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854918841.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854907899.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854918742.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-g/21854913568.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854909084.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854914239.jpg</picture>
+      <categoryId>7</categoryId>
+      <currencyId>RUB</currencyId>
+      <quantity>4</quantity>
+      <oldprice>20540</oldprice>
+      <price>14670</price>
+      <weight>4.400</weight>
+      <dimensions>12/15/89</dimensions>
+      <Tnved>8708299009</Tnved>
+      <param name="Партномер">23405720</param>
+      <param name="OEM-номер">23405720</param>
+      <param name="Тип Ozon">Запчасти автомобильные</param>
+    </offer>
+    <offer id="84176762" available="true">
+      <sku_code>84176762</sku_code>
+      <name>Передний амортизатор Cadillac CT6 84130114</name>
+      <description>Передние амортизаторы Cadillac CT6 Подходят на 2-Matic OEM-номер детали 84130114</description>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854910414.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854911467.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854921359.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854914067.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854914700.jpg</picture>
+      <categoryId>7</categoryId>
+      <currencyId>RUB</currencyId>
+      <quantity>2</quantity>
+      <oldprice>20720</oldprice>
+      <price>14800</price>
+      <weight>4.500</weight>
+      <dimensions>15/16/70</dimensions>
+      <Tnved>8708803509</Tnved>
+      <param name="Партномер">84130114</param>
+      <param name="OEM-номер">84130114</param>
+      <param name="Тип Ozon">Амортизатор подвески</param>
+    </offer>
+    <offer id="84176733" available="true">
+      <sku_code>84176733</sku_code>
+      <name>Опора переднего амортизатора Cadillac Escalade 3 15840282</name>
+      <description>Опора переднего амортизатора для Cadillac Escalade и Chevrolet Tahoe 2006-2014. OEM-номер детали 15840282</description>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854909074.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854914263.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854917932.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854914412.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854908690.jpg</picture>
+      <categoryId>7</categoryId>
+      <currencyId>RUB</currencyId>
+      <quantity>6</quantity>
+      <oldprice>8890</oldprice>
+      <price>6350</price>
+      <weight>1.300</weight>
+      <dimensions>10/18/19</dimensions>
+      <Tnved>8708809909</Tnved>
+      <param name="Партномер">15840282</param>
+      <param name="OEM-номер">15840282</param>
+      <param name="Тип Ozon">Опора амортизатора</param>
+    </offer>
+    <offer id="84176679" available="true">
+      <sku_code>84176679</sku_code>
+      <name>Рычаг Cadillac Escalade/Tahoe 3 25812726</name>
+      <description>Рычаг Cadillac Escalade/Tahoe 2006-2014. Правый. OEM-номер детали 25812726</description>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854922866.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854909253.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854908010.jpg</picture>
+      <categoryId>7</categoryId>
+      <currencyId>RUB</currencyId>
+      <quantity>23</quantity>
+      <oldprice>13210</oldprice>
+      <price>9430</price>
+      <weight>3.050</weight>
+      <dimensions>6/27/28</dimensions>
+      <Tnved>8708809909</Tnved>
+      <LotQuantity>1</LotQuantity>
+      <param name="Партномер">25812726</param>
+      <param name="OEM-номер">25812726</param>
+      <param name="Тип Ozon">Рычаг рулевого управления</param>
+    </offer>
+    <offer id="84176669" available="true">
+      <sku_code>84176669</sku_code>
+      <name>Рычаг верхний Cadillac Escalade 4 84437972</name>
+      <description>Рычаги верхние для Cadillac Escalade 2021-2023. Chevrolet Tahoe 2021-2023. OEM-номер детали 84437972. Правый.</description>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854914060.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854914691.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-a/21854912842.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854911360.jpg</picture>
+      <categoryId>7</categoryId>
+      <currencyId>RUB</currencyId>
+      <quantity>2</quantity>
+      <oldprice>14260</oldprice>
+      <price>10180</price>
+      <weight>2.000</weight>
+      <dimensions>10/15/30</dimensions>
+      <Tnved>8708809909</Tnved>
+      <LotQuantity>1</LotQuantity>
+      <param name="Партномер">84437972</param>
+      <param name="OEM-номер">84437972</param>
+      <param name="Тип Ozon">Рычаг рулевого управления</param>
+    </offer>
+    <offer id="84176685" available="true">
+      <sku_code>84176685</sku_code>
+      <name>Ступица передняя Cadillac Escalade/Tahoe 4 84856654</name>
+      <description>Ступица передняя Cadillac Escalade и Chevrolet Tahoe 2006-2014 OEM-номер детали 84856654 Возможна установка в нашем специализированном сервисе с гарантией.</description>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854910543.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854918112.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854912719.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-p/21854910373.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854909114.jpg</picture>
+      <categoryId>7</categoryId>
+      <currencyId>RUB</currencyId>
+      <quantity>13</quantity>
+      <oldprice>17210</oldprice>
+      <price>12290</price>
+      <weight>6.300</weight>
+      <dimensions>18/28/28</dimensions>
+      <Tnved>8708709109</Tnved>
+      <param name="Партномер">84856654</param>
+      <param name="OEM-номер">84856654</param>
+      <param name="Тип Ozon">Ступица</param>
+    </offer>
+    <offer id="84176782" available="true">
+      <sku_code>84176782</sku_code>
+      <name>Задний амортизатор Cadillac Escalade 5 2021-2024 22358405</name>
+      <description>Амортизаторы на Кадиллак Эскалейд 2020-2023. Задние номер запчасти 22358405 Как на фото. Цена за 1 амортизатор. Новые. Есть передние и задние амортизаторы. Распродажа</description>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854919057.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854918328.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854922447.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854923022.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854908940.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854918902.jpg</picture>
+      <categoryId>7</categoryId>
+      <currencyId>RUB</currencyId>
+      <quantity>16</quantity>
+      <oldprice>20210</oldprice>
+      <price>14430</price>
+      <weight>4.800</weight>
+      <dimensions>14/18/72</dimensions>
+      <Tnved>8708803509</Tnved>
+      <param name="Партномер">22358405</param>
+      <param name="OEM-номер">22358405</param>
+      <param name="Тип Ozon">Амортизатор подвески</param>
+    </offer>
+    <offer id="84176678" available="true">
+      <sku_code>84176678</sku_code>
+      <name>Рычаги Cadillac Escalade/Tahoe 3 25812725</name>
+      <description>Рычаг верхний левый Cadillac Escalade/Chevrolet Tahoe. 2006-2014. OEM-номер детали 25812725</description>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854912991.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854916319.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854917533.jpg</picture>
+      <categoryId>7</categoryId>
+      <currencyId>RUB</currencyId>
+      <quantity>22</quantity>
+      <oldprice>13180</oldprice>
+      <price>9410</price>
+      <weight>3.040</weight>
+      <dimensions>6/27/28</dimensions>
+      <Tnved>8708809909</Tnved>
+      <LotQuantity>1</LotQuantity>
+      <param name="Партномер">25812725</param>
+      <param name="OEM-номер">25812725</param>
+      <param name="Тип Ozon">Рычаг рулевого управления</param>
+    </offer>
+    <offer id="84176666" available="true">
+      <sku_code>84176666</sku_code>
+      <name>Рычаг верхний Cadillac Escalade 5 84437973</name>
+      <description>Рычаги верхние для Cadillac Escalade 2021-2025. Chevrolet Tahoe 2021-2025. OEM-номер детали 84437973. Левый.</description>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854914275.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854916760.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854912159.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854919351.jpg</picture>
+      <categoryId>7</categoryId>
+      <currencyId>RUB</currencyId>
+      <quantity>2</quantity>
+      <oldprice>14260</oldprice>
+      <price>10180</price>
+      <weight>2.000</weight>
+      <dimensions>10/15/30</dimensions>
+      <Tnved>8708809909</Tnved>
+      <LotQuantity>1</LotQuantity>
+      <param name="Партномер">84437973</param>
+      <param name="OEM-номер">84437973</param>
+      <param name="Тип Ozon">Рычаг рулевого управления</param>
+    </offer>
+    <offer id="84176808" available="true">
+      <sku_code>84176808</sku_code>
+      <name>Амортизатор передний Cadillac srx 2004-2009 19300030</name>
+      <description>Передние амортизаторы для Cadillac SRX 2003-2009. OEM-номер детали 19300030</description>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854910453.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-p/21854907961.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854920319.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854920844.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854911388.jpg</picture>
+      <categoryId>7</categoryId>
+      <currencyId>RUB</currencyId>
+      <quantity>19</quantity>
+      <oldprice>23970</oldprice>
+      <price>17120</price>
+      <weight>3.700</weight>
+      <dimensions>16/16/80</dimensions>
+      <Tnved>8708803509</Tnved>
+      <param name="Партномер">19300030</param>
+      <param name="OEM-номер">19300030</param>
+      <param name="Тип Ozon">Амортизатор подвески</param>
+    </offer>
+    <offer id="84176692" available="true">
+      <sku_code>84176692</sku_code>
+      <name>Рычаг передний Cadillac XT5 84263005</name>
+      <description>&lt;em&gt;Передний нижний левый рычаг для Cadillac XT5 и GMC Acadia 2017-2022&lt;/em&gt; &lt;em&gt;OEM-номер детали 84263005&lt;/em&gt;</description>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854907735.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-0/21854918340.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854912935.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-g/21854918896.jpg</picture>
+      <categoryId>7</categoryId>
+      <currencyId>RUB</currencyId>
+      <quantity>9</quantity>
+      <oldprice>16510</oldprice>
+      <price>11790</price>
+      <weight>3.130</weight>
+      <dimensions>14/26/37</dimensions>
+      <Tnved>8708809909</Tnved>
+      <LotQuantity>1</LotQuantity>
+      <param name="Партномер">84263005</param>
+      <param name="OEM-номер">84263005</param>
+      <param name="Тип Ozon">Рычаг рулевого управления</param>
+    </offer>
+    <offer id="84176677" available="true">
+      <sku_code>84176677</sku_code>
+      <name>Мотор подножки Cadillac Escalade Тахо Tahoe 3 правый 19303236</name>
+      <description>Моторы порогов на Cadillac Escalade и Chevrolet Tahoe 2006-2014.</description>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854914233.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854917920.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854914404.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854908641.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-e/21854908274.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854912423.jpg</picture>
+      <categoryId>9</categoryId>
+      <currencyId>RUB</currencyId>
+      <quantity>2</quantity>
+      <oldprice>13150</oldprice>
+      <price>9390</price>
+      <weight>2.500</weight>
+      <dimensions>15/20/30</dimensions>
+      <Tnved>8501109900</Tnved>
+      <LotQuantity>1</LotQuantity>
+      <param name="Партномер">19303236</param>
+      <param name="OEM-номер">19303236</param>
+      <param name="Тип Ozon">Запчасти автомобильные</param>
+    </offer>
+    <offer id="84176800" available="true">
+      <sku_code>84176800</sku_code>
+      <name>Стартер Cadillac SRX, CTS, STS, XT5 (3.6, 3.0, 2.8) 12645298</name>
+      <description>&lt;em&gt;Стартер для Cadillac SRX, CTS, STS, с двигателем 3.6, 3.0, 2.8&lt;/em&gt; &lt;em&gt;OEM-номер детали 12645298&lt;/em&gt;</description>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854911327.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854910487.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854907979.jpg</picture>
+      <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854920279.jpg</picture>
+      <categoryId>9</categoryId>
+      <currencyId>RUB</currencyId>
+      <quantity>3</quantity>
+      <oldprice>18550</oldprice>
+      <price>13250</price>
+      <weight>4.500</weight>
+      <dimensions>20/15/30</dimensions>
+      <Tnved>8511400008</Tnved>
+      <LotQuantity>1</LotQuantity>
+      <param name="Партномер">12645298</param>
+      <param name="OEM-номер">12645298</param>
+      <param name="Тип Ozon">Стартер в сборе</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>
