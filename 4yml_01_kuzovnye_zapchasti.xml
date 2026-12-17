@@ -1,0 +1,408 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-12-16T19:55:00+03:00">
+  <shop>
+    <name>Auto parts store</name>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Кузовные детали и оптика</category>
+    </categories>
+    <offers>
+      <offer id="84176725" available="true">
+        <sku_code>84176725</sku_code>
+        <name>Кронштейн бампера Cadillac Escalade 4 правый 84354607</name>
+        <description>Кронштейн бампера переднего Cadillac Escalade 4 (2015-2020). Номера 84354607 84354606</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854920833.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854911367.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854921100.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854916635.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>18</quantity>
+        <oldprice>3600</oldprice>
+        <price>2570</price>
+        <weight>0.300</weight>
+        <dimensions>5/10/30</dimensions>
+        <Tnved>8708109001</Tnved>
+        <param name="Партномер">84354607</param>
+        <param name="OEM-номер">84354607</param>
+        <param name="Тип Ozon">Кронштейн бампера автомобильный</param>
+      </offer>
+      <offer id="84176691" available="true">
+        <sku_code>84176691</sku_code>
+        <name>Бампер передний Cadillac Escalade 4 (2015-2020) 84408072</name>
+        <description>Бампер передний Cadillac Escalade 4 (2015-2020) OEM-номер детали 84408072</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854910378.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854909111.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854908064.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854913421.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854910351.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854921011.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854914232.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854917729.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>2</quantity>
+        <oldprice>50990</oldprice>
+        <price>36420</price>
+        <weight>9.000</weight>
+        <dimensions>40/55/160</dimensions>
+        <Tnved>8708109001</Tnved>
+        <param name="Партномер">84408072</param>
+        <param name="OEM-номер">84408072</param>
+        <param name="Тип Ozon">Бампер</param>
+      </offer>
+      <offer id="84176846" available="true">
+        <sku_code>84176846</sku_code>
+        <name>Решетка переднего бампера Cadillac Escalade 5 84370819</name>
+        <description>Решётка переднего бампера Cadillac Escalade 2020-2025. OEM-номер детали 84370819</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854918906.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-o/21854918868.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-f/21854913567.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854909080.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>4</quantity>
+        <oldprice>16650</oldprice>
+        <price>11890</price>
+        <weight>1.600</weight>
+        <dimensions>12/28/55</dimensions>
+        <Tnved>8708109001</Tnved>
+        <param name="Партномер">84370819</param>
+        <param name="OEM-номер">84370819</param>
+        <param name="Тип Ozon">Панель бампера</param>
+      </offer>
+      <offer id="84176716" available="true">
+        <sku_code>84176716</sku_code>
+        <name>Юбка переднего бампера Cadillac Escalade 4 22968432</name>
+        <description>Новая юбка переднего бампера Cadillac Escalade 2015-2020 OEM-номер детали 22968432</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854914257.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-g/21854917924.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854914415.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854908684.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-t/21854908253.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>14</quantity>
+        <oldprice>24070</oldprice>
+        <price>17190</price>
+        <weight>3.000</weight>
+        <dimensions>35/50/60</dimensions>
+        <Tnved>8708109009</Tnved>
+        <param name="Партномер">22968432</param>
+        <param name="OEM-номер">22968432</param>
+        <param name="Тип Ozon">Бампер</param>
+      </offer>
+      <offer id="84176680" available="true">
+        <sku_code>84176680</sku_code>
+        <name>Кнопка открывания багажника для Cadillac Escalade/Tahoe 3 15106857</name>
+        <description>Кнопка открытия багажника для Cadillac Escalade и Chevrolet Tahoe 2006-2014. OEM-номер детали 15106857</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854912367.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854923241.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854910559.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854910018.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854915996.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>34</quantity>
+        <oldprice>2550</oldprice>
+        <price>1820</price>
+        <weight>0.090</weight>
+        <dimensions>2/10/10</dimensions>
+        <Tnved>8536508008</Tnved>
+        <param name="Партномер">15106857</param>
+        <param name="OEM-номер">15106857</param>
+        <param name="Тип Ozon">Кнопка открывания багажника</param>
+      </offer>
+      <offer id="84176641" available="true">
+        <sku_code>84176641</sku_code>
+        <name>Амортизатор двери багажника левый Cadillac Escalade/Tahoe 4 84306929</name>
+        <description>Амортизатор двери багажника электрический. Кадиллак Эскалейд 2014-2020, Chevrolet Tahoe. OEM-номер детали 84306929.</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-0/21854918736.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854918527.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854923386.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>5</quantity>
+        <oldprice>16020</oldprice>
+        <price>11440</price>
+        <weight>5.000</weight>
+        <dimensions>15/26/70</dimensions>
+        <Tnved>8412310009</Tnved>
+        <param name="Партномер">84306929</param>
+        <param name="OEM-номер">84306929</param>
+        <param name="Тип Ozon">Упор багажника</param>
+      </offer>
+      <offer id="84176659" available="true">
+        <sku_code>84176659</sku_code>
+        <name>Юбка переднего бампера Cadillac Escalade 5 84842069</name>
+        <description>Юбка переднего бампера для Cadillac Escalade 2021-2026 (Нижняя накладка / спойлер бампера, Черный) &lt;strong&gt;Новый аналог&lt;/strong&gt; - OEM-номер детали 84842069 Нижняя юбка переднего бампера (нижняя фасция / спойлер бампера) для Cadillac Escalade 5 поколения (платформа GMT T1XX, 2021–2026 гг.). Высококачественный фабричный аналог. Полное соответствие геометрии кузова, черный цвет. Без дефектов, царапин и повреждений. Данная деталь является &lt;strong&gt;высококачественным фабричным аналогом&lt;/strong&gt;, изготовленным по точным цифровым лекалам накладки General Motors. Юбка идеально встает во все штатные пазы, не требуя доработок, и полностью сохраняет ровные заводские зазоры. &lt;strong&gt;Преимущества данного аналога:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;Точное соответствие геометрии.&lt;/li&gt; &lt;li&gt;Качественный эластичный пластик.&lt;/li&gt; &lt;li&gt;Заводская текстура и цвет.&lt;/li&gt; &lt;li&gt;Разумная экономия.&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Совместимость по автомобилям (5 поколение, платформа GMT T1XX):&lt;/strong&gt;. Накладка предназначена для автомобилей следующих годов выпуска: &lt;strong&gt;2021, 2022, 2023, 2024, 2025, 2026&lt;/strong&gt;. &lt;strong&gt;Cadillac Escalade&lt;/strong&gt; (стандартный кузов) &lt;strong&gt;Cadillac Escalade ESV&lt;/strong&gt; (удлиненная база) Подходит для комплектаций: &lt;strong&gt;Luxury, Premium Luxury, Premium Luxury Platinum, Sport, Sport Platinum&lt;/strong&gt; (за исключением серии Escalade-V). &lt;strong&gt;Каталожные номера для сверки (OEM / Кросс-номера):&lt;/strong&gt;. Аналог полностью заменяет кузовные детали со следующими артикулами General Motors: &lt;strong&gt;84842069&lt;/strong&gt; (основной OEM-номер узла) Соответствует американскому индексу Partslink: &lt;strong&gt;GM1092277&lt;/strong&gt; &lt;/strong&gt;</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854910797.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-g/21854917096.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854917686.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854909791.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854916820.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854908430.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>7</quantity>
+        <oldprice>20210</oldprice>
+        <price>14430</price>
+        <weight>4.500</weight>
+        <dimensions>40/55/75</dimensions>
+        <Tnved>8708109001</Tnved>
+        <param name="Партномер">84842069</param>
+        <param name="OEM-номер">84842069</param>
+        <param name="Тип Ozon">Панель бампера</param>
+      </offer>
+      <offer id="84176698" available="true">
+        <sku_code>84176698</sku_code>
+        <name>Кронштейн бампера Cadillac Escalade 4 левый 23238319</name>
+        <description>Кронштейн бампера Cadillac Escalade 2015-2020. OEM-номер детали 23238319 23238320</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854915746.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854922853.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854909271.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>15</quantity>
+        <oldprice>4760</oldprice>
+        <price>3400</price>
+        <weight>0.190</weight>
+        <dimensions>5/8/20</dimensions>
+        <Tnved>8708109001</Tnved>
+        <param name="Партномер">23238319</param>
+        <param name="OEM-номер">23238319</param>
+        <param name="Тип Ozon">Кронштейн бампера автомобильный</param>
+      </offer>
+      <offer id="84176660" available="true">
+        <sku_code>84176660</sku_code>
+        <name>Решетка переднего бампера Cadillac Escalade 5 84570770</name>
+        <description>Решетка переднего бампера Cadillac Escalade 2021-2024. OEM-номер детали 84570770</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854908021.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854915860.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-r/21854916999.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-8/21854921264.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854916660.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>4</quantity>
+        <oldprice>16650</oldprice>
+        <price>11890</price>
+        <weight>1.500</weight>
+        <dimensions>15/30/60</dimensions>
+        <Tnved>8708109009</Tnved>
+        <param name="Партномер">84570770</param>
+        <param name="OEM-номер">84570770</param>
+        <param name="Тип Ozon">Панель бампера</param>
+      </offer>
+      <offer id="84176693" available="true">
+        <sku_code>84176693</sku_code>
+        <name>Капот Cadillac Escalade 4 84099793</name>
+        <description>Капот для Cadillac Escalade 2015-2020. Аналог. OEM-номер детали 84099793 23234007</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-5/21854909165.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854919050.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-s/21854918368.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854922453.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854923014.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>0</quantity>
+        <oldprice>90150</oldprice>
+        <price>64390</price>
+        <weight>18.000</weight>
+        <dimensions>30/110/160</dimensions>
+        <Tnved>8708299009</Tnved>
+        <param name="Партномер">84099793</param>
+        <param name="OEM-номер">84099793</param>
+        <param name="Тип Ozon">Капот</param>
+      </offer>
+      <offer id="84176852" available="true">
+        <sku_code>84176852</sku_code>
+        <name>Амортизатор двери багажника Cadillac Escalade/Tahoe 3 15854712</name>
+        <description>Амортизатор двери багажника для Cadillac Escalade и Chevrolet Tahoe 2006-2014. OEM-номер детали 15854712</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854908997.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-v/21854918947.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854918935.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-k/21854912096.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>12</quantity>
+        <oldprice>4400</oldprice>
+        <price>3140</price>
+        <weight>0.670</weight>
+        <dimensions>5/7/64</dimensions>
+        <Tnved>8412310009</Tnved>
+        <param name="Партномер">15854712</param>
+        <param name="OEM-номер">15854712</param>
+        <param name="Тип Ozon">Упор багажника</param>
+      </offer>
+      <offer id="84176874" available="true">
+        <sku_code>84176874</sku_code>
+        <name>Бампер передний Cadillac Escalade 5 87817029</name>
+        <description>Новый передний бампер на Cadillac Escalade 2021-2025 OEM-номер детали 87817029</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-u/21854914590.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854914393.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-a/21854914894.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854910526.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854912097.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>6</quantity>
+        <oldprice>62500</oldprice>
+        <price>44640</price>
+        <weight>9.500</weight>
+        <dimensions>45/55/165</dimensions>
+        <Tnved>8708109001</Tnved>
+        <param name="Партномер">87817029</param>
+        <param name="OEM-номер">87817029</param>
+        <param name="Тип Ozon">Панель бампера</param>
+      </offer>
+      <offer id="84176697" available="true">
+        <sku_code>84176697</sku_code>
+        <name>Кронштейн бампера Cadillac Escalade 4 правый 23238320</name>
+        <description>Кронштейн бампера Cadillac Escalade 2015-2020. OEM-номер детали 23238319 23238320</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-3/21854909955.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854920930.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854916305.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>18</quantity>
+        <oldprice>4760</oldprice>
+        <price>3400</price>
+        <weight>0.190</weight>
+        <dimensions>5/8/20</dimensions>
+        <Tnved>8708109001</Tnved>
+        <param name="Партномер">23238320</param>
+        <param name="OEM-номер">23238320</param>
+        <param name="Тип Ozon">Кронштейн бампера автомобильный</param>
+      </offer>
+      <offer id="84176752" available="true">
+        <sku_code>84176752</sku_code>
+        <name>Накладка бампера передняя Cadillac Escalade 5 87822424</name>
+        <description>Накладка бампера передняя Cadillac Escalade 2020-2025. OEM-номер детали 87822424</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854912906.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-a/21854917558.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854922083.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>1</quantity>
+        <oldprice>16830</oldprice>
+        <price>12020</price>
+        <weight>2.500</weight>
+        <dimensions>30/40/95</dimensions>
+        <Tnved>8708109009</Tnved>
+        <param name="Партномер">87822424</param>
+        <param name="OEM-номер">87822424</param>
+        <param name="Тип Ozon">Бампер</param>
+      </offer>
+      <offer id="84176694" available="true">
+        <sku_code>84176694</sku_code>
+        <name>Крыло правое Cadillac Escalade 4 2015-2020 84216914</name>
+        <description>Крыло для Cadillac Escalade 2015-2020. Аналог. Правое OEM-номер детали 84216914</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-6/21854910498.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854919745.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854912258.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854914268.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>2</quantity>
+        <oldprice>40930</oldprice>
+        <price>29230</price>
+        <weight>12.500</weight>
+        <dimensions>40/75/130</dimensions>
+        <Tnved>8708109001</Tnved>
+        <param name="Партномер">84216914</param>
+        <param name="OEM-номер">84216914</param>
+        <param name="Тип Ozon">Крыло автомобильное</param>
+      </offer>
+      <offer id="84176726" available="true">
+        <sku_code>84176726</sku_code>
+        <name>Кронштейн бампера Cadillac Escalade 4 левый 84354606</name>
+        <description>Кронштейн бампера переднего Cadillac Escalade 4 (2015-2020). Номера 84354607 84354606</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854916769.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-2/21854912150.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854919395.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-4/21854907940.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>14</quantity>
+        <oldprice>3600</oldprice>
+        <price>2570</price>
+        <weight>0.300</weight>
+        <dimensions>5/10/30</dimensions>
+        <Tnved>8708109001</Tnved>
+        <param name="Партномер">84354606</param>
+        <param name="OEM-номер">84354606</param>
+        <param name="Тип Ozon">Кронштейн бампера автомобильный</param>
+      </offer>
+      <offer id="84176776" available="true">
+        <sku_code>84176776</sku_code>
+        <name>Амортизатор двери багажника правый Cadillac Escalade/Tahoe 4 84183515</name>
+        <description>Амортизатор двери багажника Cadillac Escalade и Chevrolet Tahoe 2015-2020. OEM-номер детали 84183515</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-y/21854910418.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-a/21854911438.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854921089.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>7</quantity>
+        <oldprice>9090</oldprice>
+        <price>6490</price>
+        <weight>0.900</weight>
+        <dimensions>4/4/71</dimensions>
+        <Tnved>8412310009</Tnved>
+        <param name="Партномер">84183515</param>
+        <param name="OEM-номер">84183515</param>
+        <param name="Тип Ozon">Упор багажника</param>
+      </offer>
+      <offer id="84176835" available="true">
+        <sku_code>84176835</sku_code>
+        <name>Решетка бампера Cadillac Escalade 4 2015-2020 23181987</name>
+        <description>&lt;strong&gt;Решетка в передний бампер для Cadillac Escalade 4 (2015–2020)&lt;/strong&gt; &lt;strong&gt;Новая, аналог премиум-качества&lt;/strong&gt; Доступны два варианта исполнения на ваш выбор: &lt;ul&gt; &lt;li&gt;С хромированным молдингом (классический строгий стиль)&lt;/li&gt; &lt;li&gt;Полностью черная (отличное решение для стиля Anti-chrome / Black Edition)&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Технические характеристики и применимость:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Марка и модель:&lt;/strong&gt; Cadillac Escalade IV / Escalade ESV&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Год выпуска автомобиля:&lt;/strong&gt; 2015, 2016, 2017, 2018, 2019, 2020&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Кузов:&lt;/strong&gt; Внедорожник (четвертое поколение)&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Место установки:&lt;/strong&gt; Передний бампер, нижняя центральная часть&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Состояние:&lt;/strong&gt; Абсолютно новая деталь в упаковке, без дефектов и царапин&lt;/li&gt; &lt;li&gt;&lt;strong&gt;OEM-номер детали детали (OEM):&lt;/strong&gt; 23181987&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Кросс-номера и аналоги:&lt;/strong&gt; GM1036178, 84661786&lt;/li&gt; &lt;/ul&gt; &lt;strong&gt;Главные преимущества нашей решетки бампера:&lt;/strong&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;Заводское качество:&lt;/strong&gt; Изготовлена из прочного ABS-пластика, устойчивого к дорожным реагентам, температурным перепадам и ударам мелкого щебня.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Стойкое покрытие:&lt;/strong&gt; Хромированные элементы не мутнеют со временем, а черный глянец сохраняет насыщенный цвет после многочисленных моек.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Точная геометрия:&lt;/strong&gt; Все крепежные защелки, пазы и направляющие полностью идентичны заводским. Деталь легко встает на штатное место бампера без подгонок, зазоров и переделок.&lt;/li&gt; &lt;li&gt;&lt;strong&gt;Защита радиаторов:&lt;/strong&gt; Правильная структура ячеек обеспечивает оптимальный обдув двигателя и защищает радиатор кондиционера от крупного дорожного мусора.&lt;/li&gt; &lt;/ul&gt; &lt;/strong&gt;</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854914065.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-1/21854914669.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-9/21854912841.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854911332.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-q/21854910446.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854907911.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-a/21854920330.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-z/21854920787.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854911439.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-c/21854921196.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>33</quantity>
+        <oldprice>19760</oldprice>
+        <price>14110</price>
+        <weight>2.200</weight>
+        <dimensions>15/30/60</dimensions>
+        <Tnved>8708109001</Tnved>
+        <param name="Партномер">23181987</param>
+        <param name="OEM-номер">23181987</param>
+        <param name="Тип Ozon">Панель бампера</param>
+      </offer>
+      <offer id="84176816" available="true">
+        <sku_code>84176816</sku_code>
+        <name>Усилитель переднего бампера Cadillac Escalade 23195058</name>
+        <description>&lt;em&gt;Новый усилитель бампера для Cadillac Escalade 2015-2020. &lt;/em&gt; &lt;em&gt;. OEM-номер детали 23195058.&lt;/em&gt;</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854916629.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854914427.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-p/21854922433.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-h/21854910545.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-g/21854918140.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-d/21854912665.jpg</picture>
+        <categoryId>1</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>4</quantity>
+        <oldprice>34460</oldprice>
+        <price>24610</price>
+        <weight>5.500</weight>
+        <dimensions>25/30/110</dimensions>
+        <Tnved>8708109001</Tnved>
+        <param name="Партномер">23195058</param>
+        <param name="OEM-номер">23195058</param>
+        <param name="Тип Ozon">Абсорбер бампера</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>

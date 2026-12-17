@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-12-16T19:55:00+03:00">
+  <shop>
+    <name>Auto parts store</name>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="2">Запчасти для салона</category>
+    </categories>
+    <offers>
+      <offer id="84176684" available="true">
+        <sku_code>84176684</sku_code>
+        <name>Ручка двери Cadillac Escalade/Tahoe 3 2007-2014 задняя левая 22738725</name>
+        <description>Новые хром ручки на Cadillac Escalade и Chevrolet Tahoe 2006-2014. Номера 22738725 22738722 22738721 22738726</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854914449.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-b/21854922383.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-a/21854910538.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-w/21854918084.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-j/21854912635.jpg</picture>
+        <categoryId>2</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>9</quantity>
+        <oldprice>2580</oldprice>
+        <price>1840</price>
+        <weight>0.320</weight>
+        <dimensions>6/6/36</dimensions>
+        <SkuColor>серый металлик;серебристый</SkuColor>
+        <Tnved>8708299009</Tnved>
+        <param name="Партномер">22738725</param>
+        <param name="Тип Ozon">Накладка на элементы салона</param>
+      </offer>
+      <offer id="84176813" available="true">
+        <sku_code>84176813</sku_code>
+        <name>Ручка двери Cadillac Escalade/Tahoe 3 2007-2014 передняя правая 22738722</name>
+        <description>Новые хром ручки на Cadillac Escalade и Chevrolet Tahoe 2006-2014. Номера 22738725 22738722 22738721 22738726</description>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-l/21854917209.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-n/21854911307.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-m/21854922106.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-7/21854914027.jpg</picture>
+        <picture>https://cdn1.ozone.ru/s3/multimedia-1-x/21854907897.jpg</picture>
+        <categoryId>2</categoryId>
+        <currencyId>RUB</currencyId>
+        <quantity>11</quantity>
+        <oldprice>2580</oldprice>
+        <price>1840</price>
+        <weight>0.300</weight>
+        <dimensions>5/6/30</dimensions>
+        <SkuColor>серый металлик</SkuColor>
+        <Tnved>8708299009</Tnved>
+        <param name="Партномер">22738722</param>
+        <param name="Тип Ozon">Накладка на элементы салона</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
